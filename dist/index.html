@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f3eb">
+<meta name="description" content="Study the reading passages from JLPT N2 mock tests and the Shin Kanzen Master workbook, with Japanese vocabulary readings and English meanings.">
+<title>N2 読解 | Reading Room</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23ad472f'/%3E%3Ctext x='24' y='30' text-anchor='middle' font-size='18' fill='white' font-family='sans-serif'%3EN2%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="passages.js" defer></script>
+<script src="practice.js" defer></script>
+<script src="medium-practice.js" defer></script>
+<script src="remaining-practice.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="frame top">
+  <a class="brand" href="#" aria-label="N2 Reading Room home"><span class="brand-mark">N2</span><span>Reading Room</span></a>
+  <span class="source">JLPT N2 <span class="source-dot"></span> 読解</span>
+</div></header>
+<main class="frame">
+  <section class="intro" aria-labelledby="hero-title">
+    <div class="intro-copy">
+      <p class="kicker"><span></span> JAPANESE READING PRACTICE</p>
+      <h1 id="hero-title"><span lang="ja">読解</span> <span class="hero-english">Reading Room</span></h1>
+      <p class="intro-text">Read by question type. Hover or tap an underlined word for its reading and English meaning.</p>
+    </div>
+    <div class="intro-index" aria-label="Three mock tests and five reading categories">
+      <span><b>3</b> Mock tests</span><span><b>5</b> Reading categories</span>
+    </div>
+  </section>
+  <div class="workspace">
+    <aside class="catalog" aria-label="Passage browser">
+      <div class="catalog-head"><h2 id="catalog-title">Passages</h2><span id="catalog-count"></span></div>
+      <nav id="collections" class="collections" aria-label="Reading collections"></nav>
+      <div id="filters" class="filters" aria-label="Filter by mock test"></div>
+      <nav id="categories" aria-label="Reading categories"></nav>
+    </aside>
+    <section id="reader" class="reader" aria-label="Selected passage"></section>
+  </div>
+  <footer class="site-footer"><span>Sources: 日本語能力試験 ベスト模試 N2 · 新完全マスター読解 N2</span><span>Vocabulary data: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a> / EDRDG · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></footer>
+</main>
+<div id="gloss" class="gloss" role="tooltip" hidden></div>
+<noscript>This reader needs JavaScript to open passages and display vocabulary.</noscript>
+</body>
+</html>
