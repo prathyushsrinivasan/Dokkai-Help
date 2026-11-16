@@ -1,0 +1,1191 @@
+{
+  "source": "新完全マスター読解N2.pdf",
+  "total": 114,
+  "notes": [
+    "PDF pages 149–150 and 151–152 repeat the same exercise 61; the existing entry uses pages 151–152.",
+    "Pages 153 and 167 contain incomplete format illustrations, rather than additional complete reading exercises."
+  ],
+  "passages": [
+    {
+      "kind": "例題",
+      "exercise": 1,
+      "id": "short-practice-example-1",
+      "collection": "short",
+      "pages": [
+        12
+      ],
+      "title": "電子会議と思考"
+    },
+    {
+      "kind": "例題",
+      "exercise": 2,
+      "id": "short-practice-example-2",
+      "collection": "short",
+      "pages": [
+        14
+      ],
+      "title": "恋愛と読書のタイミング"
+    },
+    {
+      "kind": "例題",
+      "exercise": 3,
+      "id": "medium-practice-example-3",
+      "collection": "medium",
+      "pages": [
+        16
+      ],
+      "title": "子育てでの父親と母親の役割"
+    },
+    {
+      "kind": "例題",
+      "exercise": 4,
+      "id": "short-practice-example-4",
+      "collection": "short",
+      "pages": [
+        22
+      ],
+      "title": "天才が持つ二つの能力"
+    },
+    {
+      "kind": "例題",
+      "exercise": 5,
+      "id": "medium-practice-example-5",
+      "collection": "medium",
+      "pages": [
+        24
+      ],
+      "title": "「ハレ」と「ケ」の境界"
+    },
+    {
+      "kind": "例題",
+      "exercise": 6,
+      "id": "short-practice-example-6",
+      "collection": "short",
+      "pages": [
+        30
+      ],
+      "title": "スポーツという山道"
+    },
+    {
+      "kind": "例題",
+      "exercise": 7,
+      "id": "medium-practice-example-7",
+      "collection": "medium",
+      "pages": [
+        34,
+        35
+      ],
+      "title": "リーダーが本気で怒るとき"
+    },
+    {
+      "kind": "例題",
+      "exercise": 8,
+      "id": "medium-practice-example-8",
+      "collection": "medium",
+      "pages": [
+        40,
+        41
+      ],
+      "title": "手を使う喜び"
+    },
+    {
+      "kind": "例題",
+      "exercise": 9,
+      "id": "short-practice-example-9",
+      "collection": "short",
+      "pages": [
+        46
+      ],
+      "title": "勧誘電話と真面目な対応"
+    },
+    {
+      "kind": "例題",
+      "exercise": 10,
+      "id": "short-practice-example-10",
+      "collection": "short",
+      "pages": [
+        48
+      ],
+      "title": "新人社員と授業料"
+    },
+    {
+      "kind": "例題",
+      "exercise": 11,
+      "id": "short-practice-example-11",
+      "collection": "short",
+      "pages": [
+        54
+      ],
+      "title": "演奏会を支えるステージマネジャー"
+    },
+    {
+      "kind": "例題",
+      "exercise": 12,
+      "id": "short-practice-example-12",
+      "collection": "short",
+      "pages": [
+        56
+      ],
+      "title": "スポーツの科学的トレーニング"
+    },
+    {
+      "kind": "例題",
+      "exercise": 13,
+      "id": "short-practice-example-13",
+      "collection": "short",
+      "pages": [
+        60
+      ],
+      "title": "ポジティブ・シンキングの限界"
+    },
+    {
+      "kind": "例題",
+      "exercise": 14,
+      "id": "short-practice-example-14",
+      "collection": "short",
+      "pages": [
+        66
+      ],
+      "title": "自分にとって大切なこと"
+    },
+    {
+      "kind": "例題",
+      "exercise": 15,
+      "id": "short-practice-example-15",
+      "collection": "short",
+      "pages": [
+        68
+      ],
+      "title": "スポーツで己に勝つ"
+    },
+    {
+      "kind": "例題",
+      "exercise": 16,
+      "id": "short-practice-example-16",
+      "collection": "short",
+      "pages": [
+        76
+      ],
+      "title": "目標達成とイメージ力"
+    },
+    {
+      "kind": "例題",
+      "exercise": 17,
+      "id": "lookup-practice-example-17",
+      "collection": "lookup",
+      "pages": [
+        84
+      ],
+      "title": "ポルトガル語講師の依頼"
+    },
+    {
+      "kind": "例題",
+      "exercise": 18,
+      "id": "lookup-practice-example-18",
+      "collection": "lookup",
+      "pages": [
+        86
+      ],
+      "title": "マンションの草取り作業"
+    },
+    {
+      "kind": "例題",
+      "exercise": 19,
+      "id": "lookup-practice-example-19",
+      "collection": "lookup",
+      "pages": [
+        88,
+        89
+      ],
+      "title": "海外企業向けビジネス交流会"
+    },
+    {
+      "kind": "例題",
+      "exercise": 20,
+      "id": "lookup-practice-example-20",
+      "collection": "lookup",
+      "pages": [
+        94
+      ],
+      "title": "春の割引クーポン"
+    },
+    {
+      "kind": "例題",
+      "exercise": 21,
+      "id": "lookup-practice-example-21",
+      "collection": "lookup",
+      "pages": [
+        96,
+        97
+      ],
+      "title": "キッズサッカースクールの入会"
+    },
+    {
+      "kind": "例題",
+      "exercise": 22,
+      "id": "lookup-practice-22",
+      "collection": "lookup",
+      "pages": [
+        102
+      ],
+      "title": "会社のクリスマスパーティー"
+    },
+    {
+      "kind": "例題",
+      "exercise": 23,
+      "id": "lookup-practice-example-23",
+      "collection": "lookup",
+      "pages": [
+        104,
+        105
+      ],
+      "title": "宅配便の不在連絡票"
+    },
+    {
+      "kind": "例題",
+      "exercise": 24,
+      "id": "lookup-practice-example-24",
+      "collection": "lookup",
+      "pages": [
+        108,
+        109
+      ],
+      "title": "資源ゴミと燃えないゴミの日"
+    },
+    {
+      "kind": "例題",
+      "exercise": 25,
+      "id": "lookup-practice-example-25",
+      "collection": "lookup",
+      "pages": [
+        114,
+        115
+      ],
+      "title": "風邪薬の用法と注意"
+    },
+    {
+      "kind": "例題",
+      "exercise": 26,
+      "id": "lookup-practice-26",
+      "collection": "lookup",
+      "pages": [
+        118,
+        119
+      ],
+      "title": "交通カードの再発行"
+    },
+    {
+      "kind": "例題",
+      "exercise": 27,
+      "id": "lookup-practice-example-27",
+      "collection": "lookup",
+      "pages": [
+        124
+      ],
+      "title": "テレビの価格比較"
+    },
+    {
+      "kind": "例題",
+      "exercise": 28,
+      "id": "medium-practice-28",
+      "collection": "medium",
+      "pages": [
+        129,
+        130
+      ],
+      "title": "やりたい仕事と仕事のおもしろさ"
+    },
+    {
+      "kind": "例題",
+      "exercise": 29,
+      "id": "long-practice-29",
+      "collection": "long",
+      "pages": [
+        137,
+        138
+      ],
+      "title": "郵便局のサービス"
+    },
+    {
+      "kind": "例題",
+      "exercise": 30,
+      "id": "compare-practice-30",
+      "collection": "compare",
+      "pages": [
+        154,
+        155
+      ],
+      "title": "子供連れのコンサート"
+    },
+    {
+      "kind": "例題",
+      "exercise": 31,
+      "id": "compare-practice-31",
+      "collection": "compare",
+      "pages": [
+        156,
+        157
+      ],
+      "title": "定例会議の変更連絡"
+    },
+    {
+      "kind": "例題",
+      "exercise": 32,
+      "id": "lookup-practice-32",
+      "collection": "lookup",
+      "pages": [
+        169,
+        168
+      ],
+      "title": "休日・夜間の急病案内"
+    },
+    {
+      "kind": "例題",
+      "exercise": 33,
+      "id": "lookup-practice-example-33",
+      "collection": "lookup",
+      "pages": [
+        172
+      ],
+      "title": "杉ノ湖の宿泊施設案内"
+    },
+    {
+      "kind": "練習",
+      "exercise": 1,
+      "id": "short-practice-1",
+      "collection": "short",
+      "pages": [
+        18
+      ],
+      "title": "テレビゲームとカラオケ"
+    },
+    {
+      "kind": "練習",
+      "exercise": 2,
+      "id": "short-practice-2",
+      "collection": "short",
+      "pages": [
+        19
+      ],
+      "title": "部活動の安全"
+    },
+    {
+      "kind": "練習",
+      "exercise": 3,
+      "id": "short-practice-3",
+      "collection": "short",
+      "pages": [
+        19,
+        20
+      ],
+      "title": "ボランティアを始めるきっかけ"
+    },
+    {
+      "kind": "練習",
+      "exercise": 4,
+      "id": "short-practice-4",
+      "collection": "short",
+      "pages": [
+        20
+      ],
+      "title": "近代社会と自由"
+    },
+    {
+      "kind": "練習",
+      "exercise": 5,
+      "id": "short-practice-5",
+      "collection": "short",
+      "pages": [
+        21
+      ],
+      "title": "編集者と才能の開花"
+    },
+    {
+      "kind": "練習",
+      "exercise": 6,
+      "id": "short-practice-6",
+      "collection": "short",
+      "pages": [
+        26
+      ],
+      "title": "視野と意識"
+    },
+    {
+      "kind": "練習",
+      "exercise": 7,
+      "id": "short-practice-7",
+      "collection": "short",
+      "pages": [
+        27
+      ],
+      "title": "ニュースの選び方"
+    },
+    {
+      "kind": "練習",
+      "exercise": 8,
+      "id": "short-practice-8",
+      "collection": "short",
+      "pages": [
+        28
+      ],
+      "title": "自由と他人との衝突"
+    },
+    {
+      "kind": "練習",
+      "exercise": 9,
+      "id": "short-practice-9",
+      "collection": "short",
+      "pages": [
+        29
+      ],
+      "title": "長所を前面に出す"
+    },
+    {
+      "kind": "練習",
+      "exercise": 10,
+      "id": "short-practice-10",
+      "collection": "short",
+      "pages": [
+        32
+      ],
+      "title": "晴れの日と雨の日"
+    },
+    {
+      "kind": "練習",
+      "exercise": 11,
+      "id": "short-practice-11",
+      "collection": "short",
+      "pages": [
+        32,
+        33
+      ],
+      "title": "走る速さと車の性能"
+    },
+    {
+      "kind": "練習",
+      "exercise": 12,
+      "id": "short-practice-12",
+      "collection": "short",
+      "pages": [
+        33
+      ],
+      "title": "山鳩と鷹が見せる二つの立場"
+    },
+    {
+      "kind": "練習",
+      "exercise": 13,
+      "id": "short-practice-13",
+      "collection": "short",
+      "pages": [
+        36
+      ],
+      "title": "身の丈に合った暮らし"
+    },
+    {
+      "kind": "練習",
+      "exercise": 14,
+      "id": "short-practice-14",
+      "collection": "short",
+      "pages": [
+        37
+      ],
+      "title": "文章を書く目的"
+    },
+    {
+      "kind": "練習",
+      "exercise": 15,
+      "id": "short-practice-15",
+      "collection": "short",
+      "pages": [
+        38
+      ],
+      "title": "日本人と家族のつながり"
+    },
+    {
+      "kind": "練習",
+      "exercise": 16,
+      "id": "short-practice-16",
+      "collection": "short",
+      "pages": [
+        39
+      ],
+      "title": "感情を表に出すこと"
+    },
+    {
+      "kind": "練習",
+      "exercise": 17,
+      "id": "short-practice-17",
+      "collection": "short",
+      "pages": [
+        42
+      ],
+      "title": "美術展で作品を観る順番"
+    },
+    {
+      "kind": "練習",
+      "exercise": 18,
+      "id": "short-practice-18",
+      "collection": "short",
+      "pages": [
+        43
+      ],
+      "title": "読書のリズム"
+    },
+    {
+      "kind": "練習",
+      "exercise": 19,
+      "id": "short-practice-19",
+      "collection": "short",
+      "pages": [
+        44
+      ],
+      "title": "図書館のベストセラー購入"
+    },
+    {
+      "kind": "練習",
+      "exercise": 20,
+      "id": "medium-practice-20",
+      "collection": "medium",
+      "pages": [
+        45
+      ],
+      "title": "人はなぜ働くのか"
+    },
+    {
+      "kind": "練習",
+      "exercise": 21,
+      "id": "short-practice-21",
+      "collection": "short",
+      "pages": [
+        50
+      ],
+      "title": "便利さと自動化"
+    },
+    {
+      "kind": "練習",
+      "exercise": 22,
+      "id": "short-practice-22",
+      "collection": "short",
+      "pages": [
+        51
+      ],
+      "title": "芸術家が果たす代理人の役割"
+    },
+    {
+      "kind": "練習",
+      "exercise": 23,
+      "id": "short-practice-23",
+      "collection": "short",
+      "pages": [
+        52
+      ],
+      "title": "文句を言うことと損得勘定"
+    },
+    {
+      "kind": "練習",
+      "exercise": 24,
+      "id": "short-practice-24",
+      "collection": "short",
+      "pages": [
+        53
+      ],
+      "title": "大学で学ぶ方法論"
+    },
+    {
+      "kind": "練習",
+      "exercise": 25,
+      "id": "short-practice-25",
+      "collection": "short",
+      "pages": [
+        58
+      ],
+      "title": "「それでいいよ」に込めた気持ち"
+    },
+    {
+      "kind": "練習",
+      "exercise": 26,
+      "id": "short-practice-26",
+      "collection": "short",
+      "pages": [
+        58
+      ],
+      "title": "命を数える言葉"
+    },
+    {
+      "kind": "練習",
+      "exercise": 27,
+      "id": "short-practice-27",
+      "collection": "short",
+      "pages": [
+        59
+      ],
+      "title": "数に強くなる利点"
+    },
+    {
+      "kind": "練習",
+      "exercise": 28,
+      "id": "short-practice-28",
+      "collection": "short",
+      "pages": [
+        62
+      ],
+      "title": "インタビューの編集"
+    },
+    {
+      "kind": "練習",
+      "exercise": 29,
+      "id": "short-practice-29",
+      "collection": "short",
+      "pages": [
+        62
+      ],
+      "title": "行間を読む"
+    },
+    {
+      "kind": "練習",
+      "exercise": 30,
+      "id": "short-practice-30",
+      "collection": "short",
+      "pages": [
+        63
+      ],
+      "title": "写真の世界に入り込む"
+    },
+    {
+      "kind": "練習",
+      "exercise": 31,
+      "id": "medium-practice-31",
+      "collection": "medium",
+      "pages": [
+        64
+      ],
+      "title": "図書館に出かける目的"
+    },
+    {
+      "kind": "練習",
+      "exercise": 32,
+      "id": "short-practice-32",
+      "collection": "short",
+      "pages": [
+        65
+      ],
+      "title": "ペットに癒やされる人々"
+    },
+    {
+      "kind": "練習",
+      "exercise": 33,
+      "id": "short-practice-33",
+      "collection": "short",
+      "pages": [
+        70
+      ],
+      "title": "情報化社会と若者の希望"
+    },
+    {
+      "kind": "練習",
+      "exercise": 34,
+      "id": "short-practice-34",
+      "collection": "short",
+      "pages": [
+        71
+      ],
+      "title": "転職と新しい環境"
+    },
+    {
+      "kind": "練習",
+      "exercise": 35,
+      "id": "short-practice-35",
+      "collection": "short",
+      "pages": [
+        72
+      ],
+      "title": "声に表れる態度"
+    },
+    {
+      "kind": "練習",
+      "exercise": 36,
+      "id": "medium-practice-36",
+      "collection": "medium",
+      "pages": [
+        73
+      ],
+      "title": "勉強と仕事に共通すること"
+    },
+    {
+      "kind": "練習",
+      "exercise": 37,
+      "id": "short-practice-37",
+      "collection": "short",
+      "pages": [
+        74
+      ],
+      "title": "劣等感と差別"
+    },
+    {
+      "kind": "練習",
+      "exercise": 38,
+      "id": "medium-practice-38",
+      "collection": "medium",
+      "pages": [
+        75
+      ],
+      "title": "入れ歯とマインドセット"
+    },
+    {
+      "kind": "練習",
+      "exercise": 39,
+      "id": "short-practice-39",
+      "collection": "short",
+      "pages": [
+        78
+      ],
+      "title": "運動を続ける仕組み"
+    },
+    {
+      "kind": "練習",
+      "exercise": 40,
+      "id": "short-practice-40",
+      "collection": "short",
+      "pages": [
+        79
+      ],
+      "title": "「ことほぐ」の意味"
+    },
+    {
+      "kind": "練習",
+      "exercise": 41,
+      "id": "short-practice-41",
+      "collection": "short",
+      "pages": [
+        80
+      ],
+      "title": "友だち幻想からの解放"
+    },
+    {
+      "kind": "練習",
+      "exercise": 42,
+      "id": "lookup-practice-42",
+      "collection": "lookup",
+      "pages": [
+        91
+      ],
+      "title": "本棚の注文確認"
+    },
+    {
+      "kind": "練習",
+      "exercise": 43,
+      "id": "lookup-practice-43",
+      "collection": "lookup",
+      "pages": [
+        92
+      ],
+      "title": "電気設備点検と共用部分の停電"
+    },
+    {
+      "kind": "練習",
+      "exercise": 44,
+      "id": "lookup-practice-44",
+      "collection": "lookup",
+      "pages": [
+        93
+      ],
+      "title": "クッキー品切れのお詫び"
+    },
+    {
+      "kind": "練習",
+      "exercise": 45,
+      "id": "lookup-practice-45",
+      "collection": "lookup",
+      "pages": [
+        99
+      ],
+      "title": "パン屋の半額金券セール"
+    },
+    {
+      "kind": "練習",
+      "exercise": 46,
+      "id": "lookup-practice-46",
+      "collection": "lookup",
+      "pages": [
+        100,
+        101
+      ],
+      "title": "フィットネスクラブの7日間体験"
+    },
+    {
+      "kind": "練習",
+      "exercise": 47,
+      "id": "lookup-practice-47",
+      "collection": "lookup",
+      "pages": [
+        110
+      ],
+      "title": "利用停止前の料金支払い"
+    },
+    {
+      "kind": "練習",
+      "exercise": 48,
+      "id": "lookup-practice-48",
+      "collection": "lookup",
+      "pages": [
+        111
+      ],
+      "title": "電話相談窓口の変更"
+    },
+    {
+      "kind": "練習",
+      "exercise": 49,
+      "id": "lookup-practice-49",
+      "collection": "lookup",
+      "pages": [
+        112,
+        113
+      ],
+      "title": "会社の防災訓練"
+    },
+    {
+      "kind": "練習",
+      "exercise": 50,
+      "id": "lookup-practice-50",
+      "collection": "lookup",
+      "pages": [
+        121
+      ],
+      "title": "胃カメラ検査前の食事"
+    },
+    {
+      "kind": "練習",
+      "exercise": 51,
+      "id": "lookup-practice-51",
+      "collection": "lookup",
+      "pages": [
+        122,
+        123
+      ],
+      "title": "通信販売の返品手続き"
+    },
+    {
+      "kind": "練習",
+      "exercise": 52,
+      "id": "lookup-practice-52",
+      "collection": "lookup",
+      "pages": [
+        126,
+        127
+      ],
+      "title": "美術館の展示一覧"
+    },
+    {
+      "kind": "練習",
+      "exercise": 53,
+      "id": "medium-practice-53",
+      "collection": "medium",
+      "pages": [
+        132
+      ],
+      "title": "子猫が教えてくれたこと"
+    },
+    {
+      "kind": "練習",
+      "exercise": 54,
+      "id": "medium-practice-54",
+      "collection": "medium",
+      "pages": [
+        133
+      ],
+      "title": "若者が政治活動を始める理由"
+    },
+    {
+      "kind": "練習",
+      "exercise": 55,
+      "id": "medium-practice-55",
+      "collection": "medium",
+      "pages": [
+        134
+      ],
+      "title": "同じ温度でも感じ方が違う理由"
+    },
+    {
+      "kind": "練習",
+      "exercise": 56,
+      "id": "medium-practice-56",
+      "collection": "medium",
+      "pages": [
+        135,
+        136
+      ],
+      "title": "大学に入る前に働くという提案"
+    },
+    {
+      "kind": "練習",
+      "exercise": 57,
+      "id": "long-practice-57",
+      "collection": "long",
+      "pages": [
+        141,
+        142
+      ],
+      "title": "買い物とお金に対する反抗"
+    },
+    {
+      "kind": "練習",
+      "exercise": 58,
+      "id": "long-practice-58",
+      "collection": "long",
+      "pages": [
+        143,
+        144
+      ],
+      "title": "無線機から携帯電話へ"
+    },
+    {
+      "kind": "練習",
+      "exercise": 59,
+      "id": "long-practice-59",
+      "collection": "long",
+      "pages": [
+        145,
+        146
+      ],
+      "title": "対話のための心の準備"
+    },
+    {
+      "kind": "練習",
+      "exercise": 60,
+      "id": "long-practice-60",
+      "collection": "long",
+      "pages": [
+        147,
+        148
+      ],
+      "title": "デパートの大食堂が消えた理由"
+    },
+    {
+      "kind": "練習",
+      "exercise": 61,
+      "id": "long-practice-61",
+      "collection": "long",
+      "pages": [
+        151,
+        152
+      ],
+      "title": "ホテルで聞いた自分の演奏"
+    },
+    {
+      "kind": "練習",
+      "exercise": 62,
+      "id": "compare-practice-62",
+      "collection": "compare",
+      "pages": [
+        158,
+        159
+      ],
+      "title": "学校での朝の読書"
+    },
+    {
+      "kind": "練習",
+      "exercise": 63,
+      "id": "compare-practice-63",
+      "collection": "compare",
+      "pages": [
+        160,
+        161
+      ],
+      "title": "人をほめること"
+    },
+    {
+      "kind": "練習",
+      "exercise": 64,
+      "id": "compare-practice-64",
+      "collection": "compare",
+      "pages": [
+        162,
+        163
+      ],
+      "title": "出張中の食事の約束"
+    },
+    {
+      "kind": "練習",
+      "exercise": 65,
+      "id": "compare-practice-65",
+      "collection": "compare",
+      "pages": [
+        164,
+        165,
+        166
+      ],
+      "title": "納期遅れとお詫び"
+    },
+    {
+      "kind": "練習",
+      "exercise": 66,
+      "id": "lookup-practice-66",
+      "collection": "lookup",
+      "pages": [
+        175,
+        174
+      ],
+      "title": "公共施設予約システム"
+    },
+    {
+      "kind": "練習",
+      "exercise": 67,
+      "id": "lookup-practice-67",
+      "collection": "lookup",
+      "pages": [
+        177,
+        176
+      ],
+      "title": "苗木・植樹プレゼント"
+    },
+    {
+      "kind": "練習",
+      "exercise": 68,
+      "id": "lookup-practice-68",
+      "collection": "lookup",
+      "pages": [
+        179,
+        178
+      ],
+      "title": "アサガオの育て方"
+    },
+    {
+      "kind": "練習",
+      "exercise": 69,
+      "id": "lookup-practice-69",
+      "collection": "lookup",
+      "pages": [
+        181,
+        180
+      ],
+      "title": "大学のオープンキャンパス日程"
+    },
+    {
+      "kind": "練習",
+      "exercise": 70,
+      "id": "lookup-practice-70",
+      "collection": "lookup",
+      "pages": [
+        183,
+        182
+      ],
+      "title": "学生寮の一覧"
+    },
+    {
+      "kind": "問題",
+      "exercise": 1,
+      "id": "short-practice-mock-1",
+      "collection": "short",
+      "pages": [
+        184
+      ],
+      "title": "仕事人間の幸福"
+    },
+    {
+      "kind": "問題",
+      "exercise": 2,
+      "id": "short-practice-mock-2",
+      "collection": "short",
+      "pages": [
+        185
+      ],
+      "title": "解決していない問題を楽しむ"
+    },
+    {
+      "kind": "問題",
+      "exercise": 3,
+      "id": "short-practice-mock-3",
+      "collection": "short",
+      "pages": [
+        186
+      ],
+      "title": "脳の疲れと取り組み方"
+    },
+    {
+      "kind": "問題",
+      "exercise": 4,
+      "id": "short-practice-mock-4",
+      "collection": "short",
+      "pages": [
+        187
+      ],
+      "title": "防犯パトロールと仲間意識"
+    },
+    {
+      "kind": "問題",
+      "exercise": 5,
+      "id": "short-practice-mock-5",
+      "collection": "short",
+      "pages": [
+        188
+      ],
+      "title": "駅南側階段の一時使用中止"
+    },
+    {
+      "kind": "問題",
+      "exercise": 6,
+      "id": "medium-practice-6",
+      "collection": "medium",
+      "pages": [
+        189,
+        190
+      ],
+      "title": "発表を終える言葉"
+    },
+    {
+      "kind": "問題",
+      "exercise": 7,
+      "id": "medium-practice-7",
+      "collection": "medium",
+      "pages": [
+        191,
+        192
+      ],
+      "title": "母親のユーモアのある切り返し"
+    },
+    {
+      "kind": "問題",
+      "exercise": 8,
+      "id": "medium-practice-8",
+      "collection": "medium",
+      "pages": [
+        193,
+        194
+      ],
+      "title": "遠い鏡に映る日本"
+    },
+    {
+      "kind": "問題",
+      "exercise": 9,
+      "id": "compare-practice-9",
+      "collection": "compare",
+      "pages": [
+        195,
+        196
+      ],
+      "title": "子供とシリーズ本"
+    },
+    {
+      "kind": "問題",
+      "exercise": 10,
+      "id": "long-practice-10",
+      "collection": "long",
+      "pages": [
+        197,
+        198
+      ],
+      "title": "若者にとっての「先生」"
+    },
+    {
+      "kind": "問題",
+      "exercise": 11,
+      "id": "lookup-practice-11",
+      "collection": "lookup",
+      "pages": [
+        200,
+        199
+      ],
+      "title": "区立小学校の入学手続き"
+    }
+  ]
+}

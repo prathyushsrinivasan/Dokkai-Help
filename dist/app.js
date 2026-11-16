@@ -5,16 +5,22 @@ const groups = [
   ["medium", "Medium passages", "内容理解（中文）", 11],
   ["compare", "Compare two texts", "統合理解", 12],
   ["long", "Long passages", "主張理解（長文）", 13],
-  ["lookup", "Information search", "情報検索", 14]
+  ["lookup", "Information search", "情報検索", 14],
+  ["grammar", "Grammar in context", "文章の文法", 9]
 ];
+
+const mockTests = [[1, "Test 1"], [2, "Test 2"], [3, "Test 3"], [4, "2026-07"], [5, "2026-07 Real"]];
+const testLabel = number => mockTests.find(([id]) => id === number)[1];
 
 const workbook = "新完全マスター";
 const practiceGroups = [
   ["structure", "Follow the argument", "文章のしくみ"],
   ["reference", "Find the reference", "指示語・指示内容"],
+  ["subject", "Identify who or what", "「だれが」「何が」「何を」などを問う"],
   ["meaning", "Interpret the wording", "下線部の意味"],
   ["reason", "Find the reason", "理由を問う"],
-  ["example", "Read the example", "例を問う"]
+  ["example", "Read the example", "例を問う"],
+  ["workbook-mock", "Workbook mock exam", "模擬試験"]
 ];
 
 function workbookCollection(key, label, title, japanese) {
@@ -70,6 +76,41 @@ let large = false;
 let activeWord;
 let pinned = false;
 
+const progressStorageKey = "n2-reading-room.progress.v1";
+const correctQuestions = new Set();
+const progressQuestionKey = (passage, question, index) => passage.id + ":" + (question.number || index + 1);
+try {
+  const saved = JSON.parse(localStorage.getItem(progressStorageKey) || "[]");
+  const validKeys = new Set(Object.values(readingCollections).flatMap(({items}) => items.flatMap(passage =>
+    (STUDY_QUESTIONS[passage.id] || passage.examQuestions || []).flatMap((question, index) =>
+      question.answer ? [progressQuestionKey(passage, question, index)] : []))));
+  if (Array.isArray(saved)) for (const key of saved) if (validKeys.has(key)) correctQuestions.add(key);
+} catch {
+  // Progress remains available in this tab when browser storage is unavailable.
+}
+
+function updatePassageCompletion(link, passage) {
+  const questions = STUDY_QUESTIONS[passage.id] || passage.examQuestions || [];
+  const complete = !passage.missing && questions.length > 0 && questions.every((question, index) =>
+    question.answer && correctQuestions.has(progressQuestionKey(passage, question, index)));
+  link.classList.toggle("is-complete", complete);
+  if (complete) link.setAttribute("aria-description", "All questions answered correctly");
+  else link.removeAttribute("aria-description");
+}
+
+function recordCorrectAnswer(passage, question, index) {
+  const key = progressQuestionKey(passage, question, index);
+  if (correctQuestions.has(key)) return;
+  correctQuestions.add(key);
+  try {
+    localStorage.setItem(progressStorageKey, JSON.stringify([...correctQuestions]));
+  } catch {
+    // Keep the current tab's progress even if it cannot be saved.
+  }
+  const link = [...categories.querySelectorAll(".passage-link")].find(link => link.dataset.passageId === passage.id);
+  if (link) updatePassageCompletion(link, passage);
+}
+
 function el(tag, className, value) {
   const item = document.createElement(tag);
   if (className) item.className = className;
@@ -103,6 +144,7 @@ function visible() {
 }
 
 function select(item, scroll = true, keepFocus = false) {
+  Flashcards.hide();
   current = item;
   collection = collectionOf(item);
   lastRead[collection] = item;
@@ -134,7 +176,7 @@ function renderCatalog() {
   }
   filters.hidden = practiceMode;
   filters.replaceChildren();
-  for (const [number, label] of (practiceMode ? [] : [[0, "All tests"], [1, "Test 1"], [2, "Test 2"], [3, "Test 3"]])) {
+  for (const [number, label] of (practiceMode ? [] : [[0, "All tests"], ...mockTests])) {
     const filter = button("", label, () => {
       test = number;
       const next = visible();
@@ -172,10 +214,12 @@ function renderCatalog() {
     const list = el("div", "passage-list" + (practiceMode ? " workbook-list" : ""));
     for (const passage of entries) {
       const link = button("passage-link", "", () => select(passage, true, true));
+      link.dataset.passageId = passage.id;
       link.setAttribute("aria-current", String(passage === current));
+      updatePassageCompletion(link, passage);
       const arrow = el("span", "arrow", "›");
       arrow.setAttribute("aria-hidden", "true");
-      link.append(el("small", "", practiceMode ? workbookLabel(passage) : "Test " + passage.test), el("span", "", passage.en), arrow);
+      link.append(el("small", "", practiceMode ? workbookLabel(passage) : testLabel(passage.test)), el("span", "", passage.en), arrow);
       if (passage.missing) link.classList.add("missing-link");
       list.append(link);
     }
@@ -201,12 +245,13 @@ function tool(icon, label, handler, pressed) {
 function tokensInto(element, segments) {
   for (const segment of segments) {
     if (typeof segment === "string") {
-      element.append(document.createTextNode(segment));
+      Flashcards.appendText(element, segment);
     } else {
       const [word, kana, meaning] = segment;
       const mark = el("span", "word", word);
       mark.dataset.kana = kana;
       mark.dataset.meaning = meaning;
+      Flashcards.markSaved(mark);
       mark.tabIndex = showWords ? 0 : -1;
       element.append(mark);
     }
@@ -217,17 +262,117 @@ function workbookLabel(passage) {
   return (passage.exerciseKind || "練習") + " " + passage.exercise;
 }
 
-function practiceQuestion([prompt, options, answer, explanation]) {
-  const exercise = el("section", "practice-question");
-  exercise.lang = "ja";
-  exercise.append(el("h3", "", "問題"), el("p", "", prompt));
-  const choices = el("ol");
-  for (const option of options) choices.append(el("li", "", option));
-  exercise.append(choices);
-  const solution = el("details");
-  solution.append(el("summary", "", "答えと解説"), el("p", "", answer + "．" + explanation));
-  exercise.append(solution);
-  return exercise;
+function passageQuestions(passage, references) {
+  const questions = STUDY_QUESTIONS[passage.id] || passage.examQuestions || [];
+  const section = el("section", "practice-question exam-questions");
+  section.setAttribute("aria-label", "Questions, answers, and explanations");
+  section.append(el("h3", "question-section-title", "Questions & explanations"));
+  section.append(el("p", "question-intro", "Choose an answer, then check the reasoning and the supporting text."));
+  for (const [index, question] of questions.entries()) {
+    const card = el("form", "question-card");
+    const fieldset = el("fieldset");
+    const legend = el("legend", "", "問" + (question.number || index + 1));
+    legend.lang = "ja";
+    const prompt = el("p", "question-prompt", question.prompt);
+    prompt.lang = "ja";
+    fieldset.append(legend, prompt);
+    const referenceEntries = references.get(question.number || index + 1);
+    if (referenceEntries) fieldset.append(QuestionReferences.links(referenceEntries));
+    if (question.origin === "supplementary") fieldset.append(el("p", "question-note", "Additional practice question"));
+    if (question.table) {
+      const wrapper = el("div", "table-scroll");
+      const table = el("table", "rates");
+      table.lang = "ja";
+      question.table.forEach((cells, i) => {
+        const row = table.insertRow();
+        for (const text of cells) {
+          const cell = el(i === 0 ? "th" : "td", "", text);
+          if (i === 0) cell.scope = "col";
+          row.append(cell);
+        }
+      });
+      wrapper.append(table);
+      fieldset.append(wrapper);
+    }
+    const choices = el("ol", "answer-options");
+    question.options.forEach((option, i) => {
+      const item = el("li");
+      const label = el("label", "answer-option");
+      label.lang = "ja";
+      const input = el("input");
+      input.type = "radio";
+      input.name = "answer-" + passage.id + "-" + index;
+      input.value = i + 1;
+      label.append(input, el("span", "option-number", i + 1), el("span", "", option));
+      item.append(label);
+      choices.append(item);
+    });
+    fieldset.append(choices);
+    const feedback = el("p", "answer-feedback");
+    feedback.setAttribute("role", "status");
+    const solution = el("details", "answer-solution");
+    const summary = el("summary", "", "Show answer & reasoning / 答えと解説");
+    solution.append(summary);
+    const solutionBody = el("div", "solution-body");
+    if (question.answer) {
+      solutionBody.append(el("strong", "correct-answer", "Answer: " + question.answer));
+      const answerText = el("p", "answer-text", question.options[question.answer - 1]);
+      answerText.lang = "ja";
+      solutionBody.append(answerText);
+    } else solutionBody.append(el("strong", "correct-answer", "Answer cannot be established from the available source"));
+    solutionBody.append(el("h4", "", question.answer ? "Why this answer fits" : "Why the answer is unavailable"), el("p", "", question.explanation));
+    if (question.evidence) {
+      solutionBody.append(el("h4", "", "Supporting text"));
+      const quotes = Array.isArray(question.evidence) ? question.evidence : [question.evidence];
+      for (const text of quotes) {
+        const quote = el("blockquote", "", text);
+        quote.lang = "ja";
+        solutionBody.append(quote);
+      }
+    }
+    if (question.optionReasons) {
+      solutionBody.append(el("h4", "", "Check every option"));
+      const reasons = el("ol", "option-reasons");
+      question.optionReasons.forEach((reason, i) => {
+        const item = el("li");
+        if (question.answer === i + 1) item.append(el("strong", "", "Correct. "));
+        item.append(document.createTextNode(reason));
+        reasons.append(item);
+      });
+      solutionBody.append(reasons);
+    }
+    if (question.note) solutionBody.append(el("p", "question-note", question.note));
+    solution.append(solutionBody);
+    const check = el("button", "check-answer", "Check answer");
+    check.type = "submit";
+    card.addEventListener("submit", event => {
+      event.preventDefault();
+      const selected = card.querySelector("input:checked");
+      if (!selected) {
+        feedback.textContent = "Choose an option first.";
+        choices.querySelector("input").focus();
+        return;
+      }
+      const correct = Number(selected.value) === question.answer;
+      if (correct) recordCorrectAnswer(passage, question, index);
+      feedback.textContent = question.answer ? (correct ? "Correct — option " : "The answer is option ") + question.answer + ". Read the explanation below." : "The source is incomplete, so this answer cannot be verified. See the explanation below.";
+      feedback.dataset.result = question.answer ? (correct ? "correct" : "incorrect") : "unavailable";
+      solution.open = true;
+      choices.querySelectorAll("label").forEach((label, i) => {
+        label.classList.toggle("is-correct", i + 1 === question.answer);
+        label.classList.toggle("is-incorrect", label.contains(selected) && !correct && !!question.answer);
+      });
+    });
+    card.addEventListener("change", () => {
+      feedback.textContent = "";
+      delete feedback.dataset.result;
+      choices.querySelectorAll("label").forEach(label => label.classList.remove("is-correct", "is-incorrect"));
+    });
+    card.append(fieldset, check, feedback, solution);
+    section.append(card);
+  }
+  section.append(el("p", "question-note", "Worked solutions explain the supplied text. They are study notes rather than a publisher's answer key."));
+  return section;
 }
 
 function renderPassage() {
@@ -236,7 +381,7 @@ function renderPassage() {
   const category = readingCollections[collection].groups.find(([id]) => id === current.group);
   const head = el("header", "reader-header");
   const crumbs = el("div", "crumbs");
-  const collectionLabel = current.question ? "Original practice" : practiceMode ? workbook : "Mock test " + current.test;
+  const collectionLabel = current.question ? "Original practice" : practiceMode ? workbook : testLabel(current.test);
   const exerciseLabel = practiceMode ? workbookLabel(current) : "問題 " + category[3] + (current.part ? " (" + current.part + ")" : "");
   crumbs.append(el("span", "", collectionLabel), el("span", "crumb-dot", "·"), el("span", "", category[1]), el("span", "crumb-dot", "·"), el("span", "", exerciseLabel));
   const title = el("h2", "", current.ja);
@@ -246,12 +391,6 @@ function renderPassage() {
 
   const body = el("article", "reading" + (large ? " large" : "") + (showWords ? "" : " plain"));
   body.lang = "ja";
-  if (current.missing) {
-    const notice = el("div", "missing");
-    notice.lang = "en";
-    notice.append(el("strong", "", "Passage missing from the PDF"), el("p", "", "Test 2 includes Question 58, but the notice it refers to is missing from the scan. The original scan shows the question."));
-    body.append(notice);
-  }
   let table;
   for (const [kind, segments] of current.blocks) {
     if (kind === "table") {
@@ -277,6 +416,7 @@ function renderPassage() {
     body.append(paragraph);
   }
 
+  const references = QuestionReferences.annotate(body, current);
   const scan = el("section", "scan-panel");
   scan.id = "passage-scan";
   scan.hidden = true;
@@ -286,13 +426,18 @@ function renderPassage() {
     if (!scan.hidden) {
       if (!scan.hasChildNodes()) {
         const book = practiceMode ? workbook + " · " : "";
-        for (const page of current.pages || [current.page]) {
+        const pages = SOURCE_SCAN_PAGES[current.id] || (current.pages || [current.page]).map(page => {
+          let path;
+          if (collection === "medium") path = "scans/medium-practice/" + page + ".jpg";
+          else if (current.pages) path = "scans/workbook-practice/" + page + ".jpg";
+          else if (practiceMode) path = "scans/practice/" + current.exercise + ".jpg";
+          else path = "scans/" + page + ".jpg";
+          return [path, page];
+        });
+        for (const [path, page] of pages) {
           scan.append(el("p", "", book + "PDF page " + page + " · Original passage layout"));
           const image = el("img");
-          if (collection === "medium") image.src = "scans/medium-practice/" + page + ".jpg";
-          else if (current.pages) image.src = "scans/workbook-practice/" + page + ".jpg";
-          else if (practiceMode) image.src = "scans/practice/" + current.exercise + ".jpg";
-          else image.src = "scans/" + page + ".jpg";
+          image.src = path;
           image.alt = "Original Japanese reading scan on PDF page " + page;
           scan.append(image);
         }
@@ -302,6 +447,12 @@ function renderPassage() {
   });
   source.setAttribute("aria-expanded", "false");
   source.setAttribute("aria-controls", scan.id);
+
+  const documentSource = current.sourceDocument ? el("a", "tool", "Original Word document ↓") : null;
+  if (documentSource) {
+    documentSource.href = current.sourceDocument;
+    documentSource.download = current.sourceDocument.split("/").pop();
+  }
 
   const tools = el("div", "tools");
   const hints = tool("words", "Vocabulary hints", () => {
@@ -318,8 +469,10 @@ function renderPassage() {
     closeGloss();
   }, large);
   if (!current.missing) tools.append(hints, size);
-  if (!current.question) tools.append(source);
+  if (documentSource) tools.append(documentSource);
+  else if (!current.question) tools.append(source);
   head.append(tools);
+  if (references.size) head.append(el("p", "question-reference-guide", "Highlighted phrases are referenced in the questions below. Repeated matches are numbered."));
 
   const nav = el("nav", "reader-nav");
   nav.setAttribute("aria-label", "Adjacent passages");
@@ -331,7 +484,7 @@ function renderPassage() {
   next.disabled = i === items.length - 1;
   nav.append(previous, next);
   reader.replaceChildren(head, body, scan, nav);
-  if (current.question) body.after(practiceQuestion(current.question));
+  body.after(passageQuestions(current, references));
 }
 
 function openGloss(word) {
@@ -385,6 +538,7 @@ reader.addEventListener("focusout", event => {
   if (event.target === activeWord && !pinned) closeGloss();
 });
 document.addEventListener("click", event => {
+  if (event.defaultPrevented) return;
   const word = event.target.closest(".word");
   if (word && showWords) {
     if (activeWord === word && pinned) closeGloss();
@@ -400,9 +554,16 @@ document.addEventListener("keydown", event => {
 window.addEventListener("resize", positionGloss);
 window.addEventListener("scroll", positionGloss, {passive:true});
 window.addEventListener("hashchange", () => {
+  if (location.hash === "#flashcards") {
+    closeGloss();
+    Flashcards.show();
+    return;
+  }
   test = 0;
   select(fromHash() || PASSAGES[0], false);
 });
 
 renderCatalog();
 renderPassage();
+Flashcards.init(() => current, Object.values(readingCollections).flatMap(value => value.items));
+if (location.hash === "#flashcards") Flashcards.show();
