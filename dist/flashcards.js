@@ -307,13 +307,17 @@ const Flashcards = (() => {
     page.hidden = true;
     document.querySelector(".workspace").hidden = false;
     document.querySelector(".intro").hidden = false;
+    document.querySelector(".study-navigation").hidden = false;
     document.querySelector("#reading-link").setAttribute("aria-current", "page");
     document.querySelector("#flashcards-link").removeAttribute("aria-current");
   }
   function show() {
+    const practiceHash = LanguagePractice.activeHash();
+    LanguagePractice.hide();
     document.querySelector(".workspace").hidden = true;
     document.querySelector(".intro").hidden = true;
-    document.querySelector("#reading-link").href = "#" + currentPassage().id;
+    document.querySelector(".study-navigation").hidden = true;
+    document.querySelector("#reading-link").href = practiceHash || "#" + currentPassage().id;
     document.querySelector("#reading-link").removeAttribute("aria-current");
     document.querySelector("#flashcards-link").setAttribute("aria-current", "page");
     page.hidden = false;

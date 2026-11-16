@@ -145,11 +145,14 @@ function visible() {
 
 function select(item, scroll = true, keepFocus = false) {
   Flashcards.hide();
+  LanguagePractice.hide();
   current = item;
   collection = collectionOf(item);
   lastRead[collection] = item;
   expanded.add(item.group);
   history.replaceState(null, "", "#" + item.id);
+  document.querySelector('.study-navigation [data-subject="reading"]').href = "#" + item.id;
+  document.querySelector("#reading-link").href = "#" + item.id;
   renderCatalog();
   renderPassage();
   if (scroll && matchMedia("(max-width:720px)").matches) {
@@ -559,6 +562,7 @@ window.addEventListener("hashchange", () => {
     Flashcards.show();
     return;
   }
+  if (LanguagePractice.route()) return;
   test = 0;
   select(fromHash() || PASSAGES[0], false);
 });
@@ -566,4 +570,6 @@ window.addEventListener("hashchange", () => {
 renderCatalog();
 renderPassage();
 Flashcards.init(() => current, Object.values(readingCollections).flatMap(value => value.items));
+document.querySelector('.study-navigation [data-subject="reading"]').href = "#" + current.id;
+LanguagePractice.init();
 if (location.hash === "#flashcards") Flashcards.show();
