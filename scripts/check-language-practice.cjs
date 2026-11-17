@@ -8,7 +8,32 @@ const {chromium} = require("playwright-core");
 const dist = path.join(__dirname, "..", "dist");
 const data = vm.createContext({});
 vm.runInContext(fs.readFileSync(path.join(dist, "language-tests.js"), "utf8"), data);
+for (const test of [1, 2, 3]) vm.runInContext(fs.readFileSync(path.join(dist, "test-" + test + "-study-notes.js"), "utf8"), data);
 const tests = JSON.parse(vm.runInContext("JSON.stringify(LANGUAGE_TESTS)", data));
+const notes = JSON.parse(vm.runInContext("JSON.stringify({1: TEST1_STUDY_NOTES, 2: TEST2_STUDY_NOTES, 3: TEST3_STUDY_NOTES})", data));
+for (const test of Object.values(tests)) {
+  assert.equal(Object.keys(notes[test.test]).length, 54, "Every Test " + test.test + " question needs detailed notes");
+  for (const question of test.questions) {
+    const [pattern, choices, assembly] = notes[test.test][question.number];
+    assert.ok(pattern.length > 40, question.id + ": missing study pattern");
+    assert.equal(choices.length, 4, question.id + ": explain every choice");
+    for (const [reason, usage, japanese, english] of choices) {
+      assert.ok(reason.length > 35 && usage.length > 25, question.id + ": missing reason or usage");
+      assert.match(japanese, /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u);
+      assert.ok(english.length > 10, question.id + ": missing example translation");
+    }
+    if (question.part === 8) {
+      assert.deepEqual([...assembly.order].sort(), [1, 2, 3, 4]);
+      assert.equal(assembly.order[assembly.star - 1], question.answer, question.id + ": incorrect star position");
+      for (const option of question.options) assert.ok(assembly.sentence.includes(option), question.id + ": missing phrase");
+      const slots = question.prompt.match(/＿＿|★/g);
+      assert.equal(assembly.star, slots.indexOf("★") + 1, question.id + ": star differs from source prompt");
+      let index = 0;
+      const assembled = question.prompt.replace(/＿＿|★/g, () => question.options[assembly.order[index++] - 1]);
+      assert.equal(assembly.sentence.replace(/[\s、]/g, ""), assembled.replace(/[\s、]/g, ""), question.id + ": assembled sentence differs from source prompt");
+    }
+  }
+}
 const expectedCounts = [5, 5, 5, 7, 5, 5, 12, 5, 5];
 for (const test of Object.values(tests)) {
   assert.equal(test.questions.length, 54);
@@ -37,7 +62,11 @@ assert.equal(tests[1].questions[0].answer, 3);
 assert.equal(tests[1].questions[1].answer, 2);
 assert.equal(tests[1].questions[11].answer, 4);
 assert.equal(tests[1].questions[41].answer, 2);
+assert.equal(tests[3].questions[42].options[2], "だっけ", "Test 3 Q43 follows the source wording");
+assert.equal(tests[3].questions[42].answer, 3, "Test 3 Q43 follows the printed key");
+assert.equal(tests[3].questions[47].answer, 2, "Test 3 Q48 follows the printed key");
 console.log("Language content: all 162 questions, nine question types per test, and original source assets verified.");
+console.log("Study notes: all 162 questions, 648 choice explanations with usage and translated examples, and 15 complete sentence orders verified.");
 
 (async () => {
   const browser = await chromium.launch({
@@ -79,9 +108,15 @@ console.log("Language content: all 162 questions, nine question types per test, 
         for (const question of questions) {
           await page.locator('.question-jump[data-question-id="' + question.id + '"]').click();
           assert.equal(await page.locator(".language-question legend").textContent(), "問" + question.number);
+          assert.equal(await page.locator(".study-choice").count(), 4, question.id + ": detailed notes coverage");
+          assert.equal(await page.locator(".study-example p[lang=ja]").count(), 4);
+          assert.equal(await page.locator(".study-example figcaption").count(), 4);
+          assert.equal(await page.locator(".study-choice-correct").count(), 1);
+          if (question.part === 8) assert.equal(await page.locator(".sentence-order .star-slot").count(), 1);
           await page.locator('.language-question input[value="' + question.answer + '"]').check();
           await page.locator(".language-question .check-answer").click();
           assert.equal(await page.locator(".language-question .answer-feedback").getAttribute("data-result"), "correct", question.id);
+          assert.equal(await page.locator(".detailed-study-notes").isVisible(), true, question.id + ": show notes after checking");
         }
         assert.match(await page.locator(".language-progress-label").textContent(), new RegExp("^" + questions.length + " / " + questions.length));
         assert.equal(await page.locator(".language-adjacent button").last().isDisabled(), true);
@@ -92,11 +127,14 @@ console.log("Language content: all 162 questions, nine question types per test, 
     await page.locator('.context-blank[aria-label="Go to question 54"]').click();
     assert.equal(await page.locator(".language-question legend").textContent(), "問54");
     await page.locator("#flashcards-link").click();
+    await page.locator("#language-practice").waitFor({state:"hidden"});
     assert.equal(await page.locator("#language-practice").isVisible(), false);
     assert.equal(await page.locator(".study-navigation").isVisible(), false);
     await page.locator("#reading-link").click();
+    await page.locator("#language-practice").waitFor({state:"visible"});
     assert.equal(await page.locator(".language-question legend").textContent(), "問54");
     await page.locator('.study-navigation [data-subject="reading"]').click();
+    await page.locator(".workspace").waitFor({state:"visible"});
     assert.equal(await page.locator(".workspace").isVisible(), true);
     assert.equal(await page.locator("#language-practice").isVisible(), false);
     await page.locator('.study-navigation [data-subject="vocabulary"]').click();
@@ -108,7 +146,7 @@ console.log("Language content: all 162 questions, nine question types per test, 
     assert.equal(await page.locator(".language-question legend").textContent(), "問1");
     for (const width of [1440, 768, 390, 320]) {
       await page.setViewportSize({width, height:1000});
-      for (const hash of ["test-1-kanji", "test-3-vocabulary-q28", "test-2-grammar-q52", "test-1-q10-1"]) {
+      for (const hash of ["test-1-kanji", "test-1-grammar-q47", "test-1-grammar-q54", "test-3-vocabulary-q28", "test-3-grammar-q48", "test-3-grammar-q54", "test-2-grammar-q52", "test-2-grammar-q46", "test-2-grammar-q43", "test-1-q10-1"]) {
         await page.goto(base + "/#" + hash);
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), "Overflow at " + width + ": " + hash);
       }

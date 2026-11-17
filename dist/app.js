@@ -144,6 +144,8 @@ function visible() {
 }
 
 function select(item, scroll = true, keepFocus = false) {
+  closeGloss();
+  Vocab2500Quiz.hide();
   Flashcards.hide();
   LanguagePractice.hide();
   current = item;
@@ -490,15 +492,29 @@ function renderPassage() {
   body.after(passageQuestions(current, references));
 }
 
-function openGloss(word) {
-  if (!showWords) return;
+function openGloss(word, pin = false) {
+  if (!showWords && word.closest("#reader")) return;
   if (activeWord && activeWord !== word) closeGloss();
   activeWord = word;
+  pinned = pin;
   word.classList.add("active");
   word.setAttribute("aria-describedby", gloss.id);
   const reading = el("strong", "", word.dataset.kana);
   reading.lang = "ja";
   gloss.replaceChildren(reading, el("span", "", word.dataset.meaning));
+  gloss.setAttribute("role", pin ? "dialog" : "tooltip");
+  if (pin) {
+    gloss.setAttribute("aria-label", "Vocabulary: " + word.textContent);
+    const saved = word.classList.contains("saved-word");
+    const save = button("gloss-save", saved ? "Saved to flashcards" : "Add to flashcards", event => {
+      event.stopPropagation();
+      Flashcards.save(word);
+      closeGloss();
+      word.focus({preventScroll:true});
+    });
+    save.disabled = saved;
+    gloss.append(save);
+  } else gloss.removeAttribute("aria-label");
   gloss.hidden = false;
   positionGloss();
 }
@@ -527,41 +543,76 @@ function closeGloss() {
   gloss.hidden = true;
 }
 
-reader.addEventListener("pointerover", event => {
-  const word = event.target.closest(".word");
-  if (event.pointerType === "mouse" && word && !pinned) openGloss(word);
-});
-reader.addEventListener("pointerout", event => {
-  if (event.pointerType === "mouse" && event.target === activeWord && !pinned && document.activeElement !== activeWord) closeGloss();
-});
-reader.addEventListener("focusin", event => {
-  if (event.target.matches(".word") && event.target.matches(":focus-visible")) openGloss(event.target);
-});
-reader.addEventListener("focusout", event => {
-  if (event.target === activeWord && !pinned) closeGloss();
-});
+for (const vocabularyRoot of [reader, document.querySelector("#language-practice")]) {
+  vocabularyRoot.addEventListener("pointerover", event => {
+    const word = event.target.closest(".word");
+    if (event.pointerType === "mouse" && word && !pinned) openGloss(word);
+  });
+  vocabularyRoot.addEventListener("pointerout", event => {
+    if (event.pointerType === "mouse" && event.target === activeWord && !pinned && document.activeElement !== activeWord) closeGloss();
+  });
+  vocabularyRoot.addEventListener("focusin", event => {
+    if (event.target.matches(".word") && event.target.matches(":focus-visible")) openGloss(event.target);
+  });
+  vocabularyRoot.addEventListener("focusout", event => {
+    if (event.target === activeWord && !pinned) closeGloss();
+  });
+}
+
 document.addEventListener("click", event => {
   if (event.defaultPrevented) return;
-  const word = event.target.closest(".word");
-  if (word && showWords) {
+  if (event.target.closest("#gloss")) return;
+  const word = event.target.closest("#reader .word, #language-practice .word");
+  if (word && (showWords || word.closest("#language-practice"))) {
+    // Opening a hint inside an answer label must not select that answer.
+    event.preventDefault();
     if (activeWord === word && pinned) closeGloss();
-    else {
-      openGloss(word);
-      pinned = true;
-    }
+    else openGloss(word, true);
   } else closeGloss();
 });
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape") closeGloss();
+  if (event.defaultPrevented) return;
+  if (event.key === "Escape") {
+    const word = activeWord;
+    const restoreFocus = gloss.contains(document.activeElement);
+    closeGloss();
+    if (restoreFocus && word) word.focus({preventScroll:true});
+  }
+  if (!event.altKey && (event.key === "Enter" || event.key === " ") &&
+      event.target.matches("#reader .word, #language-practice .word")) {
+    event.preventDefault();
+    openGloss(event.target, true);
+    gloss.querySelector("button")?.focus({preventScroll:true});
+  }
 });
 window.addEventListener("resize", positionGloss);
 window.addEventListener("scroll", positionGloss, {passive:true});
+let vocab2500ReturnHash = "#" + current.id;
+function showVocab2500() {
+  closeGloss();
+  const practiceLink = document.querySelector("#reading-link");
+  const previousDestination = practiceLink.getAttribute("href");
+  if (previousDestination && previousDestination !== "#vocab-2500") vocab2500ReturnHash = previousDestination;
+  // Flashcards.hide restores the reader panels; finish those calls before the
+  // quiz hides them. Preserve the last practice return-link destination.
+  Flashcards.hide();
+  LanguagePractice.hide();
+  Vocab2500Quiz.show();
+  // Flashcards can temporarily use Practice as a return-to-quiz link. Restore
+  // the prior study destination so that link can leave the quiz again.
+  practiceLink.setAttribute("href", vocab2500ReturnHash);
+}
 window.addEventListener("hashchange", () => {
+  if (location.hash === "#vocab-2500") {
+    showVocab2500();
+    return;
+  }
   if (location.hash === "#flashcards") {
     closeGloss();
     Flashcards.show();
     return;
   }
+  Vocab2500Quiz.hide();
   if (LanguagePractice.route()) return;
   test = 0;
   select(fromHash() || PASSAGES[0], false);
@@ -571,5 +622,7 @@ renderCatalog();
 renderPassage();
 Flashcards.init(() => current, Object.values(readingCollections).flatMap(value => value.items));
 document.querySelector('.study-navigation [data-subject="reading"]').href = "#" + current.id;
+Vocab2500Quiz.init();
 LanguagePractice.init();
 if (location.hash === "#flashcards") Flashcards.show();
+else if (location.hash === "#vocab-2500") showVocab2500();

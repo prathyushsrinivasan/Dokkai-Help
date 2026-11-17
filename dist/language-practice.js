@@ -82,6 +82,66 @@ const LanguagePractice = (() => {
     });
     return details;
   }
+  function detailedNotes(question) {
+    const notesByTest = {1: TEST1_STUDY_NOTES, 2: TEST2_STUDY_NOTES, 3: TEST3_STUDY_NOTES};
+    const notes = notesByTest[active.test]?.[question.number];
+    if (!notes) return null;
+    const [pattern, choices, assembly] = notes;
+    const section = node("section", "detailed-study-notes");
+    section.setAttribute("aria-label", "Detailed study notes for question " + question.number);
+    section.append(node("h4", "", "Pattern to remember"), node("p", "study-pattern", pattern));
+    if (assembly) {
+      section.append(node("h4", "", "Complete sentence"));
+      const sentence = node("blockquote", "assembled-sentence", assembly.sentence);
+      sentence.lang = "ja";
+      const order = node("ol", "sentence-order");
+      order.setAttribute("aria-label", "Correct phrase order");
+      assembly.order.forEach((option, index) => {
+        const slot = node("li", index + 1 === assembly.star ? "star-slot" : "");
+        slot.append(node("small", "", "Slot " + (index + 1) + (index + 1 === assembly.star ? " · ★" : "")));
+        const phrase = node("span", "", option + ". " + question.options[option - 1]);
+        phrase.lang = "ja";
+        slot.append(phrase);
+        order.append(slot);
+      });
+      section.append(sentence, order);
+    }
+    section.append(node("h4", "", "Understand every choice"));
+    const list = node("ol", "study-choices");
+    choices.forEach(([reason, usage, japanese, english], index) => {
+      const isAnswer = index + 1 === question.answer;
+      const item = node("li", "study-choice" + (isAnswer ? " study-choice-correct" : ""));
+      const heading = node("h5", "study-choice-heading");
+      heading.append(node("span", "study-choice-number", index + 1));
+      const phrase = node("span", "", question.options[index]);
+      phrase.lang = "ja";
+      heading.append(phrase, node("small", "study-choice-result", isAnswer ? (assembly ? "★ answer" : "Correct") : (assembly ? "Different slot" : "Other choice")));
+      const use = node("p", "study-usage");
+      use.append(node("strong", "", "Use / comparison: "), document.createTextNode(usage));
+      const example = node("figure", "study-example");
+      const jp = node("p", "", japanese);
+      jp.lang = "ja";
+      example.append(jp, node("figcaption", "", english));
+      item.append(heading, node("p", "study-choice-reason", reason), use, example);
+      list.append(item);
+    });
+    section.append(list);
+    const references = active.test === 2 ? TEST2_NOTE_REFERENCES[question.number] : null;
+    if (references) {
+      const links = node("p", "question-note study-references");
+      links.append(document.createTextNode("Further reading: "));
+      references.forEach(([label, url], index) => {
+        if (index) links.append(document.createTextNode(" · "));
+        const link = node("a", "", label);
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        links.append(link);
+      });
+      section.append(links);
+    }
+    return section;
+  }
   function renderQuestion(question) {
     const container = node("div", "language-question-area");
     const part = LANGUAGE_PARTS[question.part];
@@ -133,7 +193,7 @@ const LanguagePractice = (() => {
       input.name = question.id;
       input.value = index + 1;
       input.checked = response.choice === index + 1;
-      label.append(input, node("span", "option-number", index + 1), node("span", "", text));
+      label.append(input, node("span", "option-number", index + 1), node("span", "option-text", text));
       item.append(label);
       options.append(item);
     });
@@ -145,7 +205,10 @@ const LanguagePractice = (() => {
     const solution = node("details", "answer-solution");
     solution.append(node("summary", "", "Show answer & explanation / 答えと解説"));
     const reasoning = node("div", "solution-body");
-    reasoning.append(node("strong", "correct-answer", "Answer " + question.answer + " · " + question.options[question.answer - 1]), node("p", "", question.explanation), node("p", "question-note", "Answer verified against the printed key · PDF page " + LANGUAGE_TESTS[active.test].keyPage + ". Explanation is a study note."));
+    reasoning.append(node("strong", "correct-answer", "Answer " + question.answer + " · " + question.options[question.answer - 1]), node("p", "", question.explanation));
+    const notes = detailedNotes(question);
+    if (notes) reasoning.append(notes);
+    reasoning.append(node("p", "question-note", "Answer verified against the printed key · PDF page " + LANGUAGE_TESTS[active.test].keyPage + ". Explanations and additional examples are study notes."));
     solution.append(reasoning);
     const showResult = () => {
       const isCorrect = response.choice === question.answer;
@@ -194,6 +257,7 @@ const LanguagePractice = (() => {
     next.disabled = index === questions.length - 1;
     navigation.append(previous, node("span", "question-position", (index + 1) + " of " + questions.length), next);
     container.append(navigation);
+    Flashcards.annotate(container);
     return container;
   }
   function updateProgress() {
@@ -221,7 +285,8 @@ const LanguagePractice = (() => {
     const japanese = node("span", "", subject.ja);
     japanese.lang = "ja";
     heading.append(japanese, node("span", "", subject.en));
-    title.append(heading, node("p", "language-description", subject.description));
+    title.append(heading, node("p", "language-description", subject.description),
+      node("p", "vocabulary-guide", "Hover or tap underlined words for readings and meanings. Tap a word to add it to flashcards, or Alt + click (Option + click on Mac). Keyboard: Enter opens a word; Alt + Enter saves it."));
     const tests = node("nav", "language-tests");
     tests.setAttribute("aria-label", "Choose mock test");
     for (const test of [1, 2, 3]) {
@@ -260,6 +325,7 @@ const LanguagePractice = (() => {
   }
   function open(test, subject, number, focus = false) {
     closeGloss();
+    Vocab2500Quiz.hide();
     Flashcards.hide();
     const questions = questionsFor(test, subject);
     const selected = questions.find(question => question.number === (number || lastQuestion.get(test + subject))) || questions[0];
@@ -296,5 +362,10 @@ const LanguagePractice = (() => {
     });
     route();
   }
-  return {init, route, hide, activeHash: () => active ? address(active.test, active.subject, active.number) : null};
+  function currentSource() {
+    const subject = LANGUAGE_SECTIONS.find(section => section.id === active.subject);
+    return {id: address(active.test, active.subject, active.number).slice(1),
+      en: "Test " + active.test + " · " + subject.en + " · Question " + active.number};
+  }
+  return {init, route, hide, currentSource, activeHash: () => active ? address(active.test, active.subject, active.number) : null};
 })();

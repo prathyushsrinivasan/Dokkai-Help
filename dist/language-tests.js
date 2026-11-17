@@ -23,7 +23,7 @@ const LANGUAGE_PARTS = {
 const LANGUAGE_ANSWER_KEYS = {
   1: [[3,2,1,4,2],[4,1,3,2,3],[2,4,3,1,3],[2,3,1,4,1,2,3],[3,1,4,4,1],[2,4,3,2,4],[3,2,3,4,2,3,1,3,4,2,3,1],[3,1,3,4,1],[1,2,4,3,4]],
   2: [[2,4,1,3,4],[2,3,4,1,4],[3,1,2,1,4],[3,2,3,3,1,2,1],[3,1,4,3,2],[2,4,2,1,4],[3,3,4,3,1,4,1,2,3,3,2,2],[2,1,4,1,4],[1,4,2,2,2]],
-  3: [[3,4,1,3,1],[2,3,1,3,4],[4,2,1,4,1],[3,1,4,2,3,4,2],[2,3,2,4,2],[4,2,1,3,2],[3,1,2,4,1,3,1,3,2,2,4,1],[3,3,1,4,3],[3,4,2,1,3]]
+  3: [[3,4,1,3,1],[2,3,1,3,4],[4,2,1,4,1],[3,1,4,2,3,4,2],[2,3,2,4,2],[4,2,1,3,2],[3,1,2,4,1,3,1,3,2,2,3,1],[3,3,1,2,3],[3,4,2,1,3]]
 };
 
 // Each row: prompt, four source options separated by |, a worked study note.
@@ -90,9 +90,9 @@ const LANGUAGE_ROWS = {
     [
       ["いくらおいしいラーメンでも、2,000円も　＿＿　＿＿　★　＿＿　思わない。", "とは|まで|食べよう|払って", "Order: 払って → まで → 食べよう → とは. The sentence means I would not pay as much as 2,000 yen to eat it."],
       ["「練習でがんばれば、試合ではがんばるな」というのが、選手たち　＿＿　＿＿　★　＿＿　だった。", "の|への|コーチから|メッセージ", "Order: への → コーチから → の → メッセージ. 選手たちへのコーチからのメッセージ means a message from the coach to the players."],
-      ["M電器の創業者M氏は、自分が十分な教育を受けていない　＿＿　＿＿　★　＿＿　につながり、ビジネスを成功に導いたと言っている。", "こと|一生懸命勉強すること|が|こそ", "Order: こと → が → 一生懸命勉強すること → こそ. ことが links the lack of education to studying hard; こそ emphasizes that effort."],
+      ["M電器の創業者M氏は、自分が十分な教育を受けていない　＿＿　＿＿　★　＿＿　につながり、ビジネスを成功に導いたと言っている。", "こと|一生懸命勉強すること|が|こそ", "Order: こと → こそ → が → 一生懸命勉強すること. ことこそが emphasizes the lack of formal education as the very thing that led to studying hard."],
       ["人間が　＿＿　＿＿　★　＿＿　から、十分睡眠をとることで怒りを取り除くことができる。", "からだ|怒りっぽくなる|のは|疲れている", "Order: 怒りっぽくなる → のは → 疲れている → からだ. ～のは～からだ explains that fatigue causes irritability."],
-      ["自分と考え方が違う人と　＿＿　★　＿＿　＿＿　しない、そんな人が増えているような気がする。", "話そう|と|さえ|は", "Order: 話そう → と → さえ → は. 話そうとさえはしない means they do not even try to talk."]
+      ["自分と考え方が違う人と　＿＿　★　＿＿　＿＿　しない、そんな人が増えているような気がする。", "話そう|と|さえ|は", "Order: さえ → 話そう → と → は. 人とさえ話そうとはしない means they do not even try to talk with people whose thinking differs from theirs."]
     ]
   ],
   2: [
@@ -218,7 +218,7 @@ const LANGUAGE_ROWS = {
       ["このレポートは完璧にできていて、直す（　）。", "ようがない|ものがない|ところがない|どころじゃない", "直すところがない means there is no part that needs correcting, consistent with 完璧. 直しようがない would suggest no way to fix it."],
       ["両親がそばにいる（　）、子どもは安全に生活できるはずだ。", "限って|限り|に限って|に限り", "～限り means as long as a condition holds. The parents' presence is the condition for the child's safety."],
       ["友人の家に食事に招待されて行ったら、（　）ないほどの料理が出された。", "食べだせ|食べきれ|食べかけ|食べかね", "食べきれない means unable to eat it all. ～きる expresses completing an action, here finishing all the food."],
-      ["A「トムさんの誕生日、来週（　）？」\nB「そう、水曜日だよ。」", "っぽい|だったら|だらけ|っけ", "～っけ is used to check or recall information one has forgotten. The reply confirms the birthday is next week."],
+      ["A「トムさんの誕生日、来週（　）？」\nB「そう、水曜日だよ。」", "っぽい|だったら|だっけ|っけ", "～っけ is used to check or recall information one has forgotten. After the noun 来週, だっけ retains the copula だ. The reply confirms the birthday is next week."],
       ["（レストランで）\n客「すみません、お水もらえますか。」\nウェイター「はい、ただいま（　）ます。」", "お持ちし|お持ちになり|いただけ|持って行かれ", "お持ちします is the humble form of 持って行きます. The waiter respectfully describes their own action for the customer."]
     ],
     [

@@ -1,0 +1,3659 @@
+[
+  {
+    "id": "v0517",
+    "sourceNumber": "517",
+    "word": "取り上げる",
+    "reading": "とりあげる",
+    "meanings": [
+      "take up",
+      "take away"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      103
+    ]
+  },
+  {
+    "id": "v0518",
+    "sourceNumber": "518",
+    "word": "欠ける",
+    "reading": "かける",
+    "meanings": [
+      "miss",
+      "chip",
+      "lack"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      103
+    ]
+  },
+  {
+    "id": "v0519",
+    "sourceNumber": "519",
+    "word": "優秀な",
+    "reading": "ゆうしゅうな",
+    "meanings": [
+      "highly capable"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      103
+    ]
+  },
+  {
+    "id": "v0520",
+    "sourceNumber": "520",
+    "word": "修了〈する〉",
+    "reading": "しゅうりょう〈する〉",
+    "meanings": [
+      "completion"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      103
+    ]
+  },
+  {
+    "id": "v0521",
+    "sourceNumber": "521",
+    "word": "ふさわしい",
+    "reading": "ふさわしい",
+    "meanings": [
+      "suitable",
+      "fitting",
+      "appropriate"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      103
+    ]
+  },
+  {
+    "id": "v0522",
+    "sourceNumber": "522",
+    "word": "認識〈する〉",
+    "reading": "にんしき〈する〉",
+    "meanings": [
+      "realization"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      104
+    ]
+  },
+  {
+    "id": "v0523",
+    "sourceNumber": "523",
+    "word": "語学学校",
+    "reading": "ごがくがっこう",
+    "meanings": [
+      "language school"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      104
+    ]
+  },
+  {
+    "id": "v0524",
+    "sourceNumber": "524",
+    "word": "学ぶ",
+    "reading": "まなぶ",
+    "meanings": [
+      "learn"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      105
+    ]
+  },
+  {
+    "id": "v0525",
+    "sourceNumber": "525",
+    "word": "学習〈する〉",
+    "reading": "がくしゅう〈する〉",
+    "meanings": [
+      "learning"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      105
+    ]
+  },
+  {
+    "id": "v0526",
+    "sourceNumber": "526",
+    "word": "学力",
+    "reading": "がくりょく",
+    "meanings": [
+      "academic ability"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      105
+    ]
+  },
+  {
+    "id": "v0527",
+    "sourceNumber": "527",
+    "word": "教養",
+    "reading": "きょうよう",
+    "meanings": [
+      "education"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      105
+    ]
+  },
+  {
+    "id": "v0528",
+    "sourceNumber": "528",
+    "word": "参考書",
+    "reading": "さんこうしょ",
+    "meanings": [
+      "reference book"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      105
+    ]
+  },
+  {
+    "id": "v0529",
+    "sourceNumber": "529",
+    "word": "書き込む",
+    "reading": "かきこむ",
+    "meanings": [
+      "write down"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      105
+    ]
+  },
+  {
+    "id": "v0530",
+    "sourceNumber": "530",
+    "word": "書き取る",
+    "reading": "かきとる",
+    "meanings": [
+      "transcribe"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      105
+    ]
+  },
+  {
+    "id": "v0531",
+    "sourceNumber": "531",
+    "word": "記号",
+    "reading": "きごう",
+    "meanings": [
+      "symbol"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      106
+    ]
+  },
+  {
+    "id": "v0532",
+    "sourceNumber": "532",
+    "word": "図",
+    "reading": "ず",
+    "meanings": [
+      "diagram"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      106
+    ]
+  },
+  {
+    "id": "v0533",
+    "sourceNumber": "533",
+    "word": "下線",
+    "reading": "かせん",
+    "meanings": [
+      "underline"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      106
+    ]
+  },
+  {
+    "id": "v0534",
+    "sourceNumber": "534",
+    "word": "法則",
+    "reading": "ほうそく",
+    "meanings": [
+      "law",
+      "rule"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      106
+    ]
+  },
+  {
+    "id": "v0535",
+    "sourceNumber": "535",
+    "word": "志す",
+    "reading": "こころざす",
+    "meanings": [
+      "aspire"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      106
+    ]
+  },
+  {
+    "id": "v0536",
+    "sourceNumber": "536",
+    "word": "徹夜〈する〉",
+    "reading": "てつや〈する〉",
+    "meanings": [
+      "all night"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      106
+    ]
+  },
+  {
+    "id": "v0537",
+    "sourceNumber": "537",
+    "word": "上達〈する〉",
+    "reading": "じょうたつ〈する〉",
+    "meanings": [
+      "improvement"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      106
+    ]
+  },
+  {
+    "id": "v0538",
+    "sourceNumber": "538",
+    "word": "こつこつ［と］",
+    "reading": "こつこつ［と］",
+    "meanings": [
+      "diligently"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      107
+    ]
+  },
+  {
+    "id": "v0539",
+    "sourceNumber": "539",
+    "word": "地道な",
+    "reading": "じみちな",
+    "meanings": [
+      "steady",
+      "honest"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      107
+    ]
+  },
+  {
+    "id": "v0540",
+    "sourceNumber": "540",
+    "word": "根気",
+    "reading": "こんき",
+    "meanings": [
+      "patience"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      107
+    ]
+  },
+  {
+    "id": "v0541",
+    "sourceNumber": "541",
+    "word": "効率的な",
+    "reading": "こうりつてきな",
+    "meanings": [
+      "effective"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      107
+    ]
+  },
+  {
+    "id": "v0542",
+    "sourceNumber": "542",
+    "word": "旺盛な",
+    "reading": "おうせいな",
+    "meanings": [
+      "heartily"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      107
+    ]
+  },
+  {
+    "id": "v0543",
+    "sourceNumber": "543",
+    "word": "基礎",
+    "reading": "きそ",
+    "meanings": [
+      "basics"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      107
+    ]
+  },
+  {
+    "id": "v0544",
+    "sourceNumber": "544",
+    "word": "基本",
+    "reading": "きほん",
+    "meanings": [
+      "fundamentals"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      107
+    ]
+  },
+  {
+    "id": "v0545",
+    "sourceNumber": "545",
+    "word": "除く",
+    "reading": "のぞく",
+    "meanings": [
+      "aside from",
+      "excluding"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0546",
+    "sourceNumber": "546",
+    "word": "現状",
+    "reading": "げんじょう",
+    "meanings": [
+      "current situation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0547",
+    "sourceNumber": "547",
+    "word": "おろそかな",
+    "reading": "おろそかな",
+    "meanings": [
+      "neglecting"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0548",
+    "sourceNumber": "548",
+    "word": "可能〈な〉",
+    "reading": "かのう〈な〉",
+    "meanings": [
+      "possibility",
+      "possible"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0549",
+    "sourceNumber": "549",
+    "word": "実現〈する〉",
+    "reading": "じつげん〈する〉",
+    "meanings": [
+      "realization"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0550",
+    "sourceNumber": "550",
+    "word": "混同〈する〉",
+    "reading": "こんどう〈する〉",
+    "meanings": [
+      "confusion"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0551",
+    "sourceNumber": "551",
+    "word": "複数",
+    "reading": "ふくすう",
+    "meanings": [
+      "several"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0552",
+    "sourceNumber": "552",
+    "word": "活用〈する〉",
+    "reading": "かつよう〈する〉",
+    "meanings": [
+      "take advantage of"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      108
+    ]
+  },
+  {
+    "id": "v0553",
+    "sourceNumber": "553",
+    "word": "挑戦〈する〉",
+    "reading": "ちょうせん〈する〉",
+    "meanings": [
+      "challenge"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      109
+    ]
+  },
+  {
+    "id": "v0554",
+    "sourceNumber": "554",
+    "word": "範囲",
+    "reading": "はんい",
+    "meanings": [
+      "area"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      109
+    ]
+  },
+  {
+    "id": "v0555",
+    "sourceNumber": "555",
+    "word": "パターン",
+    "reading": "パターン",
+    "meanings": [
+      "pattern"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      109
+    ]
+  },
+  {
+    "id": "v0556",
+    "sourceNumber": "556",
+    "word": "あらゆる",
+    "reading": "あらゆる",
+    "meanings": [
+      "various"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      109
+    ]
+  },
+  {
+    "id": "v0557",
+    "sourceNumber": "557",
+    "word": "課題",
+    "reading": "かだい",
+    "meanings": [
+      "topic",
+      "issue"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      109
+    ]
+  },
+  {
+    "id": "v0558",
+    "sourceNumber": "558",
+    "word": "段落",
+    "reading": "だんらく",
+    "meanings": [
+      "paragraph"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      109
+    ]
+  },
+  {
+    "id": "v0559",
+    "sourceNumber": "559",
+    "word": "箇所",
+    "reading": "かしょ",
+    "meanings": [
+      "place"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      109
+    ]
+  },
+  {
+    "id": "v0560",
+    "sourceNumber": "560",
+    "word": "用紙",
+    "reading": "ようし",
+    "meanings": [
+      "sheet"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      110
+    ]
+  },
+  {
+    "id": "v0561",
+    "sourceNumber": "561",
+    "word": "応用〈する〉",
+    "reading": "おうよう〈する〉",
+    "meanings": [
+      "application"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      110
+    ]
+  },
+  {
+    "id": "v0562",
+    "sourceNumber": "562",
+    "word": "選択〈する〉",
+    "reading": "せんたく〈する〉",
+    "meanings": [
+      "selection"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      110
+    ]
+  },
+  {
+    "id": "v0563",
+    "sourceNumber": "563",
+    "word": "当てはまる",
+    "reading": "あてはまる",
+    "meanings": [
+      "fit"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      110
+    ]
+  },
+  {
+    "id": "v0564",
+    "sourceNumber": "564",
+    "word": "述べる",
+    "reading": "のべる",
+    "meanings": [
+      "say"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      110
+    ]
+  },
+  {
+    "id": "v0565",
+    "sourceNumber": "565",
+    "word": "言い換える",
+    "reading": "いいかえる",
+    "meanings": [
+      "say differently"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      110
+    ]
+  },
+  {
+    "id": "v0566",
+    "sourceNumber": "566",
+    "word": "考え込む",
+    "reading": "かんがえこむ",
+    "meanings": [
+      "get caught up in one's thoughts"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      110
+    ]
+  },
+  {
+    "id": "v0567",
+    "sourceNumber": "567",
+    "word": "限る",
+    "reading": "かぎる",
+    "meanings": [
+      "limit"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      111
+    ]
+  },
+  {
+    "id": "v0568",
+    "sourceNumber": "568",
+    "word": "紛らわしい",
+    "reading": "まぎらわしい",
+    "meanings": [
+      "confusing"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      111
+    ]
+  },
+  {
+    "id": "v0569",
+    "sourceNumber": "569",
+    "word": "さっぱり（～ない）",
+    "reading": "さっぱり（～ない）",
+    "meanings": [
+      "at all"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      111
+    ]
+  },
+  {
+    "id": "v0570",
+    "sourceNumber": "570",
+    "word": "勘",
+    "reading": "かん",
+    "meanings": [
+      "hunch"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      111
+    ]
+  },
+  {
+    "id": "v0571",
+    "sourceNumber": "571",
+    "word": "本番",
+    "reading": "ほんばん",
+    "meanings": [
+      "real stage",
+      "real part"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      111
+    ]
+  },
+  {
+    "id": "v0572",
+    "sourceNumber": "572",
+    "word": "迫る",
+    "reading": "せまる",
+    "meanings": [
+      "approach"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      111
+    ]
+  },
+  {
+    "id": "v0573",
+    "sourceNumber": "573",
+    "word": "必死な",
+    "reading": "ひっしな",
+    "meanings": [
+      "desperate"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      111
+    ]
+  },
+  {
+    "id": "v0574",
+    "sourceNumber": "574",
+    "word": "いっせいに",
+    "reading": "いっせいに",
+    "meanings": [
+      "all at once"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      112
+    ]
+  },
+  {
+    "id": "v0575",
+    "sourceNumber": "575",
+    "word": "終了〈する〉",
+    "reading": "しゅうりょう〈する〉",
+    "meanings": [
+      "finished"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      112
+    ]
+  },
+  {
+    "id": "v0576",
+    "sourceNumber": "576",
+    "word": "回収〈する〉",
+    "reading": "かいしゅう〈する〉",
+    "meanings": [
+      "retrieve",
+      "collect"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      112
+    ]
+  },
+  {
+    "id": "v0577",
+    "sourceNumber": "577",
+    "word": "採点〈する〉",
+    "reading": "さいてん〈する〉",
+    "meanings": [
+      "grade"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      112
+    ]
+  },
+  {
+    "id": "v0578",
+    "sourceNumber": "578",
+    "word": "確実な",
+    "reading": "かくじつな",
+    "meanings": [
+      "definitely"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      112
+    ]
+  },
+  {
+    "id": "v0579",
+    "sourceNumber": "579",
+    "word": "受講〈する〉",
+    "reading": "じゅこう〈する〉",
+    "meanings": [
+      "attending the lecture"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      113
+    ]
+  },
+  {
+    "id": "v0580",
+    "sourceNumber": "580",
+    "word": "書き留める",
+    "reading": "かきとめる",
+    "meanings": [
+      "write down"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      113
+    ]
+  },
+  {
+    "id": "v0581",
+    "sourceNumber": "581",
+    "word": "目標",
+    "reading": "もくひょう",
+    "meanings": [
+      "goal",
+      "target"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      113
+    ]
+  },
+  {
+    "id": "v0582",
+    "sourceNumber": "582",
+    "word": "心構え",
+    "reading": "こころがまえ",
+    "meanings": [
+      "frame of mind"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      113
+    ]
+  },
+  {
+    "id": "v0583",
+    "sourceNumber": "583",
+    "word": "学問",
+    "reading": "がくもん",
+    "meanings": [
+      "learning",
+      "study"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      113
+    ]
+  },
+  {
+    "id": "v0584",
+    "sourceNumber": "584",
+    "word": "分野",
+    "reading": "ぶんや",
+    "meanings": [
+      "field"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      113
+    ]
+  },
+  {
+    "id": "v0585",
+    "sourceNumber": "585",
+    "word": "取り組む",
+    "reading": "とりくむ",
+    "meanings": [
+      "engage"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      113
+    ]
+  },
+  {
+    "id": "v0586",
+    "sourceNumber": "586",
+    "word": "意欲",
+    "reading": "いよく",
+    "meanings": [
+      "enthusiasm"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0587",
+    "sourceNumber": "587",
+    "word": "思いつく",
+    "reading": "おもいつく",
+    "meanings": [
+      "come up with"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0588",
+    "sourceNumber": "588",
+    "word": "発明〈する〉",
+    "reading": "はつめい〈する〉",
+    "meanings": [
+      "invention"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0589",
+    "sourceNumber": "589",
+    "word": "分析〈する〉",
+    "reading": "ぶんせき〈する〉",
+    "meanings": [
+      "analysis"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0590",
+    "sourceNumber": "590",
+    "word": "継続〈する〉",
+    "reading": "けいぞく〈する〉",
+    "meanings": [
+      "continuity"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0591",
+    "sourceNumber": "591",
+    "word": "ほんの",
+    "reading": "ほんの",
+    "meanings": [
+      "just"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0592",
+    "sourceNumber": "592",
+    "word": "受け入れる",
+    "reading": "うけいれる",
+    "meanings": [
+      "accept"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0593",
+    "sourceNumber": "593",
+    "word": "キャンパス",
+    "reading": "キャンパス",
+    "meanings": [
+      "campus"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      114
+    ]
+  },
+  {
+    "id": "v0594",
+    "sourceNumber": "594",
+    "word": "休講〈する〉",
+    "reading": "きゅうこう〈する〉",
+    "meanings": [
+      "canceled class"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0595",
+    "sourceNumber": "595",
+    "word": "講師",
+    "reading": "こうし",
+    "meanings": [
+      "lecturer"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0596",
+    "sourceNumber": "596",
+    "word": "学会",
+    "reading": "がっかい",
+    "meanings": [
+      "academic conference"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0597",
+    "sourceNumber": "597",
+    "word": "わずか［な／に］",
+    "reading": "わずか［な／に］",
+    "meanings": [
+      "few",
+      "only little bit"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0598",
+    "sourceNumber": "598",
+    "word": "論理的な",
+    "reading": "ろんりてきな",
+    "meanings": [
+      "logical"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0599",
+    "sourceNumber": "599",
+    "word": "論じる",
+    "reading": "ろんじる",
+    "meanings": [
+      "argue",
+      "reason"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0600",
+    "sourceNumber": "600",
+    "word": "引用〈する〉",
+    "reading": "いんよう〈する〉",
+    "meanings": [
+      "quote"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0601",
+    "sourceNumber": "601",
+    "word": "訳す",
+    "reading": "やくす",
+    "meanings": [
+      "translate"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0602",
+    "sourceNumber": "602",
+    "word": "編集〈する〉",
+    "reading": "へんしゅう〈する〉",
+    "meanings": [
+      "edit"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      115
+    ]
+  },
+  {
+    "id": "v0603",
+    "sourceNumber": "603",
+    "word": "要旨",
+    "reading": "ようし",
+    "meanings": [
+      "summary"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      116
+    ]
+  },
+  {
+    "id": "v0604",
+    "sourceNumber": "604",
+    "word": "明確な",
+    "reading": "めいかくな",
+    "meanings": [
+      "clear"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      116
+    ]
+  },
+  {
+    "id": "v0605",
+    "sourceNumber": "605",
+    "word": "挙げる",
+    "reading": "あげる",
+    "meanings": [
+      "raise",
+      "name"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      116
+    ]
+  },
+  {
+    "id": "v0606",
+    "sourceNumber": "606",
+    "word": "用いる",
+    "reading": "もちいる",
+    "meanings": [
+      "use"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      116
+    ]
+  },
+  {
+    "id": "v0607",
+    "sourceNumber": "607",
+    "word": "手書き",
+    "reading": "てがき",
+    "meanings": [
+      "handwritten"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      116
+    ]
+  },
+  {
+    "id": "v0608",
+    "sourceNumber": "608",
+    "word": "一気に",
+    "reading": "いっきに",
+    "meanings": [
+      "all at once"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      116
+    ]
+  },
+  {
+    "id": "v0609",
+    "sourceNumber": "609",
+    "word": "完成〈する〉",
+    "reading": "かんせい〈する〉",
+    "meanings": [
+      "completion"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      116
+    ]
+  },
+  {
+    "id": "v0610",
+    "sourceNumber": "610",
+    "word": "起動〈する〉",
+    "reading": "きどう〈する〉",
+    "meanings": [
+      "start"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0611",
+    "sourceNumber": "611",
+    "word": "本体",
+    "reading": "ほんたい",
+    "meanings": [
+      "main unit"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0612",
+    "sourceNumber": "612",
+    "word": "キーボード",
+    "reading": "キーボード",
+    "meanings": [
+      "keyboard"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0613",
+    "sourceNumber": "613",
+    "word": "ディスプレイ",
+    "reading": "ディスプレイ",
+    "meanings": [
+      "display"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0614",
+    "sourceNumber": "614",
+    "word": "接続〈する〉",
+    "reading": "せつぞく〈する〉",
+    "meanings": [
+      "connection"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0615",
+    "sourceNumber": "615",
+    "word": "検索〈する〉",
+    "reading": "けんさく〈する〉",
+    "meanings": [
+      "search"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0616",
+    "sourceNumber": "616",
+    "word": "転送〈する〉",
+    "reading": "てんそう〈する〉",
+    "meanings": [
+      "forward"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0617",
+    "sourceNumber": "617",
+    "word": "文書",
+    "reading": "ぶんしょ",
+    "meanings": [
+      "sentence"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0618",
+    "sourceNumber": "618",
+    "word": "設定〈する〉",
+    "reading": "せってい〈する〉",
+    "meanings": [
+      "setup"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      117
+    ]
+  },
+  {
+    "id": "v0619",
+    "sourceNumber": "619",
+    "word": "余白",
+    "reading": "よはく",
+    "meanings": [
+      "margin"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0620",
+    "sourceNumber": "620",
+    "word": "フォント",
+    "reading": "フォント",
+    "meanings": [
+      "font"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0621",
+    "sourceNumber": "621",
+    "word": "カーソル",
+    "reading": "カーソル",
+    "meanings": [
+      "cursor"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0622",
+    "sourceNumber": "622",
+    "word": "改行〈する〉",
+    "reading": "かいぎょう〈する〉",
+    "meanings": [
+      "new sentence"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0623",
+    "sourceNumber": "623",
+    "word": "区切る",
+    "reading": "くぎる",
+    "meanings": [
+      "separate"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0624",
+    "sourceNumber": "624",
+    "word": "貼り付ける",
+    "reading": "はりつける",
+    "meanings": [
+      "paste"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0625",
+    "sourceNumber": "625",
+    "word": "強調〈する〉",
+    "reading": "きょうちょう〈する〉",
+    "meanings": [
+      "emphasize"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0626",
+    "sourceNumber": "626",
+    "word": "拡大〈する〉",
+    "reading": "かくだい〈する〉",
+    "meanings": [
+      "enlarge"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0627",
+    "sourceNumber": "627",
+    "word": "消去〈する〉",
+    "reading": "しょうきょ〈する〉",
+    "meanings": [
+      "delete"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      118
+    ]
+  },
+  {
+    "id": "v0628",
+    "sourceNumber": "628",
+    "word": "上書き保存〈する〉",
+    "reading": "うわがきほぞん〈する〉",
+    "meanings": [
+      "overwrite save"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      119
+    ]
+  },
+  {
+    "id": "v0629",
+    "sourceNumber": "629",
+    "word": "順序",
+    "reading": "じゅんじょ",
+    "meanings": [
+      "order"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      119
+    ]
+  },
+  {
+    "id": "v0630",
+    "sourceNumber": "630",
+    "word": "印刷〈する〉",
+    "reading": "いんさつ〈する〉",
+    "meanings": [
+      "print"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      119
+    ]
+  },
+  {
+    "id": "v0631",
+    "sourceNumber": "631",
+    "word": "プリンター",
+    "reading": "プリンター",
+    "meanings": [
+      "printer"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      119
+    ]
+  },
+  {
+    "id": "v0632",
+    "sourceNumber": "632",
+    "word": "インク",
+    "reading": "インク",
+    "meanings": [
+      "ink"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      119
+    ]
+  },
+  {
+    "id": "v0633",
+    "sourceNumber": "633",
+    "word": "求人",
+    "reading": "きゅうじん",
+    "meanings": [
+      "employment offers"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      121
+    ]
+  },
+  {
+    "id": "v0634",
+    "sourceNumber": "634",
+    "word": "志望〈する〉",
+    "reading": "しぼう〈する〉",
+    "meanings": [
+      "desire"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      121
+    ]
+  },
+  {
+    "id": "v0635",
+    "sourceNumber": "635",
+    "word": "エントリー〈する〉",
+    "reading": "エントリー〈する〉",
+    "meanings": [
+      "apply"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      121
+    ]
+  },
+  {
+    "id": "v0636",
+    "sourceNumber": "636",
+    "word": "携わる",
+    "reading": "たずさわる",
+    "meanings": [
+      "take part",
+      "be involved"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      121
+    ]
+  },
+  {
+    "id": "v0637",
+    "sourceNumber": "637",
+    "word": "生かす",
+    "reading": "いかす",
+    "meanings": [
+      "take advantage of"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      121
+    ]
+  },
+  {
+    "id": "v0638",
+    "sourceNumber": "638",
+    "word": "貴社",
+    "reading": "きしゃ",
+    "meanings": [
+      "your esteemed company"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      121
+    ]
+  },
+  {
+    "id": "v0639",
+    "sourceNumber": "639",
+    "word": "御中",
+    "reading": "おんちゅう",
+    "meanings": [
+      "and Company",
+      "Messrs",
+      "for the attention of ..."
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      122
+    ]
+  },
+  {
+    "id": "v0640",
+    "sourceNumber": "640",
+    "word": "動機",
+    "reading": "どうき",
+    "meanings": [
+      "motive"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      122
+    ]
+  },
+  {
+    "id": "v0641",
+    "sourceNumber": "641",
+    "word": "熱意",
+    "reading": "ねつい",
+    "meanings": [
+      "enthusiasm"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      122
+    ]
+  },
+  {
+    "id": "v0642",
+    "sourceNumber": "642",
+    "word": "学歴",
+    "reading": "がくれき",
+    "meanings": [
+      "academic background"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      122
+    ]
+  },
+  {
+    "id": "v0643",
+    "sourceNumber": "643",
+    "word": "不問",
+    "reading": "ふもん",
+    "meanings": [
+      "unmentioned"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      122
+    ]
+  },
+  {
+    "id": "v0644",
+    "sourceNumber": "644",
+    "word": "制限〈する〉",
+    "reading": "せいげん〈する〉",
+    "meanings": [
+      "limit"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      122
+    ]
+  },
+  {
+    "id": "v0645",
+    "sourceNumber": "645",
+    "word": "特技",
+    "reading": "とくぎ",
+    "meanings": [
+      "one's strong point",
+      "special ability"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      123
+    ]
+  },
+  {
+    "id": "v0646",
+    "sourceNumber": "646",
+    "word": "協調〈する〉",
+    "reading": "きょうちょう〈する〉",
+    "meanings": [
+      "cooperation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      123
+    ]
+  },
+  {
+    "id": "v0647",
+    "sourceNumber": "647",
+    "word": "肝心な",
+    "reading": "かんじんな",
+    "meanings": [
+      "vital"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      123
+    ]
+  },
+  {
+    "id": "v0648",
+    "sourceNumber": "648",
+    "word": "精一杯",
+    "reading": "せいいっぱい",
+    "meanings": [
+      "to the best of my ability"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      123
+    ]
+  },
+  {
+    "id": "v0649",
+    "sourceNumber": "649",
+    "word": "アピール〈する〉",
+    "reading": "アピール〈する〉",
+    "meanings": [
+      "appeal"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      123
+    ]
+  },
+  {
+    "id": "v0650",
+    "sourceNumber": "650",
+    "word": "対応〈する〉",
+    "reading": "たいおう〈する〉",
+    "meanings": [
+      "respond"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      123
+    ]
+  },
+  {
+    "id": "v0651",
+    "sourceNumber": "651",
+    "word": "合同〈する〉",
+    "reading": "ごうどう〈する〉",
+    "meanings": [
+      "joint"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      123
+    ]
+  },
+  {
+    "id": "v0652",
+    "sourceNumber": "652",
+    "word": "望ましい",
+    "reading": "のぞましい",
+    "meanings": [
+      "desirable"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      124
+    ]
+  },
+  {
+    "id": "v0653",
+    "sourceNumber": "653",
+    "word": "好ましい",
+    "reading": "このましい",
+    "meanings": [
+      "preferable"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      124
+    ]
+  },
+  {
+    "id": "v0654",
+    "sourceNumber": "654",
+    "word": "公平〈な〉",
+    "reading": "こうへい〈な〉",
+    "meanings": [
+      "fair"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      124
+    ]
+  },
+  {
+    "id": "v0655",
+    "sourceNumber": "655",
+    "word": "せめて",
+    "reading": "せめて",
+    "meanings": [
+      "at least"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      124
+    ]
+  },
+  {
+    "id": "v0656",
+    "sourceNumber": "656",
+    "word": "受け取る",
+    "reading": "うけとる",
+    "meanings": [
+      "receive"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      124
+    ]
+  },
+  {
+    "id": "v0657",
+    "sourceNumber": "657",
+    "word": "内定〈する〉",
+    "reading": "ないてい〈する〉",
+    "meanings": [
+      "official job offer"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      124
+    ]
+  },
+  {
+    "id": "v0658",
+    "sourceNumber": "658",
+    "word": "辞退〈する〉",
+    "reading": "じたい〈する〉",
+    "meanings": [
+      "decline"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      124
+    ]
+  },
+  {
+    "id": "v0659",
+    "sourceNumber": "659",
+    "word": "契約〈する〉",
+    "reading": "けいやく〈する〉",
+    "meanings": [
+      "contract"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      125
+    ]
+  },
+  {
+    "id": "v0660",
+    "sourceNumber": "660",
+    "word": "入社〈する〉",
+    "reading": "にゅうしゃ〈する〉",
+    "meanings": [
+      "joining the company"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      125
+    ]
+  },
+  {
+    "id": "v0661",
+    "sourceNumber": "661",
+    "word": "心得る",
+    "reading": "こころえる",
+    "meanings": [
+      "be aware of"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      125
+    ]
+  },
+  {
+    "id": "v0662",
+    "sourceNumber": "662",
+    "word": "社会人",
+    "reading": "しゃかいじん",
+    "meanings": [
+      "an adult",
+      "a full-fledged member of society"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      125
+    ]
+  },
+  {
+    "id": "v0663",
+    "sourceNumber": "663",
+    "word": "自覚〈する〉",
+    "reading": "じかく〈する〉",
+    "meanings": [
+      "self-awareness"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      125
+    ]
+  },
+  {
+    "id": "v0664",
+    "sourceNumber": "664",
+    "word": "いよいよ",
+    "reading": "いよいよ",
+    "meanings": [
+      "finally"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      125
+    ]
+  },
+  {
+    "id": "v0665",
+    "sourceNumber": "665",
+    "word": "大企業",
+    "reading": "だいきぎょう",
+    "meanings": [
+      "large companies"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "v0666",
+    "sourceNumber": "666",
+    "word": "大手",
+    "reading": "おおて",
+    "meanings": [
+      "major"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "v0667",
+    "sourceNumber": "667",
+    "word": "代表〈する〉",
+    "reading": "だいひょう〈する〉",
+    "meanings": [
+      "representative"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "v0668",
+    "sourceNumber": "668",
+    "word": "民間",
+    "reading": "みんかん",
+    "meanings": [
+      "private sector"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "v0669",
+    "sourceNumber": "669",
+    "word": "組織",
+    "reading": "そしき",
+    "meanings": [
+      "organization"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "v0670",
+    "sourceNumber": "670",
+    "word": "従業員",
+    "reading": "じゅうぎょういん",
+    "meanings": [
+      "employee"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "v0671",
+    "sourceNumber": "671",
+    "word": "新入社員",
+    "reading": "しんにゅうしゃいん",
+    "meanings": [
+      "new employee"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "v0672",
+    "sourceNumber": "672",
+    "word": "派遣社員",
+    "reading": "はけんしゃいん",
+    "meanings": [
+      "temporary employee"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0673",
+    "sourceNumber": "673",
+    "word": "オーナー",
+    "reading": "オーナー",
+    "meanings": [
+      "owner"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0674",
+    "sourceNumber": "674",
+    "word": "重役",
+    "reading": "じゅうやく",
+    "meanings": [
+      "executive"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0675",
+    "sourceNumber": "675",
+    "word": "オフィス",
+    "reading": "オフィス",
+    "meanings": [
+      "office"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0676",
+    "sourceNumber": "676",
+    "word": "支給〈する〉",
+    "reading": "しきゅう〈する〉",
+    "meanings": [
+      "provision"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0677",
+    "sourceNumber": "677",
+    "word": "出世〈する〉",
+    "reading": "しゅっせ〈する〉",
+    "meanings": [
+      "climbing the corporate ladder"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0678",
+    "sourceNumber": "678",
+    "word": "昇進〈する〉",
+    "reading": "しょうしん〈する〉",
+    "meanings": [
+      "promotion"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0679",
+    "sourceNumber": "679",
+    "word": "転勤〈する〉",
+    "reading": "てんきん〈する〉",
+    "meanings": [
+      "relocation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      128
+    ]
+  },
+  {
+    "id": "v0680",
+    "sourceNumber": "680",
+    "word": "赴任〈する〉",
+    "reading": "ふにん〈する〉",
+    "meanings": [
+      "take up the post"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      129
+    ]
+  },
+  {
+    "id": "v0681",
+    "sourceNumber": "681",
+    "word": "有給休暇",
+    "reading": "ゆうきゅうきゅうか",
+    "meanings": [
+      "paid leave"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      129
+    ]
+  },
+  {
+    "id": "v0682",
+    "sourceNumber": "682",
+    "word": "人事",
+    "reading": "じんじ",
+    "meanings": [
+      "personnel"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      129
+    ]
+  },
+  {
+    "id": "v0683",
+    "sourceNumber": "683",
+    "word": "人材",
+    "reading": "じんざい",
+    "meanings": [
+      "talented persons"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      129
+    ]
+  },
+  {
+    "id": "v0684",
+    "sourceNumber": "684",
+    "word": "人手",
+    "reading": "ひとで",
+    "meanings": [
+      "manpower"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      129
+    ]
+  },
+  {
+    "id": "v0685",
+    "sourceNumber": "685",
+    "word": "モニター",
+    "reading": "モニター",
+    "meanings": [
+      "monitor"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      129
+    ]
+  },
+  {
+    "id": "v0686",
+    "sourceNumber": "686",
+    "word": "業績",
+    "reading": "ぎょうせき",
+    "meanings": [
+      "business results"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      129
+    ]
+  },
+  {
+    "id": "v0687",
+    "sourceNumber": "687",
+    "word": "資本",
+    "reading": "しほん",
+    "meanings": [
+      "capital"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      130
+    ]
+  },
+  {
+    "id": "v0688",
+    "sourceNumber": "688",
+    "word": "方針",
+    "reading": "ほうしん",
+    "meanings": [
+      "policy"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      130
+    ]
+  },
+  {
+    "id": "v0689",
+    "sourceNumber": "689",
+    "word": "我々",
+    "reading": "われわれ",
+    "meanings": [
+      "our"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      130
+    ]
+  },
+  {
+    "id": "v0690",
+    "sourceNumber": "690",
+    "word": "製品",
+    "reading": "せいひん",
+    "meanings": [
+      "product"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      130
+    ]
+  },
+  {
+    "id": "v0691",
+    "sourceNumber": "691",
+    "word": "売れ行き",
+    "reading": "うれゆき",
+    "meanings": [
+      "sales demand"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      130
+    ]
+  },
+  {
+    "id": "v0692",
+    "sourceNumber": "692",
+    "word": "売り上げ",
+    "reading": "うりあげ",
+    "meanings": [
+      "sales"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      130
+    ]
+  },
+  {
+    "id": "v0693",
+    "sourceNumber": "693",
+    "word": "コスト",
+    "reading": "コスト",
+    "meanings": [
+      "cost"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      130
+    ]
+  },
+  {
+    "id": "v0694",
+    "sourceNumber": "694",
+    "word": "果たす",
+    "reading": "はたす",
+    "meanings": [
+      "fulfill"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      131
+    ]
+  },
+  {
+    "id": "v0695",
+    "sourceNumber": "695",
+    "word": "得る",
+    "reading": "える",
+    "meanings": [
+      "receive"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      131
+    ]
+  },
+  {
+    "id": "v0696",
+    "sourceNumber": "696",
+    "word": "認める",
+    "reading": "みとめる",
+    "meanings": [
+      "allow",
+      "acknowledge"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      131
+    ]
+  },
+  {
+    "id": "v0697",
+    "sourceNumber": "697",
+    "word": "ビジネス",
+    "reading": "ビジネス",
+    "meanings": [
+      "business"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      132
+    ]
+  },
+  {
+    "id": "v0698",
+    "sourceNumber": "698",
+    "word": "就く",
+    "reading": "つく",
+    "meanings": [
+      "take up a job"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      132
+    ]
+  },
+  {
+    "id": "v0699",
+    "sourceNumber": "699",
+    "word": "生きがい",
+    "reading": "いきがい",
+    "meanings": [
+      "purpose of living"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      132
+    ]
+  },
+  {
+    "id": "v0700",
+    "sourceNumber": "700",
+    "word": "やりがい",
+    "reading": "やりがい",
+    "meanings": [
+      "rewarding"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      132
+    ]
+  },
+  {
+    "id": "v0701",
+    "sourceNumber": "701",
+    "word": "抱く",
+    "reading": "いだく",
+    "meanings": [
+      "hold"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      132
+    ]
+  },
+  {
+    "id": "v0702",
+    "sourceNumber": "702",
+    "word": "打ち合わせ〈する〉",
+    "reading": "うちあわせ〈する〉",
+    "meanings": [
+      "meeting"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      132
+    ]
+  },
+  {
+    "id": "v0703",
+    "sourceNumber": "703",
+    "word": "アポイント",
+    "reading": "アポイント",
+    "meanings": [
+      "appointment"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      132
+    ]
+  },
+  {
+    "id": "v0704",
+    "sourceNumber": "704",
+    "word": "応対〈する〉",
+    "reading": "おうたい〈する〉",
+    "meanings": [
+      "handling",
+      "responding"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0705",
+    "sourceNumber": "705",
+    "word": "伝言〈する〉",
+    "reading": "でんごん〈する〉",
+    "meanings": [
+      "message"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0706",
+    "sourceNumber": "706",
+    "word": "改めて",
+    "reading": "あらためて",
+    "meanings": [
+      "again",
+      "once again",
+      "formally"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0707",
+    "sourceNumber": "707",
+    "word": "じかに",
+    "reading": "じかに",
+    "meanings": [
+      "directly"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0708",
+    "sourceNumber": "708",
+    "word": "プロジェクト",
+    "reading": "プロジェクト",
+    "meanings": [
+      "project"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0709",
+    "sourceNumber": "709",
+    "word": "意図〈する〉",
+    "reading": "いと〈する〉",
+    "meanings": [
+      "intention"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0710",
+    "sourceNumber": "710",
+    "word": "新たな",
+    "reading": "あらたな",
+    "meanings": [
+      "new"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0711",
+    "sourceNumber": "711",
+    "word": "組む",
+    "reading": "くむ",
+    "meanings": [
+      "join"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      133
+    ]
+  },
+  {
+    "id": "v0712",
+    "sourceNumber": "712",
+    "word": "取り引き〈する〉",
+    "reading": "とりひき〈する〉",
+    "meanings": [
+      "deal"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0713",
+    "sourceNumber": "713",
+    "word": "依頼〈する〉",
+    "reading": "いらい〈する〉",
+    "meanings": [
+      "request"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0714",
+    "sourceNumber": "714",
+    "word": "任せる",
+    "reading": "まかせる",
+    "meanings": [
+      "put in charge"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0715",
+    "sourceNumber": "715",
+    "word": "引き受ける",
+    "reading": "ひきうける",
+    "meanings": [
+      "accept"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0716",
+    "sourceNumber": "716",
+    "word": "こなす",
+    "reading": "こなす",
+    "meanings": [
+      "manage",
+      "cope with"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0717",
+    "sourceNumber": "717",
+    "word": "成果",
+    "reading": "せいか",
+    "meanings": [
+      "achievement"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0718",
+    "sourceNumber": "718",
+    "word": "達成〈する〉",
+    "reading": "たっせい〈する〉",
+    "meanings": [
+      "achievement"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0719",
+    "sourceNumber": "719",
+    "word": "作業〈する〉",
+    "reading": "さぎょう〈する〉",
+    "meanings": [
+      "work"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0720",
+    "sourceNumber": "720",
+    "word": "保留〈する〉",
+    "reading": "ほりゅう〈する〉",
+    "meanings": [
+      "withhold",
+      "on hold"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      134
+    ]
+  },
+  {
+    "id": "v0721",
+    "sourceNumber": "721",
+    "word": "やり直す",
+    "reading": "やりなおす",
+    "meanings": [
+      "redo"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0722",
+    "sourceNumber": "722",
+    "word": "件",
+    "reading": "けん",
+    "meanings": [
+      "case"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0723",
+    "sourceNumber": "723",
+    "word": "急用",
+    "reading": "きゅうよう",
+    "meanings": [
+      "emergency"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0724",
+    "sourceNumber": "724",
+    "word": "至急",
+    "reading": "しきゅう",
+    "meanings": [
+      "urgently"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0725",
+    "sourceNumber": "725",
+    "word": "手順",
+    "reading": "てじゅん",
+    "meanings": [
+      "process"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0726",
+    "sourceNumber": "726",
+    "word": "移動〈する〉",
+    "reading": "いどう〈する〉",
+    "meanings": [
+      "moving"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0727",
+    "sourceNumber": "727",
+    "word": "大工",
+    "reading": "だいく",
+    "meanings": [
+      "carpenter"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0728",
+    "sourceNumber": "728",
+    "word": "ガードマン",
+    "reading": "ガードマン",
+    "meanings": [
+      "security guard"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      135
+    ]
+  },
+  {
+    "id": "v0729",
+    "sourceNumber": "729",
+    "word": "地位",
+    "reading": "ちい",
+    "meanings": [
+      "position"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      136
+    ]
+  },
+  {
+    "id": "v0730",
+    "sourceNumber": "730",
+    "word": "目上",
+    "reading": "めうえ",
+    "meanings": [
+      "someone who is your senior"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      136
+    ]
+  },
+  {
+    "id": "v0731",
+    "sourceNumber": "731",
+    "word": "敬意",
+    "reading": "けいい",
+    "meanings": [
+      "sense of respect"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      136
+    ]
+  },
+  {
+    "id": "v0732",
+    "sourceNumber": "732",
+    "word": "敬う",
+    "reading": "うやまう",
+    "meanings": [
+      "respect"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      136
+    ]
+  },
+  {
+    "id": "v0733",
+    "sourceNumber": "733",
+    "word": "的確な",
+    "reading": "てきかくな",
+    "meanings": [
+      "accurate"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      136
+    ]
+  },
+  {
+    "id": "v0734",
+    "sourceNumber": "734",
+    "word": "忠告〈する〉",
+    "reading": "ちゅうこく〈する〉",
+    "meanings": [
+      "warning"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      136
+    ]
+  },
+  {
+    "id": "v0735",
+    "sourceNumber": "735",
+    "word": "サポート〈する〉",
+    "reading": "サポート〈する〉",
+    "meanings": [
+      "support"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      136
+    ]
+  },
+  {
+    "id": "v0736",
+    "sourceNumber": "736",
+    "word": "いばる",
+    "reading": "いばる",
+    "meanings": [
+      "be bossy"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0737",
+    "sourceNumber": "737",
+    "word": "押し付ける",
+    "reading": "おしつける",
+    "meanings": [
+      "press"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0738",
+    "sourceNumber": "738",
+    "word": "ご無沙汰〈する〉",
+    "reading": "ごぶさた〈する〉",
+    "meanings": [
+      "not in contact for a long time"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0739",
+    "sourceNumber": "739",
+    "word": "恐縮〈する〉",
+    "reading": "きょうしゅく〈する〉",
+    "meanings": [
+      "feel ashamed",
+      "feel humbled",
+      "feel obliged"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0740",
+    "sourceNumber": "740",
+    "word": "信頼〈する〉",
+    "reading": "しんらい〈する〉",
+    "meanings": [
+      "trust"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0741",
+    "sourceNumber": "741",
+    "word": "従う",
+    "reading": "したがう",
+    "meanings": [
+      "follow"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0742",
+    "sourceNumber": "742",
+    "word": "うなずく",
+    "reading": "うなずく",
+    "meanings": [
+      "nod"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0743",
+    "sourceNumber": "743",
+    "word": "反論〈する〉",
+    "reading": "はんろん〈する〉",
+    "meanings": [
+      "argue"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0744",
+    "sourceNumber": "744",
+    "word": "わびる",
+    "reading": "わびる",
+    "meanings": [
+      "apologize"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      137
+    ]
+  },
+  {
+    "id": "v0745",
+    "sourceNumber": "745",
+    "word": "やる気",
+    "reading": "やるき",
+    "meanings": [
+      "eagerness"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0746",
+    "sourceNumber": "746",
+    "word": "お世辞",
+    "reading": "おせじ",
+    "meanings": [
+      "flattery"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0747",
+    "sourceNumber": "747",
+    "word": "ごまをする",
+    "reading": "ごまをする",
+    "meanings": [
+      "flatter"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0748",
+    "sourceNumber": "748",
+    "word": "上等な",
+    "reading": "じょうとうな",
+    "meanings": [
+      "good quality"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0749",
+    "sourceNumber": "749",
+    "word": "苦痛",
+    "reading": "くつう",
+    "meanings": [
+      "pain"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0750",
+    "sourceNumber": "750",
+    "word": "夫人",
+    "reading": "ふじん",
+    "meanings": [
+      "wife of",
+      "Mrs."
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0751",
+    "sourceNumber": "751",
+    "word": "ベテラン",
+    "reading": "ベテラン",
+    "meanings": [
+      "veteran"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0752",
+    "sourceNumber": "752",
+    "word": "平社員",
+    "reading": "ひらしゃいん",
+    "meanings": [
+      "employee with no title"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      138
+    ]
+  },
+  {
+    "id": "v0753",
+    "sourceNumber": "753",
+    "word": "退職〈する〉",
+    "reading": "たいしょく〈する〉",
+    "meanings": [
+      "resignation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      140
+    ]
+  },
+  {
+    "id": "v0754",
+    "sourceNumber": "754",
+    "word": "転職〈する〉",
+    "reading": "てんしょく〈する〉",
+    "meanings": [
+      "changing jobs"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      140
+    ]
+  },
+  {
+    "id": "v0755",
+    "sourceNumber": "755",
+    "word": "首になる",
+    "reading": "くびになる",
+    "meanings": [
+      "be fired",
+      "get sacked"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      140
+    ]
+  },
+  {
+    "id": "v0756",
+    "sourceNumber": "756",
+    "word": "リストラ〈する〉",
+    "reading": "リストラ〈する〉",
+    "meanings": [
+      "layoff"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      140
+    ]
+  },
+  {
+    "id": "v0757",
+    "sourceNumber": "757",
+    "word": "独立〈する〉",
+    "reading": "どくりつ〈する〉",
+    "meanings": [
+      "starting one's own business"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      140
+    ]
+  },
+  {
+    "id": "v0758",
+    "sourceNumber": "758",
+    "word": "着々［と］",
+    "reading": "ちゃくちゃく［と］",
+    "meanings": [
+      "steadily"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      140
+    ]
+  },
+  {
+    "id": "v0759",
+    "sourceNumber": "759",
+    "word": "フリー〈な〉",
+    "reading": "フリー〈な〉",
+    "meanings": [
+      "free",
+      "freely"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      140
+    ]
+  },
+  {
+    "id": "v0760",
+    "sourceNumber": "760",
+    "word": "不平",
+    "reading": "ふへい",
+    "meanings": [
+      "complaint",
+      "gripes"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      141
+    ]
+  },
+  {
+    "id": "v0761",
+    "sourceNumber": "761",
+    "word": "満足〈な／する〉",
+    "reading": "まんぞく〈な／する〉",
+    "meanings": [
+      "satisfaction",
+      "satisfied"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      141
+    ]
+  },
+  {
+    "id": "v0762",
+    "sourceNumber": "762",
+    "word": "辛抱〈する〉",
+    "reading": "しんぼう〈する〉",
+    "meanings": [
+      "perseverance"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      141
+    ]
+  },
+  {
+    "id": "v0763",
+    "sourceNumber": "763",
+    "word": "ぐっと",
+    "reading": "ぐっと",
+    "meanings": [
+      "with a gulp"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      141
+    ]
+  },
+  {
+    "id": "v0764",
+    "sourceNumber": "764",
+    "word": "負う",
+    "reading": "おう",
+    "meanings": [
+      "shoulder (the blame/responsibility)"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      141
+    ]
+  },
+  {
+    "id": "v0765",
+    "sourceNumber": "765",
+    "word": "溶け込む",
+    "reading": "とけこむ",
+    "meanings": [
+      "blend in"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      141
+    ]
+  },
+  {
+    "id": "v0766",
+    "sourceNumber": "766",
+    "word": "やむを得ず",
+    "reading": "やむをえず",
+    "meanings": [
+      "out of necessity"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      141
+    ]
+  },
+  {
+    "id": "v0767",
+    "sourceNumber": "767",
+    "word": "立ち上げる",
+    "reading": "たちあげる",
+    "meanings": [
+      "start up",
+      "boot up"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      142
+    ]
+  },
+  {
+    "id": "v0768",
+    "sourceNumber": "768",
+    "word": "試みる",
+    "reading": "こころみる",
+    "meanings": [
+      "attempt"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      142
+    ]
+  },
+  {
+    "id": "v0769",
+    "sourceNumber": "769",
+    "word": "専念〈する〉",
+    "reading": "せんねん〈する〉",
+    "meanings": [
+      "concentrate"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      142
+    ]
+  },
+  {
+    "id": "v0770",
+    "sourceNumber": "770",
+    "word": "悔やむ",
+    "reading": "くやむ",
+    "meanings": [
+      "regret"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      142
+    ]
+  },
+  {
+    "id": "v0771",
+    "sourceNumber": "771",
+    "word": "見送る",
+    "reading": "みおくる",
+    "meanings": [
+      "forego",
+      "sent off"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      142
+    ]
+  },
+  {
+    "id": "v0772",
+    "sourceNumber": "772",
+    "word": "逃す",
+    "reading": "のがす",
+    "meanings": [
+      "miss"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      142
+    ]
+  },
+  {
+    "id": "v0773",
+    "sourceNumber": "773",
+    "word": "重なる",
+    "reading": "かさなる",
+    "meanings": [
+      "pile up"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      142
+    ]
+  },
+  {
+    "id": "v0774",
+    "sourceNumber": "774",
+    "word": "引き止める",
+    "reading": "ひきとめる",
+    "meanings": [
+      "restrain",
+      "detain"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "会社で",
+    "pdfPages": [
+      143
+    ]
+  }
+]

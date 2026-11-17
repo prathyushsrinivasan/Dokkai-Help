@@ -1,0 +1,3683 @@
+[
+  {
+    "id": "v0259",
+    "sourceNumber": "259",
+    "word": "いずれ",
+    "reading": "いずれ",
+    "meanings": [
+      "eventually",
+      "some day"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      55
+    ]
+  },
+  {
+    "id": "v0260",
+    "sourceNumber": "260",
+    "word": "今後",
+    "reading": "こんご",
+    "meanings": [
+      "hereafter",
+      "from now on"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      55
+    ]
+  },
+  {
+    "id": "v0261",
+    "sourceNumber": "261",
+    "word": "すでに",
+    "reading": "すでに",
+    "meanings": [
+      "already"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      55
+    ]
+  },
+  {
+    "id": "v0262",
+    "sourceNumber": "262",
+    "word": "あらかじめ",
+    "reading": "あらかじめ",
+    "meanings": [
+      "in advance"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      55
+    ]
+  },
+  {
+    "id": "v0263",
+    "sourceNumber": "263",
+    "word": "従来",
+    "reading": "じゅうらい",
+    "meanings": [
+      "past",
+      "up to now"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      55
+    ]
+  },
+  {
+    "id": "v0264",
+    "sourceNumber": "264",
+    "word": "あくる～",
+    "reading": "あくる～",
+    "meanings": [
+      "next"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      55
+    ]
+  },
+  {
+    "id": "v0265",
+    "sourceNumber": "265",
+    "word": "一時",
+    "reading": "いちじ",
+    "meanings": [
+      "moment",
+      "momentarily"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      56
+    ]
+  },
+  {
+    "id": "v0266",
+    "sourceNumber": "266",
+    "word": "一生",
+    "reading": "いっしょう",
+    "meanings": [
+      "all one's life",
+      "rest of my life"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      56
+    ]
+  },
+  {
+    "id": "v0267",
+    "sourceNumber": "267",
+    "word": "永遠に",
+    "reading": "えいえんに",
+    "meanings": [
+      "forever",
+      "eternally"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "暮らし",
+    "pdfPages": [
+      56
+    ]
+  },
+  {
+    "id": "v0268",
+    "sourceNumber": "268",
+    "word": "夜明け",
+    "reading": "よあけ",
+    "meanings": [
+      "daybreak"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      59
+    ]
+  },
+  {
+    "id": "v0269",
+    "sourceNumber": "269",
+    "word": "起床〈する〉",
+    "reading": "きしょう〈する〉",
+    "meanings": [
+      "uprise"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      59
+    ]
+  },
+  {
+    "id": "v0270",
+    "sourceNumber": "270",
+    "word": "もたれる",
+    "reading": "もたれる",
+    "meanings": [
+      "lean on something",
+      "being heavy"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      59
+    ]
+  },
+  {
+    "id": "v0271",
+    "sourceNumber": "271",
+    "word": "フレッシュな",
+    "reading": "フレッシュな",
+    "meanings": [
+      "fresh"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      59
+    ]
+  },
+  {
+    "id": "v0272",
+    "sourceNumber": "272",
+    "word": "乳製品",
+    "reading": "にゅうせいひん",
+    "meanings": [
+      "dairy product"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      59
+    ]
+  },
+  {
+    "id": "v0273",
+    "sourceNumber": "273",
+    "word": "洗い物",
+    "reading": "あらいもの",
+    "meanings": [
+      "dirty dishes",
+      "laundry (for clothes)"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      59
+    ]
+  },
+  {
+    "id": "v0274",
+    "sourceNumber": "274",
+    "word": "欠かす",
+    "reading": "かかす",
+    "meanings": [
+      "miss"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      59
+    ]
+  },
+  {
+    "id": "v0275",
+    "sourceNumber": "275",
+    "word": "配達〈する〉",
+    "reading": "はいたつ〈する〉",
+    "meanings": [
+      "delivery"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0276",
+    "sourceNumber": "276",
+    "word": "見出し",
+    "reading": "みだし",
+    "meanings": [
+      "headline"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0277",
+    "sourceNumber": "277",
+    "word": "一切（～ない）",
+    "reading": "いっさい（～ない）",
+    "meanings": [
+      "totally",
+      "all"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0278",
+    "sourceNumber": "278",
+    "word": "合間",
+    "reading": "あいま",
+    "meanings": [
+      "in between"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0279",
+    "sourceNumber": "279",
+    "word": "てきぱき[と]〈する〉",
+    "reading": "てきぱき[と]〈する〉",
+    "meanings": [
+      "swiftly"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0280",
+    "sourceNumber": "280",
+    "word": "間",
+    "reading": "ま",
+    "meanings": [
+      "interval",
+      "opening",
+      "gap",
+      "pause"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0281",
+    "sourceNumber": "281",
+    "word": "周辺",
+    "reading": "しゅうへん",
+    "meanings": [
+      "surroundings",
+      "surrounding area"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0282",
+    "sourceNumber": "282",
+    "word": "周囲",
+    "reading": "しゅうい",
+    "meanings": [
+      "circumference"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0283",
+    "sourceNumber": "283",
+    "word": "あと",
+    "reading": "あと",
+    "meanings": [
+      "after",
+      "later"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      60
+    ]
+  },
+  {
+    "id": "v0284",
+    "sourceNumber": "284",
+    "word": "すれ違う",
+    "reading": "すれちがう",
+    "meanings": [
+      "pass by one another"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      61
+    ]
+  },
+  {
+    "id": "v0285",
+    "sourceNumber": "285",
+    "word": "はう",
+    "reading": "はう",
+    "meanings": [
+      "crawl"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      61
+    ]
+  },
+  {
+    "id": "v0286",
+    "sourceNumber": "286",
+    "word": "替える",
+    "reading": "かえる",
+    "meanings": [
+      "change"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      61
+    ]
+  },
+  {
+    "id": "v0287",
+    "sourceNumber": "287",
+    "word": "整える",
+    "reading": "ととのえる",
+    "meanings": [
+      "straighten",
+      "tidy",
+      "set"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      61
+    ]
+  },
+  {
+    "id": "v0288",
+    "sourceNumber": "288",
+    "word": "ろくに（～ない）",
+    "reading": "ろくに（～ない）",
+    "meanings": [
+      "properly"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      61
+    ]
+  },
+  {
+    "id": "v0289",
+    "sourceNumber": "289",
+    "word": "めりはり",
+    "reading": "めりはり",
+    "meanings": [
+      "modulation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0290",
+    "sourceNumber": "290",
+    "word": "何度も",
+    "reading": "なんども",
+    "meanings": [
+      "many times"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0291",
+    "sourceNumber": "291",
+    "word": "ほぼ",
+    "reading": "ほぼ",
+    "meanings": [
+      "almost"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0292",
+    "sourceNumber": "292",
+    "word": "寄り道〈する〉",
+    "reading": "よりみち〈する〉",
+    "meanings": [
+      "dropping by"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0293",
+    "sourceNumber": "293",
+    "word": "食物",
+    "reading": "しょくもつ",
+    "meanings": [
+      "food"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0294",
+    "sourceNumber": "294",
+    "word": "換気〈する〉",
+    "reading": "かんき〈する〉",
+    "meanings": [
+      "ventilation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0295",
+    "sourceNumber": "295",
+    "word": "いったん",
+    "reading": "いったん",
+    "meanings": [
+      "temporarily"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0296",
+    "sourceNumber": "296",
+    "word": "物干し",
+    "reading": "ものほし",
+    "meanings": [
+      "drying rack"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      62
+    ]
+  },
+  {
+    "id": "v0297",
+    "sourceNumber": "297",
+    "word": "食卓",
+    "reading": "しょくたく",
+    "meanings": [
+      "dinner table"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      63
+    ]
+  },
+  {
+    "id": "v0298",
+    "sourceNumber": "298",
+    "word": "後回し",
+    "reading": "あとまわし",
+    "meanings": [
+      "postpone"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      63
+    ]
+  },
+  {
+    "id": "v0299",
+    "sourceNumber": "299",
+    "word": "削る",
+    "reading": "けずる",
+    "meanings": [
+      "cut back",
+      "shave"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      63
+    ]
+  },
+  {
+    "id": "v0300",
+    "sourceNumber": "300",
+    "word": "かなえる",
+    "reading": "かなえる",
+    "meanings": [
+      "make come true",
+      "grant"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      63
+    ]
+  },
+  {
+    "id": "v0301",
+    "sourceNumber": "301",
+    "word": "調節〈する〉",
+    "reading": "ちょうせつ〈する〉",
+    "meanings": [
+      "adjustment",
+      "regulation"
+    ],
+    "meaningOrigin": "original-gloss",
+    "chapter": "家で",
+    "pdfPages": [
+      63
+    ]
+  },
+  {
+    "id": "v0302",
+    "sourceNumber": "302",
+    "word": "ゆったり[と]〈する〉",
+    "reading": "ゆったり[と]〈する〉",
+    "meanings": [
+      "relaxed",
+      "loose"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      63
+    ]
+  },
+  {
+    "id": "v0303",
+    "sourceNumber": "303",
+    "word": "売り買い〈する〉",
+    "reading": "うりかい〈する〉",
+    "meanings": [
+      "sell and buy"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      63
+    ]
+  },
+  {
+    "id": "v0304",
+    "sourceNumber": "304",
+    "word": "思い浮かべる",
+    "reading": "おもいうかべる",
+    "meanings": [
+      "recollect"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      64
+    ]
+  },
+  {
+    "id": "v0305",
+    "sourceNumber": "305",
+    "word": "独り言",
+    "reading": "ひとりごと",
+    "meanings": [
+      "talking to oneself"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      64
+    ]
+  },
+  {
+    "id": "v0306",
+    "sourceNumber": "306",
+    "word": "風呂場",
+    "reading": "ふろば",
+    "meanings": [
+      "bathroom"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      64
+    ]
+  },
+  {
+    "id": "v0307",
+    "sourceNumber": "307",
+    "word": "かぐ",
+    "reading": "かぐ",
+    "meanings": [
+      "smell"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      64
+    ]
+  },
+  {
+    "id": "v0308",
+    "sourceNumber": "308",
+    "word": "寝つき",
+    "reading": "ねつき",
+    "meanings": [
+      "quality of sleep"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      64
+    ]
+  },
+  {
+    "id": "v0309",
+    "sourceNumber": "309",
+    "word": "用心〈する〉",
+    "reading": "ようじん〈する〉",
+    "meanings": [
+      "caution"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      64
+    ]
+  },
+  {
+    "id": "v0310",
+    "sourceNumber": "310",
+    "word": "メッセージ",
+    "reading": "メッセージ",
+    "meanings": [
+      "message"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      64
+    ]
+  },
+  {
+    "id": "v0311",
+    "sourceNumber": "311",
+    "word": "炊事〈する〉",
+    "reading": "すいじ〈する〉",
+    "meanings": [
+      "cooking"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0312",
+    "sourceNumber": "312",
+    "word": "献立",
+    "reading": "こんだて",
+    "meanings": [
+      "menu"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0313",
+    "sourceNumber": "313",
+    "word": "リクエスト〈する〉",
+    "reading": "リクエスト〈する〉",
+    "meanings": [
+      "request"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0314",
+    "sourceNumber": "314",
+    "word": "流し",
+    "reading": "ながし",
+    "meanings": [
+      "sink"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0315",
+    "sourceNumber": "315",
+    "word": "ちぎる",
+    "reading": "ちぎる",
+    "meanings": [
+      "tear"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0316",
+    "sourceNumber": "316",
+    "word": "冷ます",
+    "reading": "さます",
+    "meanings": [
+      "cool down"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0317",
+    "sourceNumber": "317",
+    "word": "煮える",
+    "reading": "にえる",
+    "meanings": [
+      "boil"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0318",
+    "sourceNumber": "318",
+    "word": "味付け〈する〉",
+    "reading": "あじつけ〈する〉",
+    "meanings": [
+      "seasoning"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      65
+    ]
+  },
+  {
+    "id": "v0319",
+    "sourceNumber": "319",
+    "word": "薄める",
+    "reading": "うすめる",
+    "meanings": [
+      "dilute"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0320",
+    "sourceNumber": "320",
+    "word": "甘み",
+    "reading": "あまみ",
+    "meanings": [
+      "sweetness"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0321",
+    "sourceNumber": "321",
+    "word": "工夫〈する〉",
+    "reading": "くふう〈する〉",
+    "meanings": [
+      "device",
+      "solving ingeniously"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0322",
+    "sourceNumber": "322",
+    "word": "添える",
+    "reading": "そえる",
+    "meanings": [
+      "garnish"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0323",
+    "sourceNumber": "323",
+    "word": "挟む",
+    "reading": "はさむ",
+    "meanings": [
+      "insert",
+      "interpose"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0324",
+    "sourceNumber": "324",
+    "word": "加減〈する〉",
+    "reading": "かげん〈する〉",
+    "meanings": [
+      "degree",
+      "just the right amount of"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0325",
+    "sourceNumber": "325",
+    "word": "固まる",
+    "reading": "かたまる",
+    "meanings": [
+      "harden",
+      "become firm"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0326",
+    "sourceNumber": "326",
+    "word": "なめる",
+    "reading": "なめる",
+    "meanings": [
+      "lick"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      66
+    ]
+  },
+  {
+    "id": "v0327",
+    "sourceNumber": "327",
+    "word": "臭い",
+    "reading": "くさい",
+    "meanings": [
+      "smell"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      67
+    ]
+  },
+  {
+    "id": "v0328",
+    "sourceNumber": "328",
+    "word": "冷める",
+    "reading": "さめる",
+    "meanings": [
+      "become cold"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      67
+    ]
+  },
+  {
+    "id": "v0329",
+    "sourceNumber": "329",
+    "word": "余分な",
+    "reading": "よぶんな",
+    "meanings": [
+      "extra"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      67
+    ]
+  },
+  {
+    "id": "v0330",
+    "sourceNumber": "330",
+    "word": "容器",
+    "reading": "ようき",
+    "meanings": [
+      "container"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      67
+    ]
+  },
+  {
+    "id": "v0331",
+    "sourceNumber": "331",
+    "word": "賞味期限",
+    "reading": "しょうみきげん",
+    "meanings": [
+      "expiration date"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      67
+    ]
+  },
+  {
+    "id": "v0332",
+    "sourceNumber": "332",
+    "word": "手作り",
+    "reading": "てづくり",
+    "meanings": [
+      "handmade"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      67
+    ]
+  },
+  {
+    "id": "v0333",
+    "sourceNumber": "333",
+    "word": "もてなす",
+    "reading": "もてなす",
+    "meanings": [
+      "entertain"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      67
+    ]
+  },
+  {
+    "id": "v0334",
+    "sourceNumber": "334",
+    "word": "もれる",
+    "reading": "もれる",
+    "meanings": [
+      "leak"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      68
+    ]
+  },
+  {
+    "id": "v0335",
+    "sourceNumber": "335",
+    "word": "ごちゃごちゃ〈な／する〉",
+    "reading": "ごちゃごちゃ〈な／する〉",
+    "meanings": [
+      "messy",
+      "messily",
+      "griping about it"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      68
+    ]
+  },
+  {
+    "id": "v0336",
+    "sourceNumber": "336",
+    "word": "元",
+    "reading": "もと",
+    "meanings": [
+      "original",
+      "origin"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      68
+    ]
+  },
+  {
+    "id": "v0337",
+    "sourceNumber": "337",
+    "word": "自動的な",
+    "reading": "じどうてきな",
+    "meanings": [
+      "automatically"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      68
+    ]
+  },
+  {
+    "id": "v0338",
+    "sourceNumber": "338",
+    "word": "さっと",
+    "reading": "さっと",
+    "meanings": [
+      "quickly"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      68
+    ]
+  },
+  {
+    "id": "v0339",
+    "sourceNumber": "339",
+    "word": "清掃〈する〉",
+    "reading": "せいそう〈する〉",
+    "meanings": [
+      "clean-up"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      69
+    ]
+  },
+  {
+    "id": "v0340",
+    "sourceNumber": "340",
+    "word": "取り除く",
+    "reading": "とりのぞく",
+    "meanings": [
+      "remove"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      69
+    ]
+  },
+  {
+    "id": "v0341",
+    "sourceNumber": "341",
+    "word": "素材",
+    "reading": "そざい",
+    "meanings": [
+      "material"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      69
+    ]
+  },
+  {
+    "id": "v0342",
+    "sourceNumber": "342",
+    "word": "表示〈する〉",
+    "reading": "ひょうじ〈する〉",
+    "meanings": [
+      "label"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      69
+    ]
+  },
+  {
+    "id": "v0343",
+    "sourceNumber": "343",
+    "word": "分類〈する〉",
+    "reading": "ぶんるい〈する〉",
+    "meanings": [
+      "category"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      69
+    ]
+  },
+  {
+    "id": "v0344",
+    "sourceNumber": "344",
+    "word": "すすぐ",
+    "reading": "すすぐ",
+    "meanings": [
+      "rinse"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      69
+    ]
+  },
+  {
+    "id": "v0345",
+    "sourceNumber": "345",
+    "word": "ネット",
+    "reading": "ネット",
+    "meanings": [
+      "net"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      69
+    ]
+  },
+  {
+    "id": "v0346",
+    "sourceNumber": "346",
+    "word": "吸収〈する〉",
+    "reading": "きゅうしゅう〈する〉",
+    "meanings": [
+      "absorption"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      70
+    ]
+  },
+  {
+    "id": "v0347",
+    "sourceNumber": "347",
+    "word": "泥",
+    "reading": "どろ",
+    "meanings": [
+      "mud"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      70
+    ]
+  },
+  {
+    "id": "v0348",
+    "sourceNumber": "348",
+    "word": "知恵",
+    "reading": "ちえ",
+    "meanings": [
+      "wisdom"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      70
+    ]
+  },
+  {
+    "id": "v0349",
+    "sourceNumber": "349",
+    "word": "可燃ごみ",
+    "reading": "かねんごみ",
+    "meanings": [
+      "combustible waste"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      70
+    ]
+  },
+  {
+    "id": "v0350",
+    "sourceNumber": "350",
+    "word": "資源ごみ",
+    "reading": "しげんごみ",
+    "meanings": [
+      "recyclable waste"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      70
+    ]
+  },
+  {
+    "id": "v0351",
+    "sourceNumber": "351",
+    "word": "粗大ごみ",
+    "reading": "そだいごみ",
+    "meanings": [
+      "oversized trash"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      70
+    ]
+  },
+  {
+    "id": "v0352",
+    "sourceNumber": "352",
+    "word": "古新聞",
+    "reading": "ふるしんぶん",
+    "meanings": [
+      "old newspapers"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      70
+    ]
+  },
+  {
+    "id": "v0353",
+    "sourceNumber": "353",
+    "word": "分別〈する〉",
+    "reading": "ぶんべつ〈する〉",
+    "meanings": [
+      "sort"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0354",
+    "sourceNumber": "354",
+    "word": "ごみ袋",
+    "reading": "ごみぶくろ",
+    "meanings": [
+      "garbage bag"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0355",
+    "sourceNumber": "355",
+    "word": "生臭い",
+    "reading": "なまぐさい",
+    "meanings": [
+      "smell fishy"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0356",
+    "sourceNumber": "356",
+    "word": "大小",
+    "reading": "だいしょう",
+    "meanings": [
+      "large and small"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0357",
+    "sourceNumber": "357",
+    "word": "しゃぶる",
+    "reading": "しゃぶる",
+    "meanings": [
+      "suck on"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0358",
+    "sourceNumber": "358",
+    "word": "おむつ",
+    "reading": "おむつ",
+    "meanings": [
+      "diaper"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0359",
+    "sourceNumber": "359",
+    "word": "双子",
+    "reading": "ふたご",
+    "meanings": [
+      "twins"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0360",
+    "sourceNumber": "360",
+    "word": "衣類",
+    "reading": "いるい",
+    "meanings": [
+      "clothes"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0361",
+    "sourceNumber": "361",
+    "word": "入れ替える",
+    "reading": "いれかえる",
+    "meanings": [
+      "interchange",
+      "replace"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      71
+    ]
+  },
+  {
+    "id": "v0362",
+    "sourceNumber": "362",
+    "word": "狂う",
+    "reading": "くるう",
+    "meanings": [
+      "go crazy",
+      "fall apart"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      72
+    ]
+  },
+  {
+    "id": "v0363",
+    "sourceNumber": "363",
+    "word": "処分〈する〉",
+    "reading": "しょぶん〈する〉",
+    "meanings": [
+      "dispose",
+      "penalized"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "v0364",
+    "sourceNumber": "364",
+    "word": "不用品",
+    "reading": "ふようひん",
+    "meanings": [
+      "useless things"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "v0365",
+    "sourceNumber": "365",
+    "word": "はがす",
+    "reading": "はがす",
+    "meanings": [
+      "peel"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "v0366",
+    "sourceNumber": "366",
+    "word": "束",
+    "reading": "たば",
+    "meanings": [
+      "bundle"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "v0367",
+    "sourceNumber": "367",
+    "word": "しばる",
+    "reading": "しばる",
+    "meanings": [
+      "tie"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "v0368",
+    "sourceNumber": "368",
+    "word": "段ボール",
+    "reading": "だんボール",
+    "meanings": [
+      "carton"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "v0369",
+    "sourceNumber": "369",
+    "word": "ガムテープ",
+    "reading": "ガムテープ",
+    "meanings": [
+      "packing tape"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "v0370",
+    "sourceNumber": "370",
+    "word": "押し込む",
+    "reading": "おしこむ",
+    "meanings": [
+      "push in"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      75
+    ]
+  },
+  {
+    "id": "v0371",
+    "sourceNumber": "371",
+    "word": "リスト",
+    "reading": "リスト",
+    "meanings": [
+      "list"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      75
+    ]
+  },
+  {
+    "id": "v0372",
+    "sourceNumber": "372",
+    "word": "引っ掛かる",
+    "reading": "ひっかかる",
+    "meanings": [
+      "get stuck",
+      "tricked"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      75
+    ]
+  },
+  {
+    "id": "v0373",
+    "sourceNumber": "373",
+    "word": "持ち上げる",
+    "reading": "もちあげる",
+    "meanings": [
+      "lift"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      75
+    ]
+  },
+  {
+    "id": "v0374",
+    "sourceNumber": "374",
+    "word": "担ぐ",
+    "reading": "かつぐ",
+    "meanings": [
+      "carry"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      75
+    ]
+  },
+  {
+    "id": "v0375",
+    "sourceNumber": "375",
+    "word": "くたびれる",
+    "reading": "くたびれる",
+    "meanings": [
+      "get tired",
+      "worn out"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      75
+    ]
+  },
+  {
+    "id": "v0376",
+    "sourceNumber": "376",
+    "word": "すき間",
+    "reading": "すきま",
+    "meanings": [
+      "gap",
+      "crack"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      76
+    ]
+  },
+  {
+    "id": "v0377",
+    "sourceNumber": "377",
+    "word": "中身",
+    "reading": "なかみ",
+    "meanings": [
+      "inside"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      76
+    ]
+  },
+  {
+    "id": "v0378",
+    "sourceNumber": "378",
+    "word": "さっさと〈する〉",
+    "reading": "さっさと〈する〉",
+    "meanings": [
+      "quickly"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      76
+    ]
+  },
+  {
+    "id": "v0379",
+    "sourceNumber": "379",
+    "word": "つるす",
+    "reading": "つるす",
+    "meanings": [
+      "hang"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      76
+    ]
+  },
+  {
+    "id": "v0380",
+    "sourceNumber": "380",
+    "word": "まさに",
+    "reading": "まさに",
+    "meanings": [
+      "truly",
+      "just, at that moment"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      76
+    ]
+  },
+  {
+    "id": "v0381",
+    "sourceNumber": "381",
+    "word": "居心地",
+    "reading": "いごこち",
+    "meanings": [
+      "comfortableness"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      76
+    ]
+  },
+  {
+    "id": "v0382",
+    "sourceNumber": "382",
+    "word": "一変〈する〉",
+    "reading": "いっぺん〈する〉",
+    "meanings": [
+      "completely changed"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      77,
+      78
+    ]
+  },
+  {
+    "id": "v0383",
+    "sourceNumber": "383",
+    "word": "アンテナ",
+    "reading": "アンテナ",
+    "meanings": [
+      "antenna",
+      "the ability to seek information and catch it"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      77,
+      78
+    ]
+  },
+  {
+    "id": "v0384",
+    "sourceNumber": "384",
+    "word": "いっそ",
+    "reading": "いっそ",
+    "meanings": [
+      "rather",
+      "preferably"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "家で",
+    "pdfPages": [
+      77,
+      78
+    ]
+  },
+  {
+    "id": "v0385",
+    "sourceNumber": "385",
+    "word": "街",
+    "reading": "まち",
+    "meanings": [
+      "town"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0386",
+    "sourceNumber": "386",
+    "word": "都市",
+    "reading": "とし",
+    "meanings": [
+      "city"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0387",
+    "sourceNumber": "387",
+    "word": "下町",
+    "reading": "したまち",
+    "meanings": [
+      "downtown"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0388",
+    "sourceNumber": "388",
+    "word": "土地",
+    "reading": "とち",
+    "meanings": [
+      "land"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0389",
+    "sourceNumber": "389",
+    "word": "活気",
+    "reading": "かっき",
+    "meanings": [
+      "liveliness"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0390",
+    "sourceNumber": "390",
+    "word": "人通り",
+    "reading": "ひとどおり",
+    "meanings": [
+      "pedestrian traffic"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0391",
+    "sourceNumber": "391",
+    "word": "絶える",
+    "reading": "たえる",
+    "meanings": [
+      "die off"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0392",
+    "sourceNumber": "392",
+    "word": "坂",
+    "reading": "さか",
+    "meanings": [
+      "hill"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      81
+    ]
+  },
+  {
+    "id": "v0393",
+    "sourceNumber": "393",
+    "word": "辺り",
+    "reading": "あたり",
+    "meanings": [
+      "around"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0394",
+    "sourceNumber": "394",
+    "word": "付近",
+    "reading": "ふきん",
+    "meanings": [
+      "nearby"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0395",
+    "sourceNumber": "395",
+    "word": "住宅",
+    "reading": "じゅうたく",
+    "meanings": [
+      "house"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0396",
+    "sourceNumber": "396",
+    "word": "地区",
+    "reading": "ちく",
+    "meanings": [
+      "district"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0397",
+    "sourceNumber": "397",
+    "word": "エリア",
+    "reading": "エリア",
+    "meanings": [
+      "area"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0398",
+    "sourceNumber": "398",
+    "word": "中間",
+    "reading": "ちゅうかん",
+    "meanings": [
+      "half-way",
+      "middle"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0399",
+    "sourceNumber": "399",
+    "word": "境",
+    "reading": "さかい",
+    "meanings": [
+      "border"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0400",
+    "sourceNumber": "400",
+    "word": "斜め〈な〉",
+    "reading": "ななめ〈な〉",
+    "meanings": [
+      "diagonal",
+      "diagonally"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      82
+    ]
+  },
+  {
+    "id": "v0401",
+    "sourceNumber": "401",
+    "word": "抽選〈する〉",
+    "reading": "ちゅうせん〈する〉",
+    "meanings": [
+      "drawing"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      83
+    ]
+  },
+  {
+    "id": "v0402",
+    "sourceNumber": "402",
+    "word": "避難〈する〉",
+    "reading": "ひなん〈する〉",
+    "meanings": [
+      "evacuate"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      83
+    ]
+  },
+  {
+    "id": "v0403",
+    "sourceNumber": "403",
+    "word": "訓練〈する〉",
+    "reading": "くんれん〈する〉",
+    "meanings": [
+      "drill"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      83
+    ]
+  },
+  {
+    "id": "v0404",
+    "sourceNumber": "404",
+    "word": "見回る",
+    "reading": "みまわる",
+    "meanings": [
+      "patrol"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      83
+    ]
+  },
+  {
+    "id": "v0405",
+    "sourceNumber": "405",
+    "word": "築く",
+    "reading": "きずく",
+    "meanings": [
+      "build"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      83
+    ]
+  },
+  {
+    "id": "v0406",
+    "sourceNumber": "406",
+    "word": "見当",
+    "reading": "けんとう",
+    "meanings": [
+      "guess"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      83
+    ]
+  },
+  {
+    "id": "v0407",
+    "sourceNumber": "407",
+    "word": "落書き〈する〉",
+    "reading": "らくがき〈する〉",
+    "meanings": [
+      "sketching",
+      "graffiti"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      83
+    ]
+  },
+  {
+    "id": "v0408",
+    "sourceNumber": "408",
+    "word": "強化〈する〉",
+    "reading": "きょうか〈する〉",
+    "meanings": [
+      "strengthen"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      84
+    ]
+  },
+  {
+    "id": "v0409",
+    "sourceNumber": "409",
+    "word": "自治体",
+    "reading": "じちたい",
+    "meanings": [
+      "municipality"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      85
+    ]
+  },
+  {
+    "id": "v0410",
+    "sourceNumber": "410",
+    "word": "知事",
+    "reading": "ちじ",
+    "meanings": [
+      "governor"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      85
+    ]
+  },
+  {
+    "id": "v0411",
+    "sourceNumber": "411",
+    "word": "応える",
+    "reading": "こたえる",
+    "meanings": [
+      "respond"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      85
+    ]
+  },
+  {
+    "id": "v0412",
+    "sourceNumber": "412",
+    "word": "住民",
+    "reading": "じゅうみん",
+    "meanings": [
+      "residents"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      85
+    ]
+  },
+  {
+    "id": "v0413",
+    "sourceNumber": "413",
+    "word": "身分証明書",
+    "reading": "みぶんしょうめいしょ",
+    "meanings": [
+      "identification"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      85
+    ]
+  },
+  {
+    "id": "v0414",
+    "sourceNumber": "414",
+    "word": "生年月日",
+    "reading": "せいねんがっぴ",
+    "meanings": [
+      "birth date"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      85
+    ]
+  },
+  {
+    "id": "v0415",
+    "sourceNumber": "415",
+    "word": "署名〈する〉",
+    "reading": "しょめい〈する〉",
+    "meanings": [
+      "signature"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      85
+    ]
+  },
+  {
+    "id": "v0416",
+    "sourceNumber": "416",
+    "word": "修正〈する〉",
+    "reading": "しゅうせい〈する〉",
+    "meanings": [
+      "correction",
+      "fix"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      86
+    ]
+  },
+  {
+    "id": "v0417",
+    "sourceNumber": "417",
+    "word": "年金",
+    "reading": "ねんきん",
+    "meanings": [
+      "pension"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      86
+    ]
+  },
+  {
+    "id": "v0418",
+    "sourceNumber": "418",
+    "word": "施設",
+    "reading": "しせつ",
+    "meanings": [
+      "facility"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      86
+    ]
+  },
+  {
+    "id": "v0419",
+    "sourceNumber": "419",
+    "word": "ロッカー",
+    "reading": "ロッカー",
+    "meanings": [
+      "locker"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      86
+    ]
+  },
+  {
+    "id": "v0420",
+    "sourceNumber": "420",
+    "word": "建築〈する〉",
+    "reading": "けんちく〈する〉",
+    "meanings": [
+      "construction"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      86
+    ]
+  },
+  {
+    "id": "v0421",
+    "sourceNumber": "421",
+    "word": "リニューアル〈する〉",
+    "reading": "リニューアル〈する〉",
+    "meanings": [
+      "rennovation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      86
+    ]
+  },
+  {
+    "id": "v0422",
+    "sourceNumber": "422",
+    "word": "近づける",
+    "reading": "ちかづける",
+    "meanings": [
+      "get close"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      86
+    ]
+  },
+  {
+    "id": "v0423",
+    "sourceNumber": "423",
+    "word": "福祉",
+    "reading": "ふくし",
+    "meanings": [
+      "welfare"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      87
+    ]
+  },
+  {
+    "id": "v0424",
+    "sourceNumber": "424",
+    "word": "年度",
+    "reading": "ねんど",
+    "meanings": [
+      "fiscal year"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      87
+    ]
+  },
+  {
+    "id": "v0425",
+    "sourceNumber": "425",
+    "word": "交替〈する〉",
+    "reading": "こうたい〈する〉",
+    "meanings": [
+      "altered"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      87
+    ]
+  },
+  {
+    "id": "v0426",
+    "sourceNumber": "426",
+    "word": "収集〈する〉",
+    "reading": "しゅうしゅう〈する〉",
+    "meanings": [
+      "collection"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      87
+    ]
+  },
+  {
+    "id": "v0427",
+    "sourceNumber": "427",
+    "word": "配布〈する〉",
+    "reading": "はいふ〈する〉",
+    "meanings": [
+      "handout"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      87
+    ]
+  },
+  {
+    "id": "v0428",
+    "sourceNumber": "428",
+    "word": "処理〈する〉",
+    "reading": "しょり〈する〉",
+    "meanings": [
+      "manage"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      87
+    ]
+  },
+  {
+    "id": "v0429",
+    "sourceNumber": "429",
+    "word": "需要",
+    "reading": "じゅよう",
+    "meanings": [
+      "demand"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      87
+    ]
+  },
+  {
+    "id": "v0430",
+    "sourceNumber": "430",
+    "word": "提供〈する〉",
+    "reading": "ていきょう〈する〉",
+    "meanings": [
+      "provide"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      88
+    ]
+  },
+  {
+    "id": "v0431",
+    "sourceNumber": "431",
+    "word": "用途",
+    "reading": "ようと",
+    "meanings": [
+      "usage"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      88
+    ]
+  },
+  {
+    "id": "v0432",
+    "sourceNumber": "432",
+    "word": "故郷",
+    "reading": "こきょう",
+    "meanings": [
+      "hometown"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      89
+    ]
+  },
+  {
+    "id": "v0433",
+    "sourceNumber": "433",
+    "word": "地元",
+    "reading": "じもと",
+    "meanings": [
+      "hometown",
+      "local area"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      89
+    ]
+  },
+  {
+    "id": "v0434",
+    "sourceNumber": "434",
+    "word": "離れる",
+    "reading": "はなれる",
+    "meanings": [
+      "leave",
+      "far apart"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      89
+    ]
+  },
+  {
+    "id": "v0435",
+    "sourceNumber": "435",
+    "word": "つかむ",
+    "reading": "つかむ",
+    "meanings": [
+      "grasp",
+      "grab"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      89
+    ]
+  },
+  {
+    "id": "v0436",
+    "sourceNumber": "436",
+    "word": "帰省〈する〉",
+    "reading": "きせい〈する〉",
+    "meanings": [
+      "returning home"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      89
+    ]
+  },
+  {
+    "id": "v0437",
+    "sourceNumber": "437",
+    "word": "アクセス〈する〉",
+    "reading": "アクセス〈する〉",
+    "meanings": [
+      "going to one's destination using some form of transportation",
+      "connecting to the Internet"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      90
+    ]
+  },
+  {
+    "id": "v0438",
+    "sourceNumber": "438",
+    "word": "改善〈する〉",
+    "reading": "かいぜん〈する〉",
+    "meanings": [
+      "improvement"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      90
+    ]
+  },
+  {
+    "id": "v0439",
+    "sourceNumber": "439",
+    "word": "行事",
+    "reading": "ぎょうじ",
+    "meanings": [
+      "event"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      90
+    ]
+  },
+  {
+    "id": "v0440",
+    "sourceNumber": "440",
+    "word": "はるか〈な〉",
+    "reading": "はるか〈な〉",
+    "meanings": [
+      "distant",
+      "far away"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      90
+    ]
+  },
+  {
+    "id": "v0441",
+    "sourceNumber": "441",
+    "word": "誇り",
+    "reading": "ほこり",
+    "meanings": [
+      "pride"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      90
+    ]
+  },
+  {
+    "id": "v0442",
+    "sourceNumber": "442",
+    "word": "載る",
+    "reading": "のる",
+    "meanings": [
+      "run",
+      "be posted in/on something"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      90
+    ]
+  },
+  {
+    "id": "v0443",
+    "sourceNumber": "443",
+    "word": "宣伝〈する〉",
+    "reading": "せんでん〈する〉",
+    "meanings": [
+      "advertisement"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      90
+    ]
+  },
+  {
+    "id": "v0444",
+    "sourceNumber": "444",
+    "word": "作成〈する〉",
+    "reading": "さくせい〈する〉",
+    "meanings": [
+      "draft",
+      "making"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      91
+    ]
+  },
+  {
+    "id": "v0445",
+    "sourceNumber": "445",
+    "word": "見慣れる",
+    "reading": "みなれる",
+    "meanings": [
+      "be familiar with",
+      "get used to seeing"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      91
+    ]
+  },
+  {
+    "id": "v0446",
+    "sourceNumber": "446",
+    "word": "近郊",
+    "reading": "きんこう",
+    "meanings": [
+      "suburb"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      91
+    ]
+  },
+  {
+    "id": "v0447",
+    "sourceNumber": "447",
+    "word": "描く",
+    "reading": "えがく／かく",
+    "meanings": [
+      "portray",
+      "draw"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      91
+    ]
+  },
+  {
+    "id": "v0448",
+    "sourceNumber": "448",
+    "word": "若者",
+    "reading": "わかもの",
+    "meanings": [
+      "young people"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      91
+    ]
+  },
+  {
+    "id": "v0449",
+    "sourceNumber": "449",
+    "word": "Uターン〈する〉",
+    "reading": "ユーターン〈する〉",
+    "meanings": [
+      "going somewhere and then returning to one's hometown",
+      "changing direction to the opposite direction as before in a vehicle"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      91
+    ]
+  },
+  {
+    "id": "v0450",
+    "sourceNumber": "450",
+    "word": "行き来〈する〉",
+    "reading": "いきき／ゆきき〈する〉",
+    "meanings": [
+      "go back and forth"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      92
+    ]
+  },
+  {
+    "id": "v0451",
+    "sourceNumber": "451",
+    "word": "担う",
+    "reading": "になう",
+    "meanings": [
+      "to shoulder"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      92
+    ]
+  },
+  {
+    "id": "v0452",
+    "sourceNumber": "452",
+    "word": "行き先",
+    "reading": "いきさき／ゆきさき",
+    "meanings": [
+      "destination"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      93
+    ]
+  },
+  {
+    "id": "v0453",
+    "sourceNumber": "453",
+    "word": "方面",
+    "reading": "ほうめん",
+    "meanings": [
+      "direction"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      93
+    ]
+  },
+  {
+    "id": "v0454",
+    "sourceNumber": "454",
+    "word": "行き帰り",
+    "reading": "いきかえり／ゆきかえり",
+    "meanings": [
+      "going to and from"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      93
+    ]
+  },
+  {
+    "id": "v0455",
+    "sourceNumber": "455",
+    "word": "横断〈する〉",
+    "reading": "おうだん〈する〉",
+    "meanings": [
+      "cross"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      93
+    ]
+  },
+  {
+    "id": "v0456",
+    "sourceNumber": "456",
+    "word": "通行〈する〉",
+    "reading": "つうこう〈する〉",
+    "meanings": [
+      "pass"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      93
+    ]
+  },
+  {
+    "id": "v0457",
+    "sourceNumber": "457",
+    "word": "歩行者",
+    "reading": "ほこうしゃ",
+    "meanings": [
+      "pedestrian"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      93
+    ]
+  },
+  {
+    "id": "v0458",
+    "sourceNumber": "458",
+    "word": "絶えず",
+    "reading": "たえず",
+    "meanings": [
+      "constantly"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      93
+    ]
+  },
+  {
+    "id": "v0459",
+    "sourceNumber": "459",
+    "word": "手段",
+    "reading": "しゅだん",
+    "meanings": [
+      "method"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      94
+    ]
+  },
+  {
+    "id": "v0460",
+    "sourceNumber": "460",
+    "word": "公共",
+    "reading": "こうきょう",
+    "meanings": [
+      "public"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      94
+    ]
+  },
+  {
+    "id": "v0461",
+    "sourceNumber": "461",
+    "word": "運賃",
+    "reading": "うんちん",
+    "meanings": [
+      "transportation fare"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      94
+    ]
+  },
+  {
+    "id": "v0462",
+    "sourceNumber": "462",
+    "word": "つかまる",
+    "reading": "つかまる",
+    "meanings": [
+      "hold on"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      94
+    ]
+  },
+  {
+    "id": "v0463",
+    "sourceNumber": "463",
+    "word": "アナウンス〈する〉",
+    "reading": "アナウンス〈する〉",
+    "meanings": [
+      "announcement"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      94
+    ]
+  },
+  {
+    "id": "v0464",
+    "sourceNumber": "464",
+    "word": "見合わせる",
+    "reading": "みあわせる",
+    "meanings": [
+      "postpone",
+      "suspend operations"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      94
+    ]
+  },
+  {
+    "id": "v0465",
+    "sourceNumber": "465",
+    "word": "乱れる",
+    "reading": "みだれる",
+    "meanings": [
+      "fall into disorder"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      94
+    ]
+  },
+  {
+    "id": "v0466",
+    "sourceNumber": "466",
+    "word": "再開〈する〉",
+    "reading": "さいかい〈する〉",
+    "meanings": [
+      "restart",
+      "resume"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0467",
+    "sourceNumber": "467",
+    "word": "ICカード",
+    "reading": "アイシーカード",
+    "meanings": [
+      "IC card"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0468",
+    "sourceNumber": "468",
+    "word": "免許",
+    "reading": "めんきょ",
+    "meanings": [
+      "license"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0469",
+    "sourceNumber": "469",
+    "word": "左右",
+    "reading": "さゆう",
+    "meanings": [
+      "left and right"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0470",
+    "sourceNumber": "470",
+    "word": "直線",
+    "reading": "ちょくせん",
+    "meanings": [
+      "straight line"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0471",
+    "sourceNumber": "471",
+    "word": "なだらかな",
+    "reading": "なだらかな",
+    "meanings": [
+      "smooth",
+      "fluent"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0472",
+    "sourceNumber": "472",
+    "word": "間隔",
+    "reading": "かんかく",
+    "meanings": [
+      "space"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0473",
+    "sourceNumber": "473",
+    "word": "スムーズな",
+    "reading": "スムーズな",
+    "meanings": [
+      "smooth"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      95
+    ]
+  },
+  {
+    "id": "v0474",
+    "sourceNumber": "474",
+    "word": "指す",
+    "reading": "さす",
+    "meanings": [
+      "point"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      96
+    ]
+  },
+  {
+    "id": "v0475",
+    "sourceNumber": "475",
+    "word": "のろのろ〈な／する〉",
+    "reading": "のろのろ〈な／する〉",
+    "meanings": [
+      "slow",
+      "slowly"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      96
+    ]
+  },
+  {
+    "id": "v0476",
+    "sourceNumber": "476",
+    "word": "ぐるぐる[と]",
+    "reading": "ぐるぐる[と]",
+    "meanings": [
+      "around and around"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      96
+    ]
+  },
+  {
+    "id": "v0477",
+    "sourceNumber": "477",
+    "word": "パンク〈する〉",
+    "reading": "パンク〈する〉",
+    "meanings": [
+      "flat tire"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      96
+    ]
+  },
+  {
+    "id": "v0478",
+    "sourceNumber": "478",
+    "word": "慎重な",
+    "reading": "しんちょうな",
+    "meanings": [
+      "cautiously"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      96
+    ]
+  },
+  {
+    "id": "v0479",
+    "sourceNumber": "479",
+    "word": "気を抜く",
+    "reading": "きをぬく",
+    "meanings": [
+      "relax one's attention"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      96
+    ]
+  },
+  {
+    "id": "v0480",
+    "sourceNumber": "480",
+    "word": "生産〈する〉",
+    "reading": "せいさん〈する〉",
+    "meanings": [
+      "production"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0481",
+    "sourceNumber": "481",
+    "word": "供給〈する〉",
+    "reading": "きょうきゅう〈する〉",
+    "meanings": [
+      "provision"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0482",
+    "sourceNumber": "482",
+    "word": "栽培〈する〉",
+    "reading": "さいばい〈する〉",
+    "meanings": [
+      "cultivation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0483",
+    "sourceNumber": "483",
+    "word": "農家",
+    "reading": "のうか",
+    "meanings": [
+      "farmer"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0484",
+    "sourceNumber": "484",
+    "word": "作物",
+    "reading": "さくもつ",
+    "meanings": [
+      "produce"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0485",
+    "sourceNumber": "485",
+    "word": "漁業",
+    "reading": "ぎょぎょう",
+    "meanings": [
+      "fishery"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0486",
+    "sourceNumber": "486",
+    "word": "栄える",
+    "reading": "さかえる",
+    "meanings": [
+      "prosper"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0487",
+    "sourceNumber": "487",
+    "word": "普及〈する〉",
+    "reading": "ふきゅう〈する〉",
+    "meanings": [
+      "proliferation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      97
+    ]
+  },
+  {
+    "id": "v0488",
+    "sourceNumber": "488",
+    "word": "急増〈する〉",
+    "reading": "きゅうぞう〈する〉",
+    "meanings": [
+      "rapid increase"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      98
+    ]
+  },
+  {
+    "id": "v0489",
+    "sourceNumber": "489",
+    "word": "情緒",
+    "reading": "じょうちょ",
+    "meanings": [
+      "atmosphere"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      98
+    ]
+  },
+  {
+    "id": "v0490",
+    "sourceNumber": "490",
+    "word": "向上〈する〉",
+    "reading": "こうじょう〈する〉",
+    "meanings": [
+      "improvement"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      98
+    ]
+  },
+  {
+    "id": "v0491",
+    "sourceNumber": "491",
+    "word": "構成〈する〉",
+    "reading": "こうせい〈する〉",
+    "meanings": [
+      "structure"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      98
+    ]
+  },
+  {
+    "id": "v0492",
+    "sourceNumber": "492",
+    "word": "重視〈する〉",
+    "reading": "じゅうし〈する〉",
+    "meanings": [
+      "emphasis",
+      "consideration"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      98
+    ]
+  },
+  {
+    "id": "v0493",
+    "sourceNumber": "493",
+    "word": "提案〈する〉",
+    "reading": "ていあん〈する〉",
+    "meanings": [
+      "suggestion"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      98
+    ]
+  },
+  {
+    "id": "v0494",
+    "sourceNumber": "494",
+    "word": "検討〈する〉",
+    "reading": "けんとう〈する〉",
+    "meanings": [
+      "consideration"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      98
+    ]
+  },
+  {
+    "id": "v0495",
+    "sourceNumber": "495",
+    "word": "不可欠な",
+    "reading": "ふかけつな",
+    "meanings": [
+      "indispensable"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      99
+    ]
+  },
+  {
+    "id": "v0496",
+    "sourceNumber": "496",
+    "word": "妨げる",
+    "reading": "さまたげる",
+    "meanings": [
+      "prevent"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      99
+    ]
+  },
+  {
+    "id": "v0497",
+    "sourceNumber": "497",
+    "word": "生える",
+    "reading": "はえる",
+    "meanings": [
+      "grow"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      99
+    ]
+  },
+  {
+    "id": "v0498",
+    "sourceNumber": "498",
+    "word": "著しい",
+    "reading": "いちじるしい",
+    "meanings": [
+      "drastic"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      99
+    ]
+  },
+  {
+    "id": "v0499",
+    "sourceNumber": "499",
+    "word": "参考",
+    "reading": "さんこう",
+    "meanings": [
+      "reference"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      99
+    ]
+  },
+  {
+    "id": "v0500",
+    "sourceNumber": "500",
+    "word": "リスク",
+    "reading": "リスク",
+    "meanings": [
+      "risk"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      99
+    ]
+  },
+  {
+    "id": "v0501",
+    "sourceNumber": "501",
+    "word": "現地",
+    "reading": "げんち",
+    "meanings": [
+      "site"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "町",
+    "pdfPages": [
+      99
+    ]
+  },
+  {
+    "id": "v0502",
+    "sourceNumber": "502",
+    "word": "教わる",
+    "reading": "おそわる",
+    "meanings": [
+      "learn"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      101
+    ]
+  },
+  {
+    "id": "v0503",
+    "sourceNumber": "503",
+    "word": "願書",
+    "reading": "がんしょ",
+    "meanings": [
+      "application"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      101
+    ]
+  },
+  {
+    "id": "v0504",
+    "sourceNumber": "504",
+    "word": "推薦〈する〉",
+    "reading": "すいせん〈する〉",
+    "meanings": [
+      "recommendation"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      101
+    ]
+  },
+  {
+    "id": "v0505",
+    "sourceNumber": "505",
+    "word": "狙う",
+    "reading": "ねらう",
+    "meanings": [
+      "aim for"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      101
+    ]
+  },
+  {
+    "id": "v0506",
+    "sourceNumber": "506",
+    "word": "意志",
+    "reading": "いし",
+    "meanings": [
+      "will"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      101
+    ]
+  },
+  {
+    "id": "v0507",
+    "sourceNumber": "507",
+    "word": "開始〈する〉",
+    "reading": "かいし〈する〉",
+    "meanings": [
+      "start"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      101
+    ]
+  },
+  {
+    "id": "v0508",
+    "sourceNumber": "508",
+    "word": "通常",
+    "reading": "つうじょう",
+    "meanings": [
+      "usual",
+      "usually"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      101
+    ]
+  },
+  {
+    "id": "v0509",
+    "sourceNumber": "509",
+    "word": "担任〈する〉",
+    "reading": "たんにん〈する〉",
+    "meanings": [
+      "homeroom teacher"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      102
+    ]
+  },
+  {
+    "id": "v0510",
+    "sourceNumber": "510",
+    "word": "受け持つ",
+    "reading": "うけもつ",
+    "meanings": [
+      "in charge of"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      102
+    ]
+  },
+  {
+    "id": "v0511",
+    "sourceNumber": "511",
+    "word": "委員",
+    "reading": "いいん",
+    "meanings": [
+      "representative",
+      "officer"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      102
+    ]
+  },
+  {
+    "id": "v0512",
+    "sourceNumber": "512",
+    "word": "なじむ",
+    "reading": "なじむ",
+    "meanings": [
+      "get used to"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      102
+    ]
+  },
+  {
+    "id": "v0513",
+    "sourceNumber": "513",
+    "word": "充実〈する〉",
+    "reading": "じゅうじつ〈する〉",
+    "meanings": [
+      "fulfilling"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      102
+    ]
+  },
+  {
+    "id": "v0514",
+    "sourceNumber": "514",
+    "word": "高等〈な〉",
+    "reading": "こうとう〈な〉",
+    "meanings": [
+      "superior",
+      "advanced"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      102
+    ]
+  },
+  {
+    "id": "v0515",
+    "sourceNumber": "515",
+    "word": "ステップ",
+    "reading": "ステップ",
+    "meanings": [
+      "the next step",
+      "the platform used to get on and off the bus"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      102
+    ]
+  },
+  {
+    "id": "v0516",
+    "sourceNumber": "516",
+    "word": "過程",
+    "reading": "かてい",
+    "meanings": [
+      "process"
+    ],
+    "meaningOrigin": "source",
+    "chapter": "学校で",
+    "pdfPages": [
+      103
+    ]
+  }
+]

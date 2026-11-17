@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- Chat 9 isolated preview. Requires Chat 8's real engine at the path below.
+     Open this file directly or serve the repository root. Production load order:
+     vocab-2500-data.js -> vocab-2500-engine.js -> vocab-2500-quiz.js -> app/router.
+     Add vocab-2500.css after style.css. Router calls init(), show(), hide(). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SYNTHETIC — 2500 quiz interface preview</title>
+  <link rel="stylesheet" href="../../dist/style.css">
+  <link rel="stylesheet" href="../../dist/vocab-2500.css">
+  <script src="vocab-2500-fixture.js" defer></script>
+  <script src="../../dist/vocab-2500-engine.js" defer></script>
+  <script src="../../dist/vocab-2500-quiz.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="frame">
+      <p><strong>SYNTHETIC DEVELOPMENT PREVIEW</strong> — fabricated labels; no book vocabulary.</p>
+      <p>This preview uses the real quiz UI and Chat 8 engine. Synthetic saves use separate preview keys and preserve your book-quiz progress. Browser site data contains these saves.</p>
+      <p><button id="fixture-hide" type="button">Hide quiz</button> <button id="fixture-show" type="button">Return to quiz</button></p>
+    </div>
+  </header>
+  <main class="frame">
+    <footer class="site-footer">Development fixture only. Never load the fixture script in production.</footer>
+  </main>
+</body>
+</html>

@@ -16,6 +16,7 @@ const Flashcards = (() => {
   }
   const segmenter = typeof Intl.Segmenter === "function" ? new Intl.Segmenter("ja", {granularity:"word"}) : null;
   const glossary = new Map();
+  let longestEntry = 0;
   let currentPassage;
   let page;
   let noticeTimer;
@@ -65,6 +66,51 @@ const Flashcards = (() => {
       } else element.append(document.createTextNode(part.segment));
     }
   }
+  function appendVocabulary(element, text) {
+    // Match whole browser word segments, preferring compounds to shorter entries.
+    // Character boundaries keep known hints available without Intl.Segmenter.
+    const parts = segmenter ? [...segmenter.segment(text)].map(part => part.segment) : Array.from(text);
+    for (let index = 0; index < parts.length;) {
+      let candidate = "";
+      let match;
+      let end = index;
+      for (let next = index; next < parts.length; next++) {
+        if (!/^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー々]+$/u.test(parts[next])) break;
+        candidate += parts[next];
+        if (candidate.length > longestEntry) break;
+        if (glossary.has(candidate)) {
+          match = glossary.get(candidate);
+          end = next + 1;
+        }
+      }
+      if (match) {
+        const word = node("span", "word", match[0]);
+        word.dataset.kana = match[1];
+        word.dataset.meaning = match[2];
+        word.tabIndex = 0;
+        markSaved(word);
+        element.append(word);
+        index = end;
+      } else {
+        appendText(element, parts[index]);
+        index++;
+      }
+    }
+  }
+  function annotate(root) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const texts = [];
+    while (walker.nextNode()) {
+      const text = walker.currentNode;
+      if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text.data) &&
+          !text.parentElement.closest(".word, .capture-word, button, input, textarea, select, script, style, summary, a")) texts.push(text);
+    }
+    for (const text of texts) {
+      const fragment = document.createDocumentFragment();
+      appendVocabulary(fragment, text.data);
+      text.replaceWith(fragment);
+    }
+  }
   function persist() {
     try {
       localStorage.setItem(storageKey, JSON.stringify(cards));
@@ -73,7 +119,7 @@ const Flashcards = (() => {
       storageError = "Browser storage is unavailable or full. Your changes are only saved in this tab.";
     }
     document.querySelector("#flashcard-count").textContent = cards.length;
-    document.querySelectorAll("#reader .word, #reader .capture-word").forEach(markSaved);
+    document.querySelectorAll("#reader .word, #reader .capture-word, #language-practice .word, #language-practice .capture-word").forEach(markSaved);
     return !storageError;
   }
   function notify(message) {
@@ -84,7 +130,7 @@ const Flashcards = (() => {
     noticeTimer = setTimeout(() => { notice.hidden = true; }, 6500);
   }
   function contextFor(word) {
-    const container = word.closest("p, h3, td, th");
+    const container = word.closest("p, h3, h5, td, th, blockquote, .option-text, .correct-answer, .sentence-order li");
     if (!container) return "";
     const text = container.textContent;
     const before = document.createRange();
@@ -106,7 +152,7 @@ const Flashcards = (() => {
       return;
     }
     const known = glossary.get(text);
-    const passage = currentPassage();
+    const passage = word.closest("#language-practice") ? LanguagePractice.currentSource() : currentPassage();
     cards.push({
       word: text,
       kana: word.dataset.kana || known?.[1] || "",
@@ -253,7 +299,7 @@ const Flashcards = (() => {
     const title = node("h1", "", "Your flashcards");
     title.tabIndex = -1;
     heading.append(node("p", "kicker", "YOUR PERSONAL WORD BANK"), title,
-      node("p", "deck-note", "Alt + left-click Japanese words in a passage to collect them. Cards are saved in this browser."));
+      node("p", "deck-note", "Alt + left-click Japanese words in passages or questions to collect them. You can also tap an underlined word and choose Add to flashcards. Cards are saved in this browser."));
     page.append(heading);
     if (storageError) page.append(node("p", "storage-warning", storageError));
     const modes = node("div", "study-modes");
@@ -312,12 +358,15 @@ const Flashcards = (() => {
     document.querySelector("#flashcards-link").removeAttribute("aria-current");
   }
   function show() {
+    closeGloss();
+    const quizActive = document.querySelector("#vocab-2500")?.hidden === false;
+    Vocab2500Quiz.hide();
     const practiceHash = LanguagePractice.activeHash();
     LanguagePractice.hide();
     document.querySelector(".workspace").hidden = true;
     document.querySelector(".intro").hidden = true;
     document.querySelector(".study-navigation").hidden = true;
-    document.querySelector("#reading-link").href = practiceHash || "#" + currentPassage().id;
+    document.querySelector("#reading-link").href = quizActive ? "#vocab-2500" : practiceHash || "#" + currentPassage().id;
     document.querySelector("#reading-link").removeAttribute("aria-current");
     document.querySelector("#flashcards-link").setAttribute("aria-current", "page");
     page.hidden = false;
@@ -342,6 +391,8 @@ const Flashcards = (() => {
         if (Array.isArray(segment) && !glossary.has(segment[0])) glossary.set(segment[0], segment);
       }
     }
+    for (const entry of LANGUAGE_VOCABULARY) glossary.set(entry[0], entry);
+    longestEntry = Math.max(...[...glossary.keys()].map(word => word.length));
     // Upgrade saved decks when built-in explanations are added. Keep user edits.
     let updated = false;
     for (const card of cards) {
@@ -357,16 +408,16 @@ const Flashcards = (() => {
     page.setAttribute("aria-label", "Your flashcards");
     document.querySelector(".workspace").after(page);
     document.querySelector("#flashcard-count").textContent = cards.length;
-    document.querySelector("#reader").addEventListener("click", event => {
+    document.addEventListener("click", event => {
       if (!event.altKey || event.button !== 0) return;
-      const word = event.target.closest(".reading .word, .reading .capture-word");
+      const word = event.target.closest("#reader .reading .word, #reader .reading .capture-word, #language-practice .word, #language-practice .capture-word");
       if (!word) return;
       event.preventDefault();
       event.stopPropagation();
       save(word);
-    });
-    document.querySelector("#reader").addEventListener("keydown", event => {
-      if (event.altKey && event.key === "Enter" && event.target.matches(".word")) {
+    }, true);
+    document.addEventListener("keydown", event => {
+      if (event.altKey && event.key === "Enter" && event.target.matches("#reader .word, #language-practice .word")) {
         event.preventDefault();
         save(event.target);
       }
@@ -388,5 +439,5 @@ const Flashcards = (() => {
       location.reload();
     });
   }
-  return {appendText, markSaved, init, show, hide};
+  return {appendText, annotate, markSaved, save, init, show, hide};
 })();
