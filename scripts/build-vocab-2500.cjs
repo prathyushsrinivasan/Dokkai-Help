@@ -3,6 +3,7 @@
 // Offline assembly only. The browser loads the resulting script, including on file://.
 const fs = require("node:fs");
 const path = require("node:path");
+const {supplementaryBank} = require("./vocab-2500-supplementary.cjs");
 
 const ROOT = path.resolve(__dirname, "..");
 const FIELDS = ["id", "sourceNumber", "word", "reading", "meanings", "meaningOrigin", "chapter", "pdfPages"];
@@ -83,7 +84,7 @@ function validateAudit(audit, name) {
     name + ": needs a completed scan review and the marker <!-- vocab-2500-audit: resolved -->; do not mark pending source work resolved");
 }
 
-function assemble(index, batches, audits) {
+function assemble(index, batches, audits, supplementary) {
   validateIndex(index);
   requireThat(Array.isArray(batches) && batches.length === 6, "Exactly six batches are required");
   requireThat(Array.isArray(audits) && audits.length === 6, "Exactly six audits are required");
@@ -118,7 +119,12 @@ function assemble(index, batches, audits) {
     words.get(key).push(entry.id);
   }
   const duplicates = [...words].filter(([, ids]) => ids.length > 1).map(([word, ids]) => ({word, ids}));
-  return {dataset: {schemaVersion: 1, sourceTitle: index.sourceTitle, entries}, duplicates};
+  const primary = {schemaVersion: 1, sourceTitle: index.sourceTitle, entries};
+  if (supplementary) {
+    const result = supplementaryBank(primary, supplementary.source, supplementary.metadata);
+    return {...result, duplicates};
+  }
+  return {dataset: primary, duplicates};
 }
 
 function serialize(dataset) {
@@ -139,16 +145,24 @@ function readInputs(root = ROOT) {
     try { return JSON.parse(read(file)); }
     catch (error) { throw new Error(file + ": " + error.message); }
   };
-  return {index: json(files[0]), batches: files.slice(1, 7).map(json), audits: files.slice(7).map(read)};
+  const supplementaryFile = "supplementary.tsv";
+  if (root === ROOT || fs.existsSync(path.join(directory, "supplementary-source.json"))) {
+    requireThat(fs.existsSync(path.join(directory, supplementaryFile)) &&
+      fs.existsSync(path.join(directory, "supplementary-source.json")), "Supplementary source inputs are missing");
+  }
+  const supplementary = fs.existsSync(path.join(directory, supplementaryFile)) ? {
+    source: read(supplementaryFile), metadata: json("supplementary-source.json")
+  } : undefined;
+  return {index: json(files[0]), batches: files.slice(1, 7).map(json), audits: files.slice(7).map(read), supplementary};
 }
 
 function build({root = ROOT, check = false} = {}) {
-  const {index, batches, audits} = readInputs(root);
-  const result = assemble(index, batches, audits);
+  const {index, batches, audits, supplementary} = readInputs(root);
+  const result = assemble(index, batches, audits, supplementary);
   const script = serialize(result.dataset);
   const output = path.join(root, "dist", "vocab-2500-data.js");
   if (check) {
-    requireThat(fs.existsSync(output) && fs.readFileSync(output, "utf8") === script,
+    requireThat(fs.existsSync(output) && fs.readFileSync(output, "utf8").replace(/\r\n/gu, "\n") === script,
       "Production bank is missing or stale. Run node scripts/build-vocab-2500.cjs");
   } else {
     // Finish every validation before touching the production output. Atomic rename

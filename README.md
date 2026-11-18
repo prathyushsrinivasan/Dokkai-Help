@@ -32,7 +32,9 @@ Cards use local browser storage and persist across reloads in the same browser a
 
 ## 2500 Word Quiz
 
-The header's **2500 Word Quiz** link opens `#vocab-2500`, separate from personal flashcards and mock-test vocabulary. It loads all **1,546 verified numbered primary entries** from the book's six proofread batches. “2500” is the book's title and includes supplementary vocabulary; supplementary words and kana-index repetitions are outside this quiz's primary-entry scope.
+The header's **2500 Word Quiz** link opens `#vocab-2500`, separate from personal flashcards and mock-test vocabulary. It loads **2,530 entries: 1,546 numbered entries plus 984 supplementary words and expressions**. The additions cover supplementary index vocabulary, all 31 affix panels, and the verb-expression appendix. Repeated references reuse existing words. “2500” is the book title; the displayed count is the actual bank size, including the appendix's individual expressions.
+
+The original six batches and their IDs remain unchanged. Supplementary words, kana readings, original English glosses, and source references are maintained in `docs/vocab-2500/supplementary.tsv`, with source provenance and review details in [SUPPLEMENTARY.md](docs/vocab-2500/SUPPLEMENTARY.md). Source-related synonyms are excluded as competing choices even when their English glosses differ. The expansion preserves saved correct-entry progress from the original bank and restores an old active round if it remains valid under the expanded choice safeguards.
 
 The interface supports Japanese → English and English → Japanese, 10/25/50/all-entry rounds, shuffled questions and choices, checking with readings and source pages, scores, missed-word review/retry, and cumulative local progress. It preserves a round when leaving or reloading and keeps practice usable if saving fails. Quiz storage uses `n2-reading-room.vocab2500.session.v1` and `n2-reading-room.vocab2500.progress.v1`.
 
@@ -42,6 +44,8 @@ From the repository root:
 node scripts/build-vocab-2500.cjs          # validate all source inputs and generate the bank
 node scripts/build-vocab-2500.cjs --check  # check inputs and detect a stale generated bank
 node scripts/check-vocab-2500-engine.cjs   # deterministic engine checks with synthetic data
+node scripts/check-vocab-2500-supplementary.cjs # source inventory, stable IDs and original-bank preservation
+node scripts/check-vocab-2500-supplementary.cjs --browser # original-bank progress/round migration over HTTP and file://
 node scripts/check-vocab-2500.cjs --tooling-only
 node scripts/check-vocab-2500.cjs --synthetic-browser
 node scripts/check-vocab-2500.cjs --data-only

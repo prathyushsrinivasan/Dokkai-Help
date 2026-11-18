@@ -177,7 +177,7 @@ async function checkBrowser(synthetic = false) {
         await quiz.waitFor({state: "visible"});
         if (!synthetic) {
           const count = await page.evaluate(() => N2_VOCAB_2500.entries.length);
-          assert.equal(count, JSON.parse(fs.readFileSync(path.join(ROOT, "docs/vocab-2500/source-index.json"), "utf8")).actualEntryCount);
+          assert.equal(count, build({check: true}).dataset.entries.length);
           assert.match(await quiz.locator(".vocab-2500-summary").textContent(), /book entries/u,
             "The production bank must initialize without a not-ready message");
         }

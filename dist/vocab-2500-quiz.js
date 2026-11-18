@@ -8,6 +8,7 @@ globalThis.Vocab2500Quiz = (() => {
   const PROGRESS_KEY = "n2-reading-room.vocab2500.progress.v1";
   const sizes = [10, 25, 50, "all"];
   let page, content, notice, summary, engine, entries, byId, signature;
+  let compatibleSignatures = [];
   let state = {settings: {direction: "ja-en", size: 10}, round: null};
   let correctIds = new Set();
   let initialized = false;
@@ -61,7 +62,7 @@ globalThis.Vocab2500Quiz = (() => {
     return "v1:" + data.entries.length + ":" + (first >>> 0).toString(16) + ":" + (second >>> 0).toString(16);
   }
   function validSession(saved) {
-    if (!saved || saved.schemaVersion !== 1 || saved.datasetSignature !== signature || !validSettings(saved.settings)) return false;
+    if (!saved || saved.schemaVersion !== 1 || !compatibleSignature(saved.datasetSignature) || !validSettings(saved.settings)) return false;
     if (saved.round === null) return true;
     const {round, answers, position, selected} = saved;
     if (!engine.validateRound(round, entries) || round.direction !== saved.settings.direction || !round.questions.length ||
@@ -84,10 +85,13 @@ globalThis.Vocab2500Quiz = (() => {
       return null;
     }
   }
+  function compatibleSignature(value) {
+    return value === signature || compatibleSignatures.includes(value);
+  }
   function restore() {
     const progress = read(PROGRESS_KEY);
     if (progress !== null) {
-      if (progress && progress.schemaVersion === 1 && progress.datasetSignature === signature &&
+      if (progress && progress.schemaVersion === 1 && compatibleSignature(progress.datasetSignature) &&
           Array.isArray(progress.correctIds) && progress.correctIds.length <= entries.length &&
           progress.correctIds.every(id => typeof id === "string" && byId.has(id)) &&
           new Set(progress.correctIds).size === progress.correctIds.length) correctIds = new Set(progress.correctIds);
@@ -355,6 +359,12 @@ globalThis.Vocab2500Quiz = (() => {
     entries = data.entries;
     byId = new Map(entries.map(entry => [entry.id, entry]));
     signature = datasetSignature(data);
+    compatibleSignatures = Array.isArray(data.compatibleProgressSignatures) ?
+      data.compatibleProgressSignatures.filter(value => typeof value === "string") : [];
+    if (data.coverage && Number.isInteger(data.coverage.primary) && Number.isInteger(data.coverage.supplementary)) {
+      header.append(node("p", "coverage", data.coverage.primary.toLocaleString() + " numbered entries + " +
+        data.coverage.supplementary.toLocaleString() + " supplementary words and expressions."));
+    }
     restore();
     ready = true;
     render();

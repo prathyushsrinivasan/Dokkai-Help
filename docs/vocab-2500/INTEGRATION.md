@@ -1,5 +1,9 @@
 # Chat 10 integration handoff
 
+## Supplementary expansion — 2026-11-17
+
+The current bank has **2,530 entries**, including **984 supplementary words and expressions** added after the primary-only integration described below. See [SUPPLEMENTARY.md](SUPPLEMENTARY.md) for source provenance, counts, the 31 affix panels and appendix, original glosses, duplicate reuse, stable IDs, source-family choice exclusions, and legacy progress migration. The original primary batches and displayed fields are unchanged. The earlier status and tables below document the primary-only integration.
+
 Status on **2026-11-17 (Asia/Tokyo)**: **the production quiz is active locally with all 1,546 verified primary entries**. The six source batches and completed proofreading audits are present; the generated bank loads before the engine, quiz UI, and app. Actual-bank browser checks pass over HTTP and direct `file://`. No site was published or changes committed.
 
 ## Availability fix and current verification

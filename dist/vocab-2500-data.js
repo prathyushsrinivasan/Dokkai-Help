@@ -15,6 +15,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         11
+      ],
+      "relatedIds": [
+        "s5d58e02b76cf",
+        "s5fe46a8ec4c0"
       ]
     },
     {
@@ -29,6 +33,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         11
+      ],
+      "relatedIds": [
+        "s5773be7d3ded"
       ]
     },
     {
@@ -58,6 +65,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         11
+      ],
+      "relatedIds": [
+        "sd29b1961427c"
       ]
     },
     {
@@ -101,6 +111,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         11
+      ],
+      "relatedIds": [
+        "s3402c6a20f63",
+        "s7ecc55b7a82d"
       ]
     },
     {
@@ -130,6 +144,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         12
+      ],
+      "relatedIds": [
+        "s6f221d551ecd"
       ]
     },
     {
@@ -242,6 +259,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         13
+      ],
+      "relatedIds": [
+        "s0d40173188b3"
       ]
     },
     {
@@ -256,6 +276,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         13
+      ],
+      "relatedIds": [
+        "scf754fc73d57"
       ]
     },
     {
@@ -284,6 +307,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         13
+      ],
+      "relatedIds": [
+        "s7e5977917312"
       ]
     },
     {
@@ -299,6 +325,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         13
+      ],
+      "relatedIds": [
+        "s6cfd7567baa4"
       ]
     },
     {
@@ -313,6 +342,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         13
+      ],
+      "relatedIds": [
+        "s9cbbaf2e7ae8",
+        "sdaf1c3731805"
       ]
     },
     {
@@ -341,6 +374,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         14
+      ],
+      "relatedIds": [
+        "s2ea9803e5a74",
+        "s4b8fb13be7f1"
       ]
     },
     {
@@ -355,6 +392,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         14
+      ],
+      "relatedIds": [
+        "sd38b851a3fba"
       ]
     },
     {
@@ -369,6 +409,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         14
+      ],
+      "relatedIds": [
+        "sfe28307b3cb6"
       ]
     },
     {
@@ -383,6 +426,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         15
+      ],
+      "relatedIds": [
+        "s9fb3551a2b28"
       ]
     },
     {
@@ -425,6 +471,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         15
+      ],
+      "relatedIds": [
+        "se2c4bd17bf44",
+        "sec928dd3d175"
       ]
     },
     {
@@ -467,6 +517,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         15
+      ],
+      "relatedIds": [
+        "s22ff04c4f798",
+        "s9bba462d8cca"
       ]
     },
     {
@@ -495,6 +549,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         16
+      ],
+      "relatedIds": [
+        "s8c062293b756"
       ]
     },
     {
@@ -580,6 +637,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         16
+      ],
+      "relatedIds": [
+        "s14ab43f78126"
       ]
     },
     {
@@ -695,6 +755,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         17
+      ],
+      "relatedIds": [
+        "s81bb7d955203"
       ]
     },
     {
@@ -723,6 +786,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         18
+      ],
+      "relatedIds": [
+        "sc37e4c165db8"
       ]
     },
     {
@@ -751,6 +817,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         18
+      ],
+      "relatedIds": [
+        "s415c3af0e9bb"
       ]
     },
     {
@@ -850,6 +919,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         19
+      ],
+      "relatedIds": [
+        "s2892879e37b9"
       ]
     },
     {
@@ -880,6 +952,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         19
+      ],
+      "relatedIds": [
+        "s8734183ae01c"
       ]
     },
     {
@@ -923,6 +998,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         19
+      ],
+      "relatedIds": [
+        "s3c16dec8d556"
       ]
     },
     {
@@ -1082,6 +1160,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         22
+      ],
+      "relatedIds": [
+        "s6741a3f494bc"
       ]
     },
     {
@@ -1096,6 +1177,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         22
+      ],
+      "relatedIds": [
+        "s0b4491a4db33",
+        "sc8f824d913b9"
       ]
     },
     {
@@ -1110,6 +1195,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         22
+      ],
+      "relatedIds": [
+        "s9c4fa106497d",
+        "sd5bdaa787c64"
       ]
     },
     {
@@ -1196,6 +1285,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         23
+      ],
+      "relatedIds": [
+        "sffcde00eb9b6"
       ]
     },
     {
@@ -1224,6 +1316,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         23
+      ],
+      "relatedIds": [
+        "saf3dc2948eb1"
       ]
     },
     {
@@ -1238,6 +1333,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         23
+      ],
+      "relatedIds": [
+        "sb7f0c97aff3e",
+        "sdb68ca096ec3",
+        "se9af5efb37c1"
       ]
     },
     {
@@ -1309,6 +1409,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         24
+      ],
+      "relatedIds": [
+        "s88584922b74c"
       ]
     },
     {
@@ -1337,6 +1440,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         24
+      ],
+      "relatedIds": [
+        "s54e3c3639698"
       ]
     },
     {
@@ -1451,6 +1557,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         25
+      ],
+      "relatedIds": [
+        "s6d62894cbaa0"
       ]
     },
     {
@@ -1670,6 +1779,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         29
+      ],
+      "relatedIds": [
+        "saf2da827e261"
       ]
     },
     {
@@ -1684,6 +1796,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         29
+      ],
+      "relatedIds": [
+        "s6ac4ad0c8256"
       ]
     },
     {
@@ -1698,6 +1813,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         29
+      ],
+      "relatedIds": [
+        "s913b8bf70ed4"
       ]
     },
     {
@@ -1854,6 +1972,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         31
+      ],
+      "relatedIds": [
+        "s8bad93de16a1"
       ]
     },
     {
@@ -1882,6 +2003,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         34
+      ],
+      "relatedIds": [
+        "sb27b459fa39a"
       ]
     },
     {
@@ -1896,6 +2020,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         34
+      ],
+      "relatedIds": [
+        "s0be48c3803db"
       ]
     },
     {
@@ -1910,6 +2037,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         34
+      ],
+      "relatedIds": [
+        "sda04c3c5dfbe"
       ]
     },
     {
@@ -1938,6 +2068,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         34
+      ],
+      "relatedIds": [
+        "sa69798f797a3"
       ]
     },
     {
@@ -1966,6 +2099,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         34
+      ],
+      "relatedIds": [
+        "s2d3b95e60bf8"
       ]
     },
     {
@@ -1994,6 +2130,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         35
+      ],
+      "relatedIds": [
+        "s3fccf7d49fb6",
+        "sfa1301e737b5"
       ]
     },
     {
@@ -2124,6 +2264,11 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         36,
         37
+      ],
+      "relatedIds": [
+        "s11c1200b1b0e",
+        "s56a4d24ec4a6",
+        "s63dfa063ce4d"
       ]
     },
     {
@@ -2170,6 +2315,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         36,
         37
+      ],
+      "relatedIds": [
+        "s3e3bcad9cf8c"
       ]
     },
     {
@@ -2213,6 +2361,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         38
+      ],
+      "relatedIds": [
+        "s9fdcb078047b",
+        "se1a1f16d3ec2"
       ]
     },
     {
@@ -2241,6 +2393,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         38
+      ],
+      "relatedIds": [
+        "s404595809350",
+        "s4fde66af6144"
       ]
     },
     {
@@ -2255,6 +2411,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         38
+      ],
+      "relatedIds": [
+        "s82361d34832e"
       ]
     },
     {
@@ -2269,6 +2428,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         39
+      ],
+      "relatedIds": [
+        "s14fd9d310d3f",
+        "s7787b9a545c5",
+        "se67909686585"
       ]
     },
     {
@@ -2312,6 +2476,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         39
+      ],
+      "relatedIds": [
+        "s4fd4ef68e2f2"
       ]
     },
     {
@@ -2355,6 +2522,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         40
+      ],
+      "relatedIds": [
+        "s733000d5880a"
       ]
     },
     {
@@ -2383,6 +2553,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         40
+      ],
+      "relatedIds": [
+        "s5e39d3630157"
       ]
     },
     {
@@ -2397,7 +2570,8 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         40
-      ]
+      ],
+      "relatedIds": []
     },
     {
       "id": "v0169",
@@ -2411,6 +2585,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         40
+      ],
+      "relatedIds": [
+        "s9f2baa8f4f29"
       ]
     },
     {
@@ -2425,6 +2602,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         40
+      ],
+      "relatedIds": [
+        "s3226f1ed5582"
       ]
     },
     {
@@ -2467,6 +2647,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         41
+      ],
+      "relatedIds": [
+        "s28ae76be6e72"
       ]
     },
     {
@@ -2537,6 +2720,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         41
+      ],
+      "relatedIds": [
+        "sabe26aa668de"
       ]
     },
     {
@@ -2593,6 +2779,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         42
+      ],
+      "relatedIds": [
+        "s87b80a1fe0b0",
+        "sb702516fa9d7"
       ]
     },
     {
@@ -2621,6 +2811,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         43
+      ],
+      "relatedIds": [
+        "sc239a6eaa32e"
       ]
     },
     {
@@ -2780,6 +2973,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         45
+      ],
+      "relatedIds": [
+        "s80a70a1258e5"
       ]
     },
     {
@@ -2836,6 +3032,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         45
+      ],
+      "relatedIds": [
+        "s6797ebb583bf"
       ]
     },
     {
@@ -2850,6 +3049,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         45
+      ],
+      "relatedIds": [
+        "s2ef05ba2c5c2"
       ]
     },
     {
@@ -2907,6 +3109,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         46
+      ],
+      "relatedIds": [
+        "s4198d8626035"
       ]
     },
     {
@@ -2935,6 +3140,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         46
+      ],
+      "relatedIds": [
+        "s32e3be150c70",
+        "s8a671c1fee8f"
       ]
     },
     {
@@ -2993,6 +3202,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         48
+      ],
+      "relatedIds": [
+        "s116a1678322b"
       ]
     },
     {
@@ -3035,6 +3247,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         48
+      ],
+      "relatedIds": [
+        "s2b00776e2ad4"
       ]
     },
     {
@@ -3106,6 +3321,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         49
+      ],
+      "relatedIds": [
+        "seb5aa639c61e"
       ]
     },
     {
@@ -3134,6 +3352,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         49
+      ],
+      "relatedIds": [
+        "s730bd2fddce2"
       ]
     },
     {
@@ -3190,6 +3411,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         50
+      ],
+      "relatedIds": [
+        "sbebdd3c90b0a",
+        "sd83cab289255"
       ]
     },
     {
@@ -3204,6 +3429,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         50
+      ],
+      "relatedIds": [
+        "s22fa5a734af2"
       ]
     },
     {
@@ -3219,6 +3447,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         50
+      ],
+      "relatedIds": [
+        "s47da50a29c77"
       ]
     },
     {
@@ -3233,6 +3464,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         50
+      ],
+      "relatedIds": [
+        "sfa25ea9ce325"
       ]
     },
     {
@@ -3247,6 +3481,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         50
+      ],
+      "relatedIds": [
+        "s5ed1e6fcf564"
       ]
     },
     {
@@ -3318,6 +3555,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         51
+      ],
+      "relatedIds": [
+        "sc4cf9c3fad91"
       ]
     },
     {
@@ -3332,6 +3572,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         51
+      ],
+      "relatedIds": [
+        "sf566058862e2"
       ]
     },
     {
@@ -3503,6 +3746,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         53
+      ],
+      "relatedIds": [
+        "sa14f23af7016"
       ]
     },
     {
@@ -3632,6 +3878,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         54
+      ],
+      "relatedIds": [
+        "s69c528390d67"
       ]
     },
     {
@@ -3732,6 +3981,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         55
+      ],
+      "relatedIds": [
+        "sfd66c4e634f2"
       ]
     },
     {
@@ -3761,6 +4013,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         55
+      ],
+      "relatedIds": [
+        "sd7d67f2703a4"
       ]
     },
     {
@@ -3776,6 +4031,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         56
+      ],
+      "relatedIds": [
+        "s9e68b42c20c0"
       ]
     },
     {
@@ -3806,6 +4064,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         56
+      ],
+      "relatedIds": [
+        "sdf33760ccc05"
       ]
     },
     {
@@ -3820,6 +4081,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         59
+      ],
+      "relatedIds": [
+        "s2cc2fe23cec1"
       ]
     },
     {
@@ -3834,6 +4098,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         59
+      ],
+      "relatedIds": [
+        "s0c11e21bdc95",
+        "sabbe69eb82e3"
       ]
     },
     {
@@ -3920,6 +4188,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         60
+      ],
+      "relatedIds": [
+        "s1b59812f0a0d"
       ]
     },
     {
@@ -4066,6 +4337,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         61
+      ],
+      "relatedIds": [
+        "se25e6da21913"
       ]
     },
     {
@@ -4080,6 +4354,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         61
+      ],
+      "relatedIds": [
+        "sec0b9eaa0cb7"
       ]
     },
     {
@@ -4096,6 +4373,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         61
+      ],
+      "relatedIds": [
+        "s5905ed5077ac"
       ]
     },
     {
@@ -4110,6 +4390,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         61
+      ],
+      "relatedIds": [
+        "sc4815aa13419"
       ]
     },
     {
@@ -4194,6 +4477,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         62
+      ],
+      "relatedIds": [
+        "s459bfff149d9"
       ]
     },
     {
@@ -4222,6 +4508,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         62
+      ],
+      "relatedIds": [
+        "s032989cb0399"
       ]
     },
     {
@@ -4295,6 +4584,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         63
+      ],
+      "relatedIds": [
+        "sdc5d493f8b4b"
       ]
     },
     {
@@ -4338,7 +4630,8 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         64
-      ]
+      ],
+      "relatedIds": []
     },
     {
       "id": "v0305",
@@ -4408,6 +4701,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         64
+      ],
+      "relatedIds": [
+        "s3ccc8e591cc7"
       ]
     },
     {
@@ -4478,6 +4774,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         65
+      ],
+      "relatedIds": [
+        "s9b8d5092381e"
       ]
     },
     {
@@ -4621,6 +4920,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         66
+      ],
+      "relatedIds": [
+        "s1c18721211a6",
+        "sda68289f77f6"
       ]
     },
     {
@@ -4636,6 +4939,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         66
+      ],
+      "relatedIds": [
+        "se666b6d306bb"
       ]
     },
     {
@@ -4720,6 +5026,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         67
+      ],
+      "relatedIds": [
+        "s0d85098a678c"
       ]
     },
     {
@@ -4734,6 +5043,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         67
+      ],
+      "relatedIds": [
+        "s0e9e616e1599",
+        "s99454e6badce"
       ]
     },
     {
@@ -4748,6 +5061,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         67
+      ],
+      "relatedIds": [
+        "s283290b477f3"
       ]
     },
     {
@@ -4762,6 +5078,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         68
+      ],
+      "relatedIds": [
+        "se9621b7aec70"
       ]
     },
     {
@@ -4793,6 +5112,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         68
+      ],
+      "relatedIds": [
+        "s12f59715b12b"
       ]
     },
     {
@@ -4835,6 +5157,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         69
+      ],
+      "relatedIds": [
+        "s9b0838fafb33",
+        "sfd0d2fe84d26"
       ]
     },
     {
@@ -4877,6 +5203,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         69
+      ],
+      "relatedIds": [
+        "sc5b72a43efc4"
       ]
     },
     {
@@ -4919,6 +5248,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         69
+      ],
+      "relatedIds": [
+        "s1d64a8941346"
       ]
     },
     {
@@ -4933,6 +5265,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         70
+      ],
+      "relatedIds": [
+        "sc2ae6fa0af42",
+        "sc4f4322beec3"
       ]
     },
     {
@@ -4947,6 +5283,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         70
+      ],
+      "relatedIds": [
+        "s001f0f06729f",
+        "s3d6e1d5b606d"
       ]
     },
     {
@@ -4975,6 +5315,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         70
+      ],
+      "relatedIds": [
+        "s19c047818fe3"
       ]
     },
     {
@@ -4989,6 +5332,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         70
+      ],
+      "relatedIds": [
+        "s7739931b79ff"
       ]
     },
     {
@@ -5017,6 +5363,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         70
+      ],
+      "relatedIds": [
+        "se35be0bbf70c"
       ]
     },
     {
@@ -5101,6 +5450,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         71
+      ],
+      "relatedIds": [
+        "s9c7f2493cd9f"
       ]
     },
     {
@@ -5220,6 +5572,10 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         73,
         74
+      ],
+      "relatedIds": [
+        "s69fe87715a05",
+        "s7f97ce67230e"
       ]
     },
     {
@@ -5235,6 +5591,10 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         73,
         74
+      ],
+      "relatedIds": [
+        "s196125719f75",
+        "s210e95195d76"
       ]
     },
     {
@@ -5293,6 +5653,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         75
+      ],
+      "relatedIds": [
+        "s9289fa041200"
       ]
     },
     {
@@ -5308,6 +5671,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         75
+      ],
+      "relatedIds": [
+        "s4c260932604c"
       ]
     },
     {
@@ -5408,6 +5774,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         76
+      ],
+      "relatedIds": [
+        "s313b50760330"
       ]
     },
     {
@@ -5437,6 +5806,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         76
+      ],
+      "relatedIds": [
+        "s2459a3fe3ea0",
+        "s8d00e4566eec",
+        "sa6312a3081e5"
       ]
     },
     {
@@ -5512,6 +5886,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         81
+      ],
+      "relatedIds": [
+        "s77c167f5e040",
+        "s9eb612eef83a",
+        "sb0295c6a6b4a"
       ]
     },
     {
@@ -5638,6 +6017,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         82
+      ],
+      "relatedIds": [
+        "s7854ea657a3d",
+        "se84a36aafc11"
       ]
     },
     {
@@ -5666,6 +6049,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         82
+      ],
+      "relatedIds": [
+        "s3382870bc4ad",
+        "s3d25cd963e03"
       ]
     },
     {
@@ -5710,6 +6097,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         82
+      ],
+      "relatedIds": [
+        "s3e92823953b0"
       ]
     },
     {
@@ -5724,6 +6114,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         83
+      ],
+      "relatedIds": [
+        "s94a256c417e5"
       ]
     },
     {
@@ -5738,6 +6131,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         83
+      ],
+      "relatedIds": [
+        "s142b547a4a75"
       ]
     },
     {
@@ -5766,6 +6162,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         83
+      ],
+      "relatedIds": [
+        "sef363f12d4f1"
       ]
     },
     {
@@ -5851,6 +6250,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         85
+      ],
+      "relatedIds": [
+        "s314905b0da87",
+        "s82cb9f918e90"
       ]
     },
     {
@@ -5893,7 +6296,8 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         85
-      ]
+      ],
+      "relatedIds": []
     },
     {
       "id": "v0414",
@@ -5921,6 +6325,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         85
+      ],
+      "relatedIds": [
+        "s0fd74b035ace"
       ]
     },
     {
@@ -5936,6 +6343,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         86
+      ],
+      "relatedIds": [
+        "s1e8a6c8de6d3"
       ]
     },
     {
@@ -5964,6 +6374,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         86
+      ],
+      "relatedIds": [
+        "s0e58ffbf060a"
       ]
     },
     {
@@ -5978,6 +6391,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         86
+      ],
+      "relatedIds": [
+        "sb1456c4c007d"
       ]
     },
     {
@@ -5992,6 +6408,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         86
+      ],
+      "relatedIds": [
+        "s3e1b44d185e7",
+        "s7581344c7c57"
       ]
     },
     {
@@ -6020,6 +6440,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         86
+      ],
+      "relatedIds": [
+        "s3d3808377d12"
       ]
     },
     {
@@ -6048,6 +6471,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         87
+      ],
+      "relatedIds": [
+        "s20fdab401ec8"
       ]
     },
     {
@@ -6076,6 +6502,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         87
+      ],
+      "relatedIds": [
+        "s174dfbf95561"
       ]
     },
     {
@@ -6090,6 +6519,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         87
+      ],
+      "relatedIds": [
+        "s615677de0373"
       ]
     },
     {
@@ -6291,6 +6723,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         90
+      ],
+      "relatedIds": [
+        "sd20a2a94eb21"
       ]
     },
     {
@@ -6306,6 +6741,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         90
+      ],
+      "relatedIds": [
+        "se21507aa8285"
       ]
     },
     {
@@ -6350,6 +6788,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         91
+      ],
+      "relatedIds": [
+        "sb3492cf13baf"
       ]
     },
     {
@@ -6422,7 +6863,8 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         92
-      ]
+      ],
+      "relatedIds": []
     },
     {
       "id": "v0451",
@@ -6450,6 +6892,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         93
+      ],
+      "relatedIds": [
+        "s372c251e3b24"
       ]
     },
     {
@@ -6478,6 +6923,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         93
+      ],
+      "relatedIds": [
+        "s1c677a5eedbd"
       ]
     },
     {
@@ -6492,6 +6940,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         93
+      ],
+      "relatedIds": [
+        "s8f5ab70b827c"
       ]
     },
     {
@@ -6506,6 +6957,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         93
+      ],
+      "relatedIds": [
+        "s0fc08964f8a0",
+        "s2e4aa5d28ae5"
       ]
     },
     {
@@ -6520,6 +6975,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         93
+      ],
+      "relatedIds": [
+        "s26e5bbec5164"
       ]
     },
     {
@@ -6534,6 +6992,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         93
+      ],
+      "relatedIds": [
+        "s8943b95385d8"
       ]
     },
     {
@@ -6548,6 +7009,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         94
+      ],
+      "relatedIds": [
+        "s4ccdf3675bc4"
       ]
     },
     {
@@ -6604,6 +7068,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         94
+      ],
+      "relatedIds": [
+        "sa020c504f313"
       ]
     },
     {
@@ -6619,6 +7086,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         94
+      ],
+      "relatedIds": [
+        "se3ccc276481f"
       ]
     },
     {
@@ -6633,6 +7103,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         94
+      ],
+      "relatedIds": [
+        "sd2531d1a848a"
       ]
     },
     {
@@ -6676,6 +7149,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         95
+      ],
+      "relatedIds": [
+        "s73249b78be16"
       ]
     },
     {
@@ -6747,6 +7223,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         95
+      ],
+      "relatedIds": [
+        "sc72792f80e3e"
       ]
     },
     {
@@ -6776,6 +7255,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         96
+      ],
+      "relatedIds": [
+        "s4f8d8809af0d"
       ]
     },
     {
@@ -6916,6 +7398,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         97
+      ],
+      "relatedIds": [
+        "s01031d0353c9",
+        "s7055152b9ab6",
+        "s72ab3fb722d0"
       ]
     },
     {
@@ -6958,6 +7445,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         98
+      ],
+      "relatedIds": [
+        "sc05809978198",
+        "scf1478834a05"
       ]
     },
     {
@@ -6972,6 +7463,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         98
+      ],
+      "relatedIds": [
+        "s180288da00cc"
       ]
     },
     {
@@ -7169,6 +7663,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         101
+      ],
+      "relatedIds": [
+        "sb5163578782f"
       ]
     },
     {
@@ -7183,6 +7680,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         101
+      ],
+      "relatedIds": [
+        "s9c2250bc19d0",
+        "sef5386b83fe1",
+        "sf9c1d6392b14"
       ]
     },
     {
@@ -7268,6 +7770,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         102
+      ],
+      "relatedIds": [
+        "s3c5b962f01ad"
       ]
     },
     {
@@ -7283,6 +7788,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         102
+      ],
+      "relatedIds": [
+        "s22f8d4d84c26"
       ]
     },
     {
@@ -7311,6 +7819,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         102
+      ],
+      "relatedIds": [
+        "sf0aa50070f37"
       ]
     },
     {
@@ -7355,6 +7866,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         103
+      ],
+      "relatedIds": [
+        "sb4997bec8b21"
       ]
     },
     {
@@ -7414,6 +7928,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         103
+      ],
+      "relatedIds": [
+        "scda1425a2a80"
       ]
     },
     {
@@ -7444,6 +7961,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         104
+      ],
+      "relatedIds": [
+        "sd3a08e19b059"
       ]
     },
     {
@@ -7458,7 +7978,8 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         104
-      ]
+      ],
+      "relatedIds": []
     },
     {
       "id": "v0524",
@@ -7486,6 +8007,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         105
+      ],
+      "relatedIds": [
+        "sa980f1b9fbdb"
       ]
     },
     {
@@ -7528,6 +8052,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         105
+      ],
+      "relatedIds": [
+        "s41e6adb0b3fb"
       ]
     },
     {
@@ -7542,6 +8069,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         105
+      ],
+      "relatedIds": [
+        "sfeb0f266ec71"
       ]
     },
     {
@@ -7556,6 +8086,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         105
+      ],
+      "relatedIds": [
+        "s00588c3fa52d",
+        "s62fee2c7aacc"
       ]
     },
     {
@@ -7584,6 +8118,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         106
+      ],
+      "relatedIds": [
+        "sd2c6b60347bf"
       ]
     },
     {
@@ -7598,6 +8135,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         106
+      ],
+      "relatedIds": [
+        "s0a5b007d1457"
       ]
     },
     {
@@ -7641,6 +8181,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         106
+      ],
+      "relatedIds": [
+        "s6e28480f4e49"
       ]
     },
     {
@@ -7698,6 +8241,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         107
+      ],
+      "relatedIds": [
+        "s3d65004387de"
       ]
     },
     {
@@ -7712,6 +8258,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         107
+      ],
+      "relatedIds": [
+        "s81627f52549b"
       ]
     },
     {
@@ -7726,6 +8275,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         107
+      ],
+      "relatedIds": [
+        "sb3096967f070"
       ]
     },
     {
@@ -7740,6 +8292,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         107
+      ],
+      "relatedIds": [
+        "s4ee0e8e8e27f"
       ]
     },
     {
@@ -7754,6 +8309,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         107
+      ],
+      "relatedIds": [
+        "sed19ff0f11cf"
       ]
     },
     {
@@ -7812,6 +8370,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         108
+      ],
+      "relatedIds": [
+        "s49fc1185f16a",
+        "sdce1c696677c"
       ]
     },
     {
@@ -7840,6 +8402,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         108
+      ],
+      "relatedIds": [
+        "s16c220945781"
       ]
     },
     {
@@ -7882,6 +8447,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         109
+      ],
+      "relatedIds": [
+        "s3d60fd179363"
       ]
     },
     {
@@ -7910,6 +8478,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         109
+      ],
+      "relatedIds": [
+        "s45665db3c28b"
       ]
     },
     {
@@ -7924,6 +8495,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         109
+      ],
+      "relatedIds": [
+        "s9cae854da1ce"
       ]
     },
     {
@@ -7981,6 +8555,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         110
+      ],
+      "relatedIds": [
+        "s00edc4fca024",
+        "s1e169ec3d97f",
+        "s9f18612e3f75"
       ]
     },
     {
@@ -8009,6 +8588,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         110
+      ],
+      "relatedIds": [
+        "s351d1ae5eb3a"
       ]
     },
     {
@@ -8023,6 +8605,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         110
+      ],
+      "relatedIds": [
+        "sb302cb3d2291"
       ]
     },
     {
@@ -8051,6 +8636,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         110
+      ],
+      "relatedIds": [
+        "sf547468149b8"
       ]
     },
     {
@@ -8121,6 +8709,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         111
+      ],
+      "relatedIds": [
+        "s5de6547f9a23"
       ]
     },
     {
@@ -8136,6 +8727,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         111
+      ],
+      "relatedIds": [
+        "s96ad1e31a415"
       ]
     },
     {
@@ -8164,6 +8758,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         111
+      ],
+      "relatedIds": [
+        "se7a8858dec7c"
       ]
     },
     {
@@ -8292,6 +8889,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         113
+      ],
+      "relatedIds": [
+        "sf6995fac392a"
       ]
     },
     {
@@ -8321,6 +8921,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         113
+      ],
+      "relatedIds": [
+        "s24298c9d6561"
       ]
     },
     {
@@ -8335,6 +8938,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         113
+      ],
+      "relatedIds": [
+        "s69a248812432"
       ]
     },
     {
@@ -8363,6 +8969,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         114
+      ],
+      "relatedIds": [
+        "s6623c2d02d2f"
       ]
     },
     {
@@ -8377,6 +8986,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         114
+      ],
+      "relatedIds": [
+        "sd34a42a07754"
       ]
     },
     {
@@ -8575,6 +9187,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         115
+      ],
+      "relatedIds": [
+        "s08dc349cc573"
       ]
     },
     {
@@ -8589,6 +9204,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         116
+      ],
+      "relatedIds": [
+        "sc3b187c6f34b"
       ]
     },
     {
@@ -8688,6 +9306,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         117
+      ],
+      "relatedIds": [
+        "s6167ee0760bc"
       ]
     },
     {
@@ -8870,6 +9491,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         118
+      ],
+      "relatedIds": [
+        "s2999742a6b03"
       ]
     },
     {
@@ -8912,6 +9536,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         118
+      ],
+      "relatedIds": [
+        "s092a4a0ba550"
       ]
     },
     {
@@ -8968,6 +9595,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         119
+      ],
+      "relatedIds": [
+        "sd7123671d6cf"
       ]
     },
     {
@@ -9010,6 +9640,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         121
+      ],
+      "relatedIds": [
+        "s8accffd12401"
       ]
     },
     {
@@ -9024,6 +9657,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         121
+      ],
+      "relatedIds": [
+        "s5b70abd50b04",
+        "sbced6dc94517"
       ]
     },
     {
@@ -9038,6 +9675,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         121
+      ],
+      "relatedIds": [
+        "se6f5609e6c3c"
       ]
     },
     {
@@ -9111,6 +9751,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         122
+      ],
+      "relatedIds": [
+        "sef4365e91a65"
       ]
     },
     {
@@ -9139,6 +9782,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         122
+      ],
+      "relatedIds": [
+        "se18d718d85a1"
       ]
     },
     {
@@ -9153,6 +9799,12 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         122
+      ],
+      "relatedIds": [
+        "s85d5e30cd870",
+        "s96359c2c3e2d",
+        "sc6ead31822cd",
+        "sdee8be872758"
       ]
     },
     {
@@ -9167,6 +9819,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         122
+      ],
+      "relatedIds": [
+        "s281465b06b2e",
+        "sd112e9a248c5"
       ]
     },
     {
@@ -9196,6 +9852,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         123
+      ],
+      "relatedIds": [
+        "s28904c001f23"
       ]
     },
     {
@@ -9238,6 +9897,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         123
+      ],
+      "relatedIds": [
+        "se917d5521706"
       ]
     },
     {
@@ -9266,6 +9928,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         123
+      ],
+      "relatedIds": [
+        "s06c35b2d89f7"
       ]
     },
     {
@@ -9294,6 +9959,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         124
+      ],
+      "relatedIds": [
+        "s0437a31c00fc"
       ]
     },
     {
@@ -9308,6 +9976,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         124
+      ],
+      "relatedIds": [
+        "s076aaa271639",
+        "sc42008a148a6"
       ]
     },
     {
@@ -9378,6 +10050,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         125
+      ],
+      "relatedIds": [
+        "s9fb9a15489eb",
+        "sb08c61608773"
       ]
     },
     {
@@ -9392,6 +10068,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         125
+      ],
+      "relatedIds": [
+        "s3331aa8ccc18"
       ]
     },
     {
@@ -9406,6 +10085,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         125
+      ],
+      "relatedIds": [
+        "s5dbc86969d82"
       ]
     },
     {
@@ -9435,6 +10117,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         125
+      ],
+      "relatedIds": [
+        "s69e830f8fee4"
       ]
     },
     {
@@ -9464,6 +10149,10 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         126,
         127
+      ],
+      "relatedIds": [
+        "sa2259027bb25",
+        "sdd7227c7c916"
       ]
     },
     {
@@ -9539,6 +10228,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         126,
         127
+      ],
+      "relatedIds": [
+        "se36c45c106c9"
       ]
     },
     {
@@ -9554,6 +10246,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         126,
         127
+      ],
+      "relatedIds": [
+        "s27a7363dd39f"
       ]
     },
     {
@@ -9568,6 +10263,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         128
+      ],
+      "relatedIds": [
+        "scbaf1648816e"
       ]
     },
     {
@@ -9596,6 +10294,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         128
+      ],
+      "relatedIds": [
+        "s46027dcb885e"
       ]
     },
     {
@@ -9624,6 +10325,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         128
+      ],
+      "relatedIds": [
+        "s20624d75f3de"
       ]
     },
     {
@@ -9680,6 +10384,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         129
+      ],
+      "relatedIds": [
+        "sc10cc44b3dce"
       ]
     },
     {
@@ -9694,6 +10401,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         129
+      ],
+      "relatedIds": [
+        "s92e6a8742f11"
       ]
     },
     {
@@ -9736,6 +10446,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         129
+      ],
+      "relatedIds": [
+        "sf50b5b32a850"
       ]
     },
     {
@@ -9778,6 +10491,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         130
+      ],
+      "relatedIds": [
+        "s0c3e7528a04e"
       ]
     },
     {
@@ -9848,6 +10564,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         130
+      ],
+      "relatedIds": [
+        "s9e478c0f8370"
       ]
     },
     {
@@ -9919,6 +10638,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         132
+      ],
+      "relatedIds": [
+        "s1ec05bf42a55"
       ]
     },
     {
@@ -9989,6 +10711,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         132
+      ],
+      "relatedIds": [
+        "s7ae3cbe19973",
+        "sb6d52ac11c9a"
       ]
     },
     {
@@ -10003,6 +10729,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         132
+      ],
+      "relatedIds": [
+        "s6e2de6918fac",
+        "sf2b1bf0948b1"
       ]
     },
     {
@@ -10018,6 +10748,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         133
+      ],
+      "relatedIds": [
+        "s8783b92a7308"
       ]
     },
     {
@@ -10076,6 +10809,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         133
+      ],
+      "relatedIds": [
+        "seafd38d64b31"
       ]
     },
     {
@@ -10132,6 +10868,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         134
+      ],
+      "relatedIds": [
+        "s04306227bd3a",
+        "sdbf11036f277"
       ]
     },
     {
@@ -10274,6 +11014,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         135
+      ],
+      "relatedIds": [
+        "s31823180e797"
       ]
     },
     {
@@ -10302,6 +11045,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         135
+      ],
+      "relatedIds": [
+        "s7c53670a8b28"
       ]
     },
     {
@@ -10372,6 +11118,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         136
+      ],
+      "relatedIds": [
+        "s4f6fb0a77965",
+        "se1d9222fd0b4"
       ]
     },
     {
@@ -10386,6 +11136,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         136
+      ],
+      "relatedIds": [
+        "s4521ef28623f"
       ]
     },
     {
@@ -10442,6 +11195,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         136
+      ],
+      "relatedIds": [
+        "sa3dcdd1bb13c"
       ]
     },
     {
@@ -10584,6 +11340,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         137
+      ],
+      "relatedIds": [
+        "sdd5a2e3ad065"
       ]
     },
     {
@@ -10626,6 +11385,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         138
+      ],
+      "relatedIds": [
+        "sdc22bea7bee1"
       ]
     },
     {
@@ -10640,6 +11402,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         138
+      ],
+      "relatedIds": [
+        "s56d053e1cda4"
       ]
     },
     {
@@ -10669,6 +11434,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         138
+      ],
+      "relatedIds": [
+        "s31bd10447fca"
       ]
     },
     {
@@ -10711,6 +11479,12 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         140
+      ],
+      "relatedIds": [
+        "s401b64981d39",
+        "s80d911ade360",
+        "se2ee2b0e73dc",
+        "see2791460e4a"
       ]
     },
     {
@@ -10797,6 +11571,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         140
+      ],
+      "relatedIds": [
+        "s9b93dcc4c9c3"
       ]
     },
     {
@@ -10812,6 +11589,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         141
+      ],
+      "relatedIds": [
+        "safc69332d1e9"
       ]
     },
     {
@@ -10827,6 +11607,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         141
+      ],
+      "relatedIds": [
+        "sf6846a1640cf"
       ]
     },
     {
@@ -10841,6 +11624,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         141
+      ],
+      "relatedIds": [
+        "se2b94dafa455"
       ]
     },
     {
@@ -10954,6 +11740,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         142
+      ],
+      "relatedIds": [
+        "s41e51eefe40c"
       ]
     },
     {
@@ -11070,7 +11859,11 @@ globalThis.N2_VOCAB_2500 = {
         "competition",
         "event"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s83f3e570b7a5",
+        "sdf3b9ed570ad"
+      ]
     },
     {
       "id": "v0779",
@@ -11098,7 +11891,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "fight"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sa58e4fd1c653"
+      ]
     },
     {
       "id": "v0781",
@@ -11127,7 +11923,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "victory or defeat"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s0d2ad8b76e8c",
+        "s33372c854e02"
+      ]
     },
     {
       "id": "v0783",
@@ -11183,7 +11983,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "defeated"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s01295a309899"
+      ]
     },
     {
       "id": "v0787",
@@ -11226,7 +12029,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "start"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s809511c74cb2",
+        "sdd8c17ec76f6"
+      ]
     },
     {
       "id": "v0790",
@@ -11255,7 +12062,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "extension"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "saf6e8ae19b7f"
+      ]
     },
     {
       "id": "v0792",
@@ -11326,7 +12136,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "opponent"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "scca39644759c"
+      ]
     },
     {
       "id": "v0797",
@@ -11354,7 +12167,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "ranking"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "se7b81a331c2e"
+      ]
     },
     {
       "id": "v0799",
@@ -11383,7 +12199,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "instruction"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sd928a36b6908"
+      ]
     },
     {
       "id": "v0801",
@@ -11411,7 +12230,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "hard"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s95c11f15724f"
+      ]
     },
     {
       "id": "v0803",
@@ -11441,7 +12263,10 @@ globalThis.N2_VOCAB_2500 = {
         "trick",
         "technique"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sa602c2d1cb4c"
+      ]
     },
     {
       "id": "v0805",
@@ -11470,7 +12295,11 @@ globalThis.N2_VOCAB_2500 = {
         "form",
         "appearance"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s41f958545b8e",
+        "s6b18fa9442b8"
+      ]
     },
     {
       "id": "v0807",
@@ -11542,7 +12371,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "not quite"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sad3078b421b4"
+      ]
     },
     {
       "id": "v0812",
@@ -11599,7 +12431,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "looks"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s7759441b304b",
+        "se5592fd0cdef"
+      ]
     },
     {
       "id": "v0816",
@@ -11669,7 +12505,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "unified"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s87cd072273bb"
+      ]
     },
     {
       "id": "v0821",
@@ -11698,7 +12537,10 @@ globalThis.N2_VOCAB_2500 = {
         "loose",
         "too large"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s3c06ecf05498"
+      ]
     },
     {
       "id": "v0823",
@@ -11726,7 +12568,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "cotton"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s828277f00405"
+      ]
     },
     {
       "id": "v0825",
@@ -11811,7 +12656,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "idol"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s2bc7bb77a597",
+        "sf37f32eaf5f7"
+      ]
     },
     {
       "id": "v0831",
@@ -11825,7 +12674,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "stage"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s16d2a5db83d2"
+      ]
     },
     {
       "id": "v0832",
@@ -11867,7 +12719,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "play"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s8b98e5618044"
+      ]
     },
     {
       "id": "v0835",
@@ -11939,7 +12794,11 @@ globalThis.N2_VOCAB_2500 = {
         "acting",
         "act"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s302db57559ef",
+        "s430ee5eabee1"
+      ]
     },
     {
       "id": "v0840",
@@ -11982,7 +12841,10 @@ globalThis.N2_VOCAB_2500 = {
         "observe",
         "watch"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sf8096bfb6d08"
+      ]
     },
     {
       "id": "v0843",
@@ -12052,7 +12914,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "silly"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s658b8585d24a"
+      ]
     },
     {
       "id": "v0848",
@@ -12166,7 +13031,10 @@ globalThis.N2_VOCAB_2500 = {
         "impression",
         "opinion"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sc37ff0ae808e"
+      ]
     },
     {
       "id": "v0856",
@@ -12180,7 +13048,12 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "award"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s4d9e725eb343",
+        "sbac89987e8f2",
+        "se1d935aea701"
+      ]
     },
     {
       "id": "v0857",
@@ -12194,7 +13067,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "book"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "scde2f5a95d8d"
+      ]
     },
     {
       "id": "v0858",
@@ -12222,7 +13098,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "work"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s9ce604e815a9"
+      ]
     },
     {
       "id": "v0860",
@@ -12236,7 +13115,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "author"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s7d4146ca0827"
+      ]
     },
     {
       "id": "v0861",
@@ -12250,7 +13132,12 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "writer"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sab9ee088afcc",
+        "sda261e31af9f",
+        "sdfece0e0ced7"
+      ]
     },
     {
       "id": "v0862",
@@ -12264,7 +13151,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "pen name"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s47a44b4982e8"
+      ]
     },
     {
       "id": "v0863",
@@ -12278,7 +13168,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "protagonist"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s58ad66811efd",
+        "sf3a77f534e5e"
+      ]
     },
     {
       "id": "v0864",
@@ -12292,7 +13186,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "romance"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s2f81d2601069",
+        "s99645078cba5"
+      ]
     },
     {
       "id": "v0865",
@@ -12348,7 +13246,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "Medieval Ages"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sd50b7443e556"
+      ]
     },
     {
       "id": "v0869",
@@ -12362,7 +13263,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "civilization"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s335f8f46f53a"
+      ]
     },
     {
       "id": "v0870",
@@ -12560,7 +13464,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "avid reader"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s39596ef3832d",
+        "se503c742cbd6"
+      ]
     },
     {
       "id": "v0884",
@@ -12620,7 +13528,10 @@ globalThis.N2_VOCAB_2500 = {
         "be wrapped up in",
         "be passionate about"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s2525d11ba500"
+      ]
     },
     {
       "id": "v0888",
@@ -12648,7 +13559,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "collection"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s2b1dd6264b6e"
+      ]
     },
     {
       "id": "v0890",
@@ -12676,7 +13590,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "novice"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "se7cefb462531"
+      ]
     },
     {
       "id": "v0892",
@@ -12690,7 +13607,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "beginner"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sb35c7769ecf1"
+      ]
     },
     {
       "id": "v0893",
@@ -12718,7 +13638,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "master"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s20b9ad031a1f"
+      ]
     },
     {
       "id": "v0895",
@@ -12760,7 +13683,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "outdoor"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s37b77ad882f7",
+        "saccc0035961f"
+      ]
     },
     {
       "id": "v0898",
@@ -12774,7 +13701,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "knitting"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sa79109b5a177"
+      ]
     },
     {
       "id": "v0899",
@@ -12788,7 +13718,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "magic"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s0012573d0fab",
+        "s65353c6d07ec"
+      ]
     },
     {
       "id": "v0900",
@@ -12802,7 +13736,12 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "fortune-telling"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s0e87530141f6",
+        "s1335be7182da",
+        "s46a8a4b60ece"
+      ]
     },
     {
       "id": "v0901",
@@ -12830,7 +13769,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "tradition"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s117e15fdd6f2"
+      ]
     },
     {
       "id": "v0903",
@@ -12858,7 +13800,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "photography"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s35ffe27f4341"
+      ]
     },
     {
       "id": "v0905",
@@ -12901,7 +13846,12 @@ globalThis.N2_VOCAB_2500 = {
         "win",
         "hit"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s0b3fe7caacba",
+        "s4315931bafe0",
+        "sa4c8e1ee466d"
+      ]
     },
     {
       "id": "v0908",
@@ -12943,7 +13893,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "combine"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s8735f6abc46d"
+      ]
     },
     {
       "id": "v0911",
@@ -12972,7 +13925,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "climate"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s45ec1a16f5b8"
+      ]
     },
     {
       "id": "v0913",
@@ -12986,7 +13942,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "season"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s36e49e7b5db8"
+      ]
     },
     {
       "id": "v0914",
@@ -13000,7 +13959,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "four seasons"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s6feaed6494b1"
+      ]
     },
     {
       "id": "v0915",
@@ -13015,7 +13977,10 @@ globalThis.N2_VOCAB_2500 = {
         "budding",
         "swell"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "se57d498e9d0d"
+      ]
     },
     {
       "id": "v0916",
@@ -13029,7 +13994,12 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "rainy season"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s3cb7039c5b8c",
+        "s4e9d3ac5ea49",
+        "s553bdd1dcb1b"
+      ]
     },
     {
       "id": "v0917",
@@ -13057,7 +14027,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "temperate zone"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s82e1a94b90be"
+      ]
     },
     {
       "id": "v0919",
@@ -13113,7 +14086,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "before we know it"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sa622d33485c1"
+      ]
     },
     {
       "id": "v0923",
@@ -13141,7 +14117,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "soaked"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s9aedd2c3767a"
+      ]
     },
     {
       "id": "v0925",
@@ -13198,7 +14177,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "get colder"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s1cd514a8f21b"
+      ]
     },
     {
       "id": "v0929",
@@ -13227,7 +14209,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "weather condition"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sfff9ae264823"
+      ]
     },
     {
       "id": "v0931",
@@ -13311,7 +14296,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "somewhat"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s5a4dac6258ac"
+      ]
     },
     {
       "id": "v0937",
@@ -13425,7 +14413,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "overflow"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s65b61b8b720d"
+      ]
     },
     {
       "id": "v0945",
@@ -13439,7 +14430,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "rainfall"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s29556f72cb98",
+        "s35ab594296ee"
+      ]
     },
     {
       "id": "v0946",
@@ -13467,7 +14462,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "atmosphere"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sf82380ecf2dd"
+      ]
     },
     {
       "id": "v0948",
@@ -13623,7 +14621,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "immediately after"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sa7729a8c3a54"
+      ]
     },
     {
       "id": "v0959",
@@ -13637,7 +14638,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "action"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sd3330fe450d6",
+        "sf0572fe517d2"
+      ]
     },
     {
       "id": "v0960",
@@ -13735,7 +14740,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "desert"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s10395ba98325"
+      ]
     },
     {
       "id": "v0967",
@@ -13791,7 +14799,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "seashore"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s3706620375d1"
+      ]
     },
     {
       "id": "v0971",
@@ -13820,7 +14831,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "bottom"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s8c0f8088c6a7"
+      ]
     },
     {
       "id": "v0973",
@@ -13891,7 +14905,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "human"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s2a8420d0480d"
+      ]
     },
     {
       "id": "v0978",
@@ -13905,7 +14922,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "natural"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sccfeadee53b9",
+        "sfe423e8c8806"
+      ]
     },
     {
       "id": "v0979",
@@ -13919,7 +14940,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "sunlight"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sc63cdc531f78"
+      ]
     },
     {
       "id": "v0980",
@@ -13933,7 +14957,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "rise"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s0d503792ad07"
+      ]
     },
     {
       "id": "v0981",
@@ -13947,7 +14974,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "shadow"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sbf5d79ad853c"
+      ]
     },
     {
       "id": "v0982",
@@ -14004,7 +15034,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "quietly"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sc20703eef8ac"
+      ]
     },
     {
       "id": "v0986",
@@ -14162,7 +15195,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "this and that"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s05505cb87187"
+      ]
     },
     {
       "id": "v0997",
@@ -14190,7 +15226,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "roll"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "saafa9b7b521d"
+      ]
     },
     {
       "id": "v0999",
@@ -14247,7 +15286,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "exhibition"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s696a3c670d56"
+      ]
     },
     {
       "id": "v1003",
@@ -14276,7 +15318,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "nervously"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "sd29e8cf35310"
+      ]
     },
     {
       "id": "v1005",
@@ -14290,7 +15335,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "grave"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s8d14ba8c00ed",
+        "sa5191aca11c0"
+      ]
     },
     {
       "id": "v1006",
@@ -14375,7 +15424,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "carry on one's back"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s3d67c2427d8a"
+      ]
     },
     {
       "id": "v1012",
@@ -14418,7 +15470,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "travel"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s4de0d77d97de",
+        "s93f69f826e87"
+      ]
     },
     {
       "id": "v1015",
@@ -14432,7 +15488,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "leisure activities"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s107ccbeeae80"
+      ]
     },
     {
       "id": "v1016",
@@ -14504,7 +15563,10 @@ globalThis.N2_VOCAB_2500 = {
         "go around",
         "surrounding"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s06f0c4cc3016"
+      ]
     },
     {
       "id": "v1021",
@@ -14518,7 +15580,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "plan"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s5a025aa413db"
+      ]
     },
     {
       "id": "v1022",
@@ -14561,7 +15626,10 @@ globalThis.N2_VOCAB_2500 = {
         "arrangement",
         "search"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s95d1494e5085"
+      ]
     },
     {
       "id": "v1025",
@@ -14589,7 +15657,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "flight"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s6fe0ccc865f4"
+      ]
     },
     {
       "id": "v1027",
@@ -14617,7 +15688,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "excess"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "safe30d45344e"
+      ]
     },
     {
       "id": "v1029",
@@ -14631,7 +15705,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "fly"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "s0d03e09f20a8",
+        "s1e6d5af187f6"
+      ]
     },
     {
       "id": "v1030",
@@ -14645,7 +15723,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "unexpectedly"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "relatedIds": [
+        "se176a9ca32bb"
+      ]
     },
     {
       "id": "v1031",
@@ -14743,6 +15824,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "自然・レジャー",
       "pdfPages": [
         188
+      ],
+      "relatedIds": [
+        "s32bd534b19b7"
       ]
     },
     {
@@ -14771,6 +15855,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "自然・レジャー",
       "pdfPages": [
         188
+      ],
+      "relatedIds": [
+        "sfa3cb5ac9d19"
       ]
     },
     {
@@ -14785,6 +15872,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "自然・レジャー",
       "pdfPages": [
         188
+      ],
+      "relatedIds": [
+        "sb95ef0df9e84"
       ]
     },
     {
@@ -14813,6 +15903,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "自然・レジャー",
       "pdfPages": [
         189
+      ],
+      "relatedIds": [
+        "sa730ae68d4e4"
       ]
     },
     {
@@ -14828,6 +15921,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "自然・レジャー",
       "pdfPages": [
         189
+      ],
+      "relatedIds": [
+        "s04b9ef2c2cb0",
+        "sf2eb16e7d52f"
       ]
     },
     {
@@ -14900,6 +15997,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         192,
         193
+      ],
+      "relatedIds": [
+        "sbe8aa8b6ec79"
       ]
     },
     {
@@ -14930,6 +16030,10 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         192,
         193
+      ],
+      "relatedIds": [
+        "s48717c50597f",
+        "sba03f3f7ad43"
       ]
     },
     {
@@ -14945,6 +16049,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         192,
         193
+      ],
+      "relatedIds": [
+        "sa96df030eed7"
       ]
     },
     {
@@ -15004,6 +16111,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         194
+      ],
+      "relatedIds": [
+        "sb0c49c21d959"
       ]
     },
     {
@@ -15018,6 +16128,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         194
+      ],
+      "relatedIds": [
+        "s82d3130fa582",
+        "s85c48c1e2c3c"
       ]
     },
     {
@@ -15046,6 +16160,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         194
+      ],
+      "relatedIds": [
+        "s4a1b7b46b087"
       ]
     },
     {
@@ -15117,6 +16234,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         195
+      ],
+      "relatedIds": [
+        "s59a286495b98"
       ]
     },
     {
@@ -15131,6 +16251,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         195
+      ],
+      "relatedIds": [
+        "s12aac55afbcb"
       ]
     },
     {
@@ -15159,6 +16282,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         195
+      ],
+      "relatedIds": [
+        "s66361c1f7134"
       ]
     },
     {
@@ -15173,6 +16299,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         195
+      ],
+      "relatedIds": [
+        "s0c554a4cec34"
       ]
     },
     {
@@ -15230,6 +16359,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         196
+      ],
+      "relatedIds": [
+        "s813b0dfcc992"
       ]
     },
     {
@@ -15244,6 +16376,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         196
+      ],
+      "relatedIds": [
+        "s6013a55482ef"
       ]
     },
     {
@@ -15399,6 +16534,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         197
+      ],
+      "relatedIds": [
+        "sabcd2cee9843"
       ]
     },
     {
@@ -15427,6 +16565,12 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         198
+      ],
+      "relatedIds": [
+        "s047348a32aec",
+        "sc4caeecd2fa8",
+        "sdce68161cf70",
+        "sec05f6102b91"
       ]
     },
     {
@@ -15525,6 +16669,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         200
+      ],
+      "relatedIds": [
+        "s79636f6ec9de"
       ]
     },
     {
@@ -15554,6 +16701,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         200
+      ],
+      "relatedIds": [
+        "s55bd630b22fe"
       ]
     },
     {
@@ -15583,6 +16733,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         200
+      ],
+      "relatedIds": [
+        "sa6a89e68a2d9"
       ]
     },
     {
@@ -15612,6 +16765,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         201
+      ],
+      "relatedIds": [
+        "sef8b35c319ba"
       ]
     },
     {
@@ -15626,6 +16782,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         201
+      ],
+      "relatedIds": [
+        "s893ace576988"
       ]
     },
     {
@@ -15641,6 +16800,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         201
+      ],
+      "relatedIds": [
+        "s9aac105090b1"
       ]
     },
     {
@@ -15655,6 +16817,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         201
+      ],
+      "relatedIds": [
+        "s69dcd3c98a04"
       ]
     },
     {
@@ -15669,6 +16834,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         201
+      ],
+      "relatedIds": [
+        "s44e9d89ed553"
       ]
     },
     {
@@ -15684,6 +16852,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         202
+      ],
+      "relatedIds": [
+        "s8ec30e972129",
+        "sac77c4d8fae5",
+        "sf8e93ab6f36c"
       ]
     },
     {
@@ -15698,6 +16871,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         202
+      ],
+      "relatedIds": [
+        "sd8141697629b"
       ]
     },
     {
@@ -15712,6 +16888,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         202
+      ],
+      "relatedIds": [
+        "sad5dca4335e4"
       ]
     },
     {
@@ -15769,6 +16948,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         202
+      ],
+      "relatedIds": [
+        "sd792280c985f"
       ]
     },
     {
@@ -15797,6 +16979,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         203
+      ],
+      "relatedIds": [
+        "s553e5fbef06a"
       ]
     },
     {
@@ -15811,6 +16996,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         203
+      ],
+      "relatedIds": [
+        "sa7b3fd750798",
+        "sd84197db463f"
       ]
     },
     {
@@ -15853,6 +17042,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         204
+      ],
+      "relatedIds": [
+        "s0cd22c571c73"
       ]
     },
     {
@@ -15867,6 +17059,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         204
+      ],
+      "relatedIds": [
+        "s10a8949ded40",
+        "s3c417fd77de4"
       ]
     },
     {
@@ -15895,6 +17091,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         204
+      ],
+      "relatedIds": [
+        "sf16f2d47d639"
       ]
     },
     {
@@ -15925,6 +17124,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         205
+      ],
+      "relatedIds": [
+        "s3ba309993d8d",
+        "sc1f21f14d967"
       ]
     },
     {
@@ -16025,6 +17228,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         205
+      ],
+      "relatedIds": [
+        "sf86411e5ffb0"
       ]
     },
     {
@@ -16113,6 +17319,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         206
+      ],
+      "relatedIds": [
+        "sc8d65f565c85"
       ]
     },
     {
@@ -16127,6 +17336,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         206
+      ],
+      "relatedIds": [
+        "s30cc834bfca9"
       ]
     },
     {
@@ -16183,6 +17395,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         207
+      ],
+      "relatedIds": [
+        "s286ab01442c0"
       ]
     },
     {
@@ -16211,6 +17426,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         207
+      ],
+      "relatedIds": [
+        "sa6c47c4511c0"
       ]
     },
     {
@@ -16225,6 +17443,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         208
+      ],
+      "relatedIds": [
+        "see1ab492b091"
       ]
     },
     {
@@ -16253,6 +17474,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         208
+      ],
+      "relatedIds": [
+        "s73f1b5b2c4f1",
+        "sdf8f97912945"
       ]
     },
     {
@@ -16267,6 +17492,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         208
+      ],
+      "relatedIds": [
+        "s365a4ef5d762",
+        "s6f89f77d6284"
       ]
     },
     {
@@ -16309,6 +17538,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         209
+      ],
+      "relatedIds": [
+        "sc9579e2a54d9"
       ]
     },
     {
@@ -16380,6 +17612,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         209
+      ],
+      "relatedIds": [
+        "scd21918a436b"
       ]
     },
     {
@@ -16494,6 +17729,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         210
+      ],
+      "relatedIds": [
+        "s9e145dc9fd26"
       ]
     },
     {
@@ -16508,6 +17746,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         210
+      ],
+      "relatedIds": [
+        "sd4cfe0d759e7",
+        "se11aedd7f293"
       ]
     },
     {
@@ -16623,6 +17865,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         214
+      ],
+      "relatedIds": [
+        "s9cfed9e8f381",
+        "see02ef098b64"
       ]
     },
     {
@@ -16652,6 +17898,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         214
+      ],
+      "relatedIds": [
+        "s8b5251ac52fb"
       ]
     },
     {
@@ -16666,6 +17915,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         214
+      ],
+      "relatedIds": [
+        "sb54b72a8ff12",
+        "sc56cc162b977"
       ]
     },
     {
@@ -16766,6 +18019,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         215
+      ],
+      "relatedIds": [
+        "s41f4566ccc47"
       ]
     },
     {
@@ -16795,6 +18051,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         215
+      ],
+      "relatedIds": [
+        "s7b6176497a8e",
+        "sc086fcb5ebc0"
       ]
     },
     {
@@ -17052,6 +18312,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         218
+      ],
+      "relatedIds": [
+        "s3a22c3100866"
       ]
     },
     {
@@ -17080,6 +18343,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         218
+      ],
+      "relatedIds": [
+        "s2f2f7e4fb0da",
+        "sdef0173ec2e7",
+        "seb14c2b0e42c"
       ]
     },
     {
@@ -17094,6 +18362,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         219
+      ],
+      "relatedIds": [
+        "sd52cec5e9d0a"
       ]
     },
     {
@@ -17108,6 +18379,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         219
+      ],
+      "relatedIds": [
+        "sa9193f98c285"
       ]
     },
     {
@@ -17151,6 +18425,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         219
+      ],
+      "relatedIds": [
+        "s6fb1e5d2a7a8",
+        "sf83b222d72f1"
       ]
     },
     {
@@ -17223,6 +18501,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         220
+      ],
+      "relatedIds": [
+        "s871c31c07061"
       ]
     },
     {
@@ -17266,6 +18547,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         220
+      ],
+      "relatedIds": [
+        "sd428aab2e029"
       ]
     },
     {
@@ -17280,6 +18564,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         221
+      ],
+      "relatedIds": [
+        "sc4482d192afe"
       ]
     },
     {
@@ -17295,6 +18582,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         221
+      ],
+      "relatedIds": [
+        "sd693e7870978"
       ]
     },
     {
@@ -17324,6 +18614,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         221
+      ],
+      "relatedIds": [
+        "sb65f4b08b97c"
       ]
     },
     {
@@ -17338,6 +18631,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         221
+      ],
+      "relatedIds": [
+        "s87812bc9bfc2",
+        "sb7e1adb585e5"
       ]
     },
     {
@@ -17408,6 +18705,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         223
+      ],
+      "relatedIds": [
+        "s9e1bd450e6f3"
       ]
     },
     {
@@ -17422,6 +18722,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         223
+      ],
+      "relatedIds": [
+        "s1b7c0198a73a",
+        "s75ec4758f61e"
       ]
     },
     {
@@ -17451,6 +18755,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         223
+      ],
+      "relatedIds": [
+        "s2e2c23483b4d"
       ]
     },
     {
@@ -17479,6 +18786,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         224
+      ],
+      "relatedIds": [
+        "sa4c21b894243"
       ]
     },
     {
@@ -17521,6 +18831,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         224
+      ],
+      "relatedIds": [
+        "s736446211b85"
       ]
     },
     {
@@ -17535,6 +18848,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         224
+      ],
+      "relatedIds": [
+        "s20880b87d9df",
+        "sd2f417fe45d1"
       ]
     },
     {
@@ -17549,6 +18866,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         224
+      ],
+      "relatedIds": [
+        "s943dee4610ad",
+        "sa4cda6d172f1"
       ]
     },
     {
@@ -17563,6 +18884,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         225
+      ],
+      "relatedIds": [
+        "s75b21d8cb38c",
+        "s9e8df53dc6b6"
       ]
     },
     {
@@ -17591,6 +18916,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         225
+      ],
+      "relatedIds": [
+        "sb56d74f23c42",
+        "sbdeb68070101"
       ]
     },
     {
@@ -17605,6 +18934,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         225
+      ],
+      "relatedIds": [
+        "s3e0ab5bed622"
       ]
     },
     {
@@ -17732,6 +19064,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         226
+      ],
+      "relatedIds": [
+        "sfa76069a6356"
       ]
     },
     {
@@ -17818,6 +19153,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         227
+      ],
+      "relatedIds": [
+        "s84af5bb13ebd"
       ]
     },
     {
@@ -17874,6 +19212,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         228
+      ],
+      "relatedIds": [
+        "sd1435a137553"
       ]
     },
     {
@@ -17889,6 +19230,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         228
+      ],
+      "relatedIds": [
+        "s61d2ed739ab9",
+        "s9f6dfc871506"
       ]
     },
     {
@@ -17945,6 +19290,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         229
+      ],
+      "relatedIds": [
+        "sc0b55da80544",
+        "sf31f843ba869"
       ]
     },
     {
@@ -17959,6 +19308,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         229
+      ],
+      "relatedIds": [
+        "scfe4cb96519f",
+        "sdd867febd4ae"
       ]
     },
     {
@@ -18130,6 +19483,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         230
+      ],
+      "relatedIds": [
+        "saecbe4cbd444"
       ]
     },
     {
@@ -18144,6 +19500,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         230
+      ],
+      "relatedIds": [
+        "s620ed9cf13b1"
       ]
     },
     {
@@ -18229,6 +19588,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         231
+      ],
+      "relatedIds": [
+        "s077127275913"
       ]
     },
     {
@@ -18243,6 +19605,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         231
+      ],
+      "relatedIds": [
+        "s192961446b14",
+        "sd06b5ab9cc28"
       ]
     },
     {
@@ -18286,6 +19652,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         232
+      ],
+      "relatedIds": [
+        "sd9bed61fe836"
       ]
     },
     {
@@ -18300,6 +19669,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         232
+      ],
+      "relatedIds": [
+        "s84ced153416d",
+        "sbdb08441c92b"
       ]
     },
     {
@@ -18398,6 +19771,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         233
+      ],
+      "relatedIds": [
+        "s21c406ed8962",
+        "s6fda1e0f7764"
       ]
     },
     {
@@ -18440,6 +19817,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         233
+      ],
+      "relatedIds": [
+        "s1d8aadf15188"
       ]
     },
     {
@@ -18454,6 +19834,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         234
+      ],
+      "relatedIds": [
+        "s7f08691de6e7"
       ]
     },
     {
@@ -18566,6 +19949,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         235
+      ],
+      "relatedIds": [
+        "s9cf37fa0e75f"
       ]
     },
     {
@@ -18594,6 +19980,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         235
+      ],
+      "relatedIds": [
+        "s8cc35b6ca2c1"
       ]
     },
     {
@@ -18608,6 +19997,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         235
+      ],
+      "relatedIds": [
+        "s37366c3def2c"
       ]
     },
     {
@@ -18665,6 +20057,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         236
+      ],
+      "relatedIds": [
+        "sff3fbc95ab92"
       ]
     },
     {
@@ -18693,6 +20088,12 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         236
+      ],
+      "relatedIds": [
+        "s00b4338f86c5",
+        "s62491293d1f5",
+        "sb13a0c0577f0",
+        "sead78a721e3f"
       ]
     },
     {
@@ -18707,6 +20108,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         236
+      ],
+      "relatedIds": [
+        "s77de2850c97d"
       ]
     },
     {
@@ -18749,6 +20153,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         236
+      ],
+      "relatedIds": [
+        "sd6902567c402"
       ]
     },
     {
@@ -18764,6 +20171,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         237
+      ],
+      "relatedIds": [
+        "sffcc81a14ee4"
       ]
     },
     {
@@ -18778,6 +20188,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         237
+      ],
+      "relatedIds": [
+        "s8e68d5b938c4"
       ]
     },
     {
@@ -18792,6 +20205,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         237
+      ],
+      "relatedIds": [
+        "sa806c8ad957d",
+        "sd2139a9ec26e"
       ]
     },
     {
@@ -18820,6 +20237,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         237
+      ],
+      "relatedIds": [
+        "s98780fe12bae"
       ]
     },
     {
@@ -18863,6 +20283,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         241
+      ],
+      "relatedIds": [
+        "s52291628c6c6",
+        "s61c1d936c2bb"
       ]
     },
     {
@@ -18893,6 +20317,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         241
+      ],
+      "relatedIds": [
+        "sf0718bc7185a"
       ]
     },
     {
@@ -18907,6 +20334,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         241
+      ],
+      "relatedIds": [
+        "s50977bcd7d35"
       ]
     },
     {
@@ -18921,6 +20351,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         241
+      ],
+      "relatedIds": [
+        "sbb5e2425be94"
       ]
     },
     {
@@ -19037,6 +20470,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         242
+      ],
+      "relatedIds": [
+        "s2ba3565e6832"
       ]
     },
     {
@@ -19051,6 +20487,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         243
+      ],
+      "relatedIds": [
+        "sf5261ae14a3d"
       ]
     },
     {
@@ -19065,6 +20504,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         243
+      ],
+      "relatedIds": [
+        "s1df95c69d3f0",
+        "s796e8c152833"
       ]
     },
     {
@@ -19079,6 +20522,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         243
+      ],
+      "relatedIds": [
+        "s7f074a57db22"
       ]
     },
     {
@@ -19094,6 +20540,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         243
+      ],
+      "relatedIds": [
+        "s81555ece79fa"
       ]
     },
     {
@@ -19164,6 +20613,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         244
+      ],
+      "relatedIds": [
+        "s1be043dc297f"
       ]
     },
     {
@@ -19179,6 +20631,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         244
+      ],
+      "relatedIds": [
+        "s8dc9d30df464"
       ]
     },
     {
@@ -19389,6 +20844,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         246
+      ],
+      "relatedIds": [
+        "sbdc876f7f6a0",
+        "seddea2703a43"
       ]
     },
     {
@@ -19403,6 +20862,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         247
+      ],
+      "relatedIds": [
+        "s98097e99c713"
       ]
     },
     {
@@ -19417,6 +20879,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         247
+      ],
+      "relatedIds": [
+        "s18f10d70d9bc",
+        "s359222c34124",
+        "s6936b4080905"
       ]
     },
     {
@@ -19432,6 +20899,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         247
+      ],
+      "relatedIds": [
+        "s82880d3438e1"
       ]
     },
     {
@@ -19588,6 +21058,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         249
+      ],
+      "relatedIds": [
+        "sb620ad55607f"
       ]
     },
     {
@@ -19616,6 +21089,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         249
+      ],
+      "relatedIds": [
+        "s48da7bc94c83"
       ]
     },
     {
@@ -19630,6 +21106,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         250
+      ],
+      "relatedIds": [
+        "sbfa37c7c5f4a",
+        "sedd17c6a8169"
       ]
     },
     {
@@ -19644,6 +21124,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         250
+      ],
+      "relatedIds": [
+        "s240a1095594b"
       ]
     },
     {
@@ -19672,6 +21155,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         250
+      ],
+      "relatedIds": [
+        "s2039ce612ec8"
       ]
     },
     {
@@ -19686,6 +21172,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         250
+      ],
+      "relatedIds": [
+        "s06da1cdda6ed"
       ]
     },
     {
@@ -19742,6 +21231,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         251
+      ],
+      "relatedIds": [
+        "sbe7fcd73e742"
       ]
     },
     {
@@ -19854,6 +21346,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         252
+      ],
+      "relatedIds": [
+        "sc828a029ba99"
       ]
     },
     {
@@ -19868,6 +21363,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         252
+      ],
+      "relatedIds": [
+        "s0e855d2e8840"
       ]
     },
     {
@@ -19896,6 +21394,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         252
+      ],
+      "relatedIds": [
+        "v1540"
       ]
     },
     {
@@ -19980,6 +21481,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         253
+      ],
+      "relatedIds": [
+        "s4c68a1e25bf9",
+        "s85438bf00183",
+        "sace49171b3d9"
       ]
     },
     {
@@ -20066,6 +21572,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         253
+      ],
+      "relatedIds": [
+        "s6e5f7c591383"
       ]
     },
     {
@@ -20081,6 +21590,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         253
+      ],
+      "relatedIds": [
+        "s440d0f235dca"
       ]
     },
     {
@@ -20215,6 +21727,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         257
+      ],
+      "relatedIds": [
+        "sd32ccfaa052b"
       ]
     },
     {
@@ -20299,6 +21814,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         257
+      ],
+      "relatedIds": [
+        "s5063cdcca631"
       ]
     },
     {
@@ -20399,6 +21917,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         261
+      ],
+      "relatedIds": [
+        "seb3297c8a4f0"
       ]
     },
     {
@@ -20427,6 +21948,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         261
+      ],
+      "relatedIds": [
+        "sf0e18ddd219d"
       ]
     },
     {
@@ -20470,6 +21994,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         261
+      ],
+      "relatedIds": [
+        "s5247e77f0647"
       ]
     },
     {
@@ -20526,6 +22053,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         262
+      ],
+      "relatedIds": [
+        "s863ccd01b0e3"
       ]
     },
     {
@@ -20568,6 +22098,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         262
+      ],
+      "relatedIds": [
+        "s82491e90fddc"
       ]
     },
     {
@@ -20596,6 +22129,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         263
+      ],
+      "relatedIds": [
+        "s8abbfaf851f0"
       ]
     },
     {
@@ -21016,6 +22552,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         267
+      ],
+      "relatedIds": [
+        "s58a6f3e982de"
       ]
     },
     {
@@ -21059,6 +22598,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         267
+      ],
+      "relatedIds": [
+        "s59314400b3df"
       ]
     },
     {
@@ -21143,6 +22685,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         268
+      ],
+      "relatedIds": [
+        "s47773836bdad"
       ]
     },
     {
@@ -21269,6 +22814,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         269
+      ],
+      "relatedIds": [
+        "s7bcf4ca0c88e"
       ]
     },
     {
@@ -21535,6 +23083,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         272
+      ],
+      "relatedIds": [
+        "s4d42de23777c",
+        "sa0ed54600859"
       ]
     },
     {
@@ -21563,6 +23115,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         272
+      ],
+      "relatedIds": [
+        "s021b771f73df"
       ]
     },
     {
@@ -21605,6 +23160,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         274
+      ],
+      "relatedIds": [
+        "s14f41a1f1a9f",
+        "s7ff97b2f65b6",
+        "sd5d33591b288"
       ]
     },
     {
@@ -21647,6 +23207,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         274
+      ],
+      "relatedIds": [
+        "s5ee38eafac61"
       ]
     },
     {
@@ -21661,6 +23224,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         274
+      ],
+      "relatedIds": [
+        "s848b0979af5d"
       ]
     },
     {
@@ -21675,6 +23241,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         274
+      ],
+      "relatedIds": [
+        "s5db9682ad80d",
+        "s8975114e0f31"
       ]
     },
     {
@@ -21703,6 +23273,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         275
+      ],
+      "relatedIds": [
+        "s4f42101368b5"
       ]
     },
     {
@@ -21717,6 +23290,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         275
+      ],
+      "relatedIds": [
+        "s781bcd896190"
       ]
     },
     {
@@ -21759,6 +23335,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         275
+      ],
+      "relatedIds": [
+        "s1ed7463894c4",
+        "saec2d5b924ef"
       ]
     },
     {
@@ -21815,6 +23395,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         276
+      ],
+      "relatedIds": [
+        "sa34979859b1f"
       ]
     },
     {
@@ -21843,6 +23426,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         276
+      ],
+      "relatedIds": [
+        "s2389e307453a"
       ]
     },
     {
@@ -21871,6 +23457,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         276
+      ],
+      "relatedIds": [
+        "v1400"
       ]
     },
     {
@@ -21899,6 +23488,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         277
+      ],
+      "relatedIds": [
+        "s738b2dcb5e8a"
       ]
     },
     {
@@ -21955,7 +23547,16347 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         277
+      ],
+      "relatedIds": [
+        "s0f97f38d9329",
+        "s11ccea378e78",
+        "s39e28859c378",
+        "s4b8e0d7e4393"
+      ]
+    },
+    {
+      "id": "se2c4bd17bf44",
+      "sourceNumber": null,
+      "word": "愛称",
+      "reading": "あいしょう",
+      "meanings": [
+        "nickname",
+        "affectionate name"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "sec928dd3d175",
+        "v0030"
+      ]
+    },
+    {
+      "id": "sc8f824d913b9",
+      "sourceNumber": null,
+      "word": "愛情",
+      "reading": "あいじょう",
+      "meanings": [
+        "love",
+        "affection"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "s0b4491a4db33",
+        "v0077"
+      ]
+    },
+    {
+      "id": "s0b4491a4db33",
+      "sourceNumber": null,
+      "word": "愛する",
+      "reading": "あいする",
+      "meanings": [
+        "to love"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "sc8f824d913b9",
+        "v0077"
+      ]
+    },
+    {
+      "id": "s37b77ad882f7",
+      "sourceNumber": null,
+      "word": "アウトドアライフ",
+      "reading": "アウトドアライフ",
+      "meanings": [
+        "outdoor life"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "saccc0035961f",
+        "v0897"
+      ]
+    },
+    {
+      "id": "sd7d67f2703a4",
+      "sourceNumber": null,
+      "word": "あくる日",
+      "reading": "あくるひ",
+      "meanings": [
+        "the following day"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "v0264"
+      ]
+    },
+    {
+      "id": "s2cc2fe23cec1",
+      "sourceNumber": null,
+      "word": "明け方",
+      "reading": "あけがた",
+      "meanings": [
+        "dawn",
+        "daybreak"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "v0268"
+      ]
+    },
+    {
+      "id": "sf2eb16e7d52f",
+      "sourceNumber": null,
+      "word": "足跡",
+      "reading": "あしあと",
+      "meanings": [
+        "footprints",
+        "traces"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "s04b9ef2c2cb0",
+        "v1043"
+      ]
+    },
+    {
+      "id": "s1c18721211a6",
+      "sourceNumber": null,
+      "word": "味加減",
+      "reading": "あじかげん",
+      "meanings": [
+        "seasoning",
+        "balance of flavors"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "sda68289f77f6",
+        "v0324"
+      ]
+    },
+    {
+      "id": "s4a1b7b46b087",
+      "sourceNumber": null,
+      "word": "足首",
+      "reading": "あしくび",
+      "meanings": [
+        "ankle"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "v1058"
+      ]
+    },
+    {
+      "id": "sec928dd3d175",
+      "sourceNumber": null,
+      "word": "あだ名",
+      "reading": "あだな",
+      "meanings": [
+        "nickname"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "se2c4bd17bf44",
+        "v0030"
+      ]
+    },
+    {
+      "id": "sa4c8e1ee466d",
+      "sourceNumber": null,
+      "word": "当たり",
+      "reading": "あたり",
+      "meanings": [
+        "a hit",
+        "a winning result"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "s0b3fe7caacba",
+        "s4315931bafe0",
+        "v0907"
+      ]
+    },
+    {
+      "id": "sb302cb3d2291",
+      "sourceNumber": null,
+      "word": "当てはめる",
+      "reading": "あてはめる",
+      "meanings": [
+        "to apply something",
+        "to fit something into"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "v0563"
+      ]
+    },
+    {
+      "id": "s0b3fe7caacba",
+      "sourceNumber": null,
+      "word": "当てる",
+      "reading": "あてる",
+      "meanings": [
+        "to hit",
+        "to guess correctly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "s4315931bafe0",
+        "sa4c8e1ee466d",
+        "v0907"
+      ]
+    },
+    {
+      "id": "sa3dcdd1bb13c",
+      "sourceNumber": null,
+      "word": "アドバイス〈する〉",
+      "reading": "アドバイスする",
+      "meanings": [
+        "advice",
+        "to advise"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "v0734"
+      ]
+    },
+    {
+      "id": "s82e1a94b90be",
+      "sourceNumber": null,
+      "word": "亜熱帯",
+      "reading": "あねったい",
+      "meanings": [
+        "subtropical region"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "v0918"
+      ]
+    },
+    {
+      "id": "sf2b1bf0948b1",
+      "sourceNumber": null,
+      "word": "アポ",
+      "reading": "アポ",
+      "meanings": [
+        "appointment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "s6e2de6918fac",
+        "v0703"
+      ]
+    },
+    {
+      "id": "s6e2de6918fac",
+      "sourceNumber": null,
+      "word": "アポなし",
+      "reading": "アポなし",
+      "meanings": [
+        "without an appointment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "sf2b1bf0948b1",
+        "v0703"
+      ]
+    },
+    {
+      "id": "s3402c6a20f63",
+      "sourceNumber": null,
+      "word": "甘え",
+      "reading": "あまえ",
+      "meanings": [
+        "dependence on another's indulgence"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        281
+      ],
+      "relatedIds": [
+        "s7ecc55b7a82d",
+        "v0007"
+      ]
+    },
+    {
+      "id": "s7ecc55b7a82d",
+      "sourceNumber": null,
+      "word": "甘やかす",
+      "reading": "あまやかす",
+      "meanings": [
+        "to spoil",
+        "to indulge"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "s3402c6a20f63",
+        "v0007"
+      ]
+    },
+    {
+      "id": "s1d64a8941346",
+      "sourceNumber": null,
+      "word": "あみ",
+      "reading": "あみ",
+      "meanings": [
+        "net"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0345"
+      ]
+    },
+    {
+      "id": "sa79109b5a177",
+      "sourceNumber": null,
+      "word": "編む",
+      "reading": "あむ",
+      "meanings": [
+        "to knit",
+        "to weave"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0898"
+      ]
+    },
+    {
+      "id": "s3a22c3100866",
+      "sourceNumber": null,
+      "word": "あり得る",
+      "reading": "ありうる／ありえる",
+      "meanings": [
+        "to be possible",
+        "to be conceivable"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v1199"
+      ]
+    },
+    {
+      "id": "s5773be7d3ded",
+      "sourceNumber": null,
+      "word": "ありがとう",
+      "reading": "ありがとう",
+      "meanings": [
+        "thank you"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0002"
+      ]
+    },
+    {
+      "id": "s9cae854da1ce",
+      "sourceNumber": null,
+      "word": "ありとあらゆる",
+      "reading": "ありとあらゆる",
+      "meanings": [
+        "every conceivable",
+        "all kinds of"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0556"
+      ]
+    },
+    {
+      "id": "s738b2dcb5e8a",
+      "sourceNumber": null,
+      "word": "あるいは",
+      "reading": "あるいは",
+      "meanings": [
+        "or",
+        "alternatively"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v1542"
+      ]
+    },
+    {
+      "id": "s9e145dc9fd26",
+      "sourceNumber": null,
+      "word": "アルコール依存症",
+      "reading": "アルコールいぞんしょう",
+      "meanings": [
+        "alcohol dependence"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v1160"
+      ]
+    },
+    {
+      "id": "s7739931b79ff",
+      "sourceNumber": null,
+      "word": "アルミ缶",
+      "reading": "アルミかん",
+      "meanings": [
+        "aluminum can"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0350"
+      ]
+    },
+    {
+      "id": "s05505cb87187",
+      "sourceNumber": null,
+      "word": "あれやこれや",
+      "reading": "あれやこれや",
+      "meanings": [
+        "this and that",
+        "various things"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0996"
+      ]
+    },
+    {
+      "id": "seb5aa639c61e",
+      "sourceNumber": null,
+      "word": "安価な",
+      "reading": "あんかな",
+      "meanings": [
+        "inexpensive"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0218"
+      ]
+    },
+    {
+      "id": "s0a5b007d1457",
+      "sourceNumber": null,
+      "word": "アンダーライン",
+      "reading": "アンダーライン",
+      "meanings": [
+        "underline"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0533"
+      ]
+    },
+    {
+      "id": "sb702516fa9d7",
+      "sourceNumber": null,
+      "word": "安定感",
+      "reading": "あんていかん",
+      "meanings": [
+        "sense of stability"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "s87b80a1fe0b0",
+        "v0182"
+      ]
+    },
+    {
+      "id": "s18f10d70d9bc",
+      "sourceNumber": null,
+      "word": "アンラッキーな",
+      "reading": "アンラッキーな",
+      "meanings": [
+        "unlucky"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "s359222c34124",
+        "s6936b4080905",
+        "v1366"
+      ]
+    },
+    {
+      "id": "sf547468149b8",
+      "sourceNumber": null,
+      "word": "言い直す",
+      "reading": "いいなおす",
+      "meanings": [
+        "to say again",
+        "to correct one's wording"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0565"
+      ]
+    },
+    {
+      "id": "s22f8d4d84c26",
+      "sourceNumber": null,
+      "word": "委員会",
+      "reading": "いいんかい",
+      "meanings": [
+        "committee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0511"
+      ]
+    },
+    {
+      "id": "s52291628c6c6",
+      "sourceNumber": null,
+      "word": "家柄",
+      "reading": "いえがら",
+      "meanings": [
+        "family background",
+        "family standing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "s61c1d936c2bb",
+        "v1327"
+      ]
+    },
+    {
+      "id": "s5a4dac6258ac",
+      "sourceNumber": null,
+      "word": "いくらか",
+      "reading": "いくらか",
+      "meanings": [
+        "some",
+        "somewhat"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0936"
+      ]
+    },
+    {
+      "id": "s180288da00cc",
+      "sourceNumber": null,
+      "word": "異国情緒",
+      "reading": "いこくじょうちょ",
+      "meanings": [
+        "exotic atmosphere"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v0489"
+      ]
+    },
+    {
+      "id": "sd792280c985f",
+      "sourceNumber": null,
+      "word": "異常気象",
+      "reading": "いじょうきしょう",
+      "meanings": [
+        "abnormal weather"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        282
+      ],
+      "relatedIds": [
+        "v1109"
+      ]
+    },
+    {
+      "id": "sdd7227c7c916",
+      "sourceNumber": null,
+      "word": "一流企業",
+      "reading": "いちりゅうきぎょう",
+      "meanings": [
+        "top-ranking company"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "sa2259027bb25",
+        "v0665"
+      ]
+    },
+    {
+      "id": "s5fe46a8ec4c0",
+      "sourceNumber": null,
+      "word": "一家団らん",
+      "reading": "いっかだんらん",
+      "meanings": [
+        "happy family gathering"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "s5d58e02b76cf",
+        "v0001"
+      ]
+    },
+    {
+      "id": "s2d3b95e60bf8",
+      "sourceNumber": null,
+      "word": "一軒家",
+      "reading": "いっけんや",
+      "meanings": [
+        "detached house"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v0138"
+      ]
+    },
+    {
+      "id": "se7a8858dec7c",
+      "sourceNumber": null,
+      "word": "一生懸命〈な〉",
+      "reading": "いっしょうけんめいな",
+      "meanings": [
+        "with all one's effort",
+        "wholehearted"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v0573"
+      ]
+    },
+    {
+      "id": "s9e68b42c20c0",
+      "sourceNumber": null,
+      "word": "いっとき",
+      "reading": "いっとき",
+      "meanings": [
+        "a short time",
+        "for a while"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v0265"
+      ]
+    },
+    {
+      "id": "s286ab01442c0",
+      "sourceNumber": null,
+      "word": "遺伝子",
+      "reading": "いでんし",
+      "meanings": [
+        "gene"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v1138"
+      ]
+    },
+    {
+      "id": "s1d8aadf15188",
+      "sourceNumber": null,
+      "word": "異文化交流〈する〉",
+      "reading": "いぶんかこうりゅうする",
+      "meanings": [
+        "cross-cultural exchange"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v1297"
+      ]
+    },
+    {
+      "id": "sad3078b421b4",
+      "sourceNumber": null,
+      "word": "いまいち",
+      "reading": "いまいち",
+      "meanings": [
+        "not quite satisfactory"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v0811"
+      ]
+    },
+    {
+      "id": "sc1f21f14d967",
+      "sourceNumber": null,
+      "word": "医療機関",
+      "reading": "いりょうきかん",
+      "meanings": [
+        "medical institution"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "s3ba309993d8d",
+        "v1120"
+      ]
+    },
+    {
+      "id": "s3ba309993d8d",
+      "sourceNumber": null,
+      "word": "医療技術",
+      "reading": "いりょうぎじゅつ",
+      "meanings": [
+        "medical technology"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "sc1f21f14d967",
+        "v1120"
+      ]
+    },
+    {
+      "id": "saccc0035961f",
+      "sourceNumber": null,
+      "word": "インドア",
+      "reading": "インドア",
+      "meanings": [
+        "indoors",
+        "indoor activities"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "s37b77ad882f7",
+        "v0897"
+      ]
+    },
+    {
+      "id": "scfe4cb96519f",
+      "sourceNumber": null,
+      "word": "インフレーション",
+      "reading": "インフレーション",
+      "meanings": [
+        "inflation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "sdd867febd4ae",
+        "v1263"
+      ]
+    },
+    {
+      "id": "sf16f2d47d639",
+      "sourceNumber": null,
+      "word": "ウイルス",
+      "reading": "ウイルス",
+      "meanings": [
+        "virus"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v1118"
+      ]
+    },
+    {
+      "id": "s3c5b962f01ad",
+      "sourceNumber": null,
+      "word": "受け持ち",
+      "reading": "うけもち",
+      "meanings": [
+        "responsibility",
+        "something one is in charge of"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        283
+      ],
+      "relatedIds": [
+        "v0510"
+      ]
+    },
+    {
+      "id": "s2039ce612ec8",
+      "sourceNumber": null,
+      "word": "うざい",
+      "reading": "うざい",
+      "meanings": [
+        "annoying",
+        "irritating"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v1384"
+      ]
+    },
+    {
+      "id": "seddea2703a43",
+      "sourceNumber": null,
+      "word": "後ろ向き",
+      "reading": "うしろむき",
+      "meanings": [
+        "backward-looking",
+        "negative"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "sbdc876f7f6a0",
+        "v1364"
+      ]
+    },
+    {
+      "id": "sb6d52ac11c9a",
+      "sourceNumber": null,
+      "word": "打ち合わせる",
+      "reading": "うちあわせる",
+      "meanings": [
+        "to discuss arrangements",
+        "to coordinate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "s7ae3cbe19973",
+        "v0702"
+      ]
+    },
+    {
+      "id": "se11aedd7f293",
+      "sourceNumber": null,
+      "word": "映る",
+      "reading": "うつる",
+      "meanings": [
+        "to be reflected",
+        "to appear on a screen"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "sd4cfe0d759e7",
+        "v1161"
+      ]
+    },
+    {
+      "id": "s7bcf4ca0c88e",
+      "sourceNumber": null,
+      "word": "腕を上げる",
+      "reading": "うでをあげる",
+      "meanings": [
+        "to improve one's skill"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278,
+        284
+      ],
+      "relatedIds": [
+        "v1497"
+      ]
+    },
+    {
+      "id": "sf0e18ddd219d",
+      "sourceNumber": null,
+      "word": "馬が合う",
+      "reading": "うまがあう",
+      "meanings": [
+        "to get along well"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v1437"
+      ]
+    },
+    {
+      "id": "sfe28307b3cb6",
+      "sourceNumber": null,
+      "word": "生まれる",
+      "reading": "うまれる",
+      "meanings": [
+        "to be born"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v0026"
+      ]
+    },
+    {
+      "id": "s35ab594296ee",
+      "sourceNumber": null,
+      "word": "雨量",
+      "reading": "うりょう",
+      "meanings": [
+        "rainfall amount"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "s29556f72cb98",
+        "v0945"
+      ]
+    },
+    {
+      "id": "sec05f6102b91",
+      "sourceNumber": null,
+      "word": "運動不足",
+      "reading": "うんどうぶそく",
+      "meanings": [
+        "lack of exercise"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "s047348a32aec",
+        "sc4caeecd2fa8",
+        "sdce68161cf70",
+        "v1085"
+      ]
+    },
+    {
+      "id": "sdf33760ccc05",
+      "sourceNumber": null,
+      "word": "永久に",
+      "reading": "えいきゅうに",
+      "meanings": [
+        "forever",
+        "permanently"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v0267"
+      ]
+    },
+    {
+      "id": "s84ced153416d",
+      "sourceNumber": null,
+      "word": "衛星中継〈する〉",
+      "reading": "えいせいちゅうけいする",
+      "meanings": [
+        "satellite relay",
+        "to broadcast via satellite"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "sbdb08441c92b",
+        "v1287"
+      ]
+    },
+    {
+      "id": "sd2139a9ec26e",
+      "sourceNumber": null,
+      "word": "エコバッグ",
+      "reading": "エコバッグ",
+      "meanings": [
+        "reusable shopping bag"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "sa806c8ad957d",
+        "v1322"
+      ]
+    },
+    {
+      "id": "sa806c8ad957d",
+      "sourceNumber": null,
+      "word": "エコロジー",
+      "reading": "エコロジー",
+      "meanings": [
+        "ecology"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "sd2139a9ec26e",
+        "v1322"
+      ]
+    },
+    {
+      "id": "sd6902567c402",
+      "sourceNumber": null,
+      "word": "エネルギー資源",
+      "reading": "エネルギーしげん",
+      "meanings": [
+        "energy resources"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v1319"
+      ]
+    },
+    {
+      "id": "sc72792f80e3e",
+      "sourceNumber": null,
+      "word": "円滑な",
+      "reading": "えんかつな",
+      "meanings": [
+        "smooth",
+        "proceeding without trouble"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v0473"
+      ]
+    },
+    {
+      "id": "s430ee5eabee1",
+      "sourceNumber": null,
+      "word": "演じる",
+      "reading": "えんじる",
+      "meanings": [
+        "to act",
+        "to play a role"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "s302db57559ef",
+        "v0839"
+      ]
+    },
+    {
+      "id": "saf6e8ae19b7f",
+      "sourceNumber": null,
+      "word": "延長戦",
+      "reading": "えんちょうせん",
+      "meanings": [
+        "extra time in a game"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v0791"
+      ]
+    },
+    {
+      "id": "se6f5609e6c3c",
+      "sourceNumber": null,
+      "word": "エントリーシート",
+      "reading": "エントリーシート",
+      "meanings": [
+        "job application form"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        284
+      ],
+      "relatedIds": [
+        "v0635"
+      ]
+    },
+    {
+      "id": "s8783b92a7308",
+      "sourceNumber": null,
+      "word": "応接〈する〉",
+      "reading": "おうせつする",
+      "meanings": [
+        "receiving visitors",
+        "to receive a guest"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v0704"
+      ]
+    },
+    {
+      "id": "s8f5ab70b827c",
+      "sourceNumber": null,
+      "word": "横断歩道",
+      "reading": "おうだんほどう",
+      "meanings": [
+        "pedestrian crossing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v0455"
+      ]
+    },
+    {
+      "id": "s1c677a5eedbd",
+      "sourceNumber": null,
+      "word": "往復〈する〉",
+      "reading": "おうふくする",
+      "meanings": [
+        "round trip",
+        "to go and return"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v0454"
+      ]
+    },
+    {
+      "id": "sb0c49c21d959",
+      "sourceNumber": null,
+      "word": "大柄な",
+      "reading": "おおがらな",
+      "meanings": [
+        "large-built"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1055"
+      ]
+    },
+    {
+      "id": "safe30d45344e",
+      "sourceNumber": null,
+      "word": "オーバー〈する〉",
+      "reading": "オーバーする",
+      "meanings": [
+        "to exceed a limit"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1028"
+      ]
+    },
+    {
+      "id": "s84af5bb13ebd",
+      "sourceNumber": null,
+      "word": "おおよそ",
+      "reading": "おおよそ",
+      "meanings": [
+        "approximately",
+        "roughly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1253"
+      ]
+    },
+    {
+      "id": "saf2da827e261",
+      "sourceNumber": null,
+      "word": "おかげ",
+      "reading": "おかげ",
+      "meanings": [
+        "thanks to",
+        "owing to"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v0117"
+      ]
+    },
+    {
+      "id": "sd8141697629b",
+      "sourceNumber": null,
+      "word": "悪寒",
+      "reading": "おかん",
+      "meanings": [
+        "chills"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1104"
+      ]
+    },
+    {
+      "id": "s2ba3565e6832",
+      "sourceNumber": null,
+      "word": "おく病者",
+      "reading": "おくびょうもの",
+      "meanings": [
+        "coward"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1339"
+      ]
+    },
+    {
+      "id": "s9e1bd450e6f3",
+      "sourceNumber": null,
+      "word": "治まる",
+      "reading": "おさまる",
+      "meanings": [
+        "to subside",
+        "to settle down"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1224"
+      ]
+    },
+    {
+      "id": "s0e9e616e1599",
+      "sourceNumber": null,
+      "word": "お手製",
+      "reading": "おてせい",
+      "meanings": [
+        "homemade",
+        "handmade"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "s99454e6badce",
+        "v0332"
+      ]
+    },
+    {
+      "id": "s98097e99c713",
+      "sourceNumber": null,
+      "word": "おめでとう",
+      "reading": "おめでとう",
+      "meanings": [
+        "congratulations"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1365"
+      ]
+    },
+    {
+      "id": "se176a9ca32bb",
+      "sourceNumber": null,
+      "word": "思いがけない",
+      "reading": "おもいがけない",
+      "meanings": [
+        "unexpected"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v1030"
+      ]
+    },
+    {
+      "id": "s3c16dec8d556",
+      "sourceNumber": null,
+      "word": "思い込み",
+      "reading": "おもいこみ",
+      "meanings": [
+        "assumption",
+        "fixed belief"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v0065"
+      ]
+    },
+    {
+      "id": "s6623c2d02d2f",
+      "sourceNumber": null,
+      "word": "思いつき",
+      "reading": "おもいつき",
+      "meanings": [
+        "sudden idea",
+        "whim"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v0587"
+      ]
+    },
+    {
+      "id": "s14ab43f78126",
+      "sourceNumber": null,
+      "word": "思いやる",
+      "reading": "おもいやる",
+      "meanings": [
+        "to show consideration",
+        "to care about"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        285
+      ],
+      "relatedIds": [
+        "v0041"
+      ]
+    },
+    {
+      "id": "sdd5a2e3ad065",
+      "sourceNumber": null,
+      "word": "おわび",
+      "reading": "おわび",
+      "meanings": [
+        "apology"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v0744"
+      ]
+    },
+    {
+      "id": "s3d67c2427d8a",
+      "sourceNumber": null,
+      "word": "おんぶ〈する〉",
+      "reading": "おんぶする",
+      "meanings": [
+        "carrying someone on one's back"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v1011"
+      ]
+    },
+    {
+      "id": "s50977bcd7d35",
+      "sourceNumber": null,
+      "word": "温和な",
+      "reading": "おんわな",
+      "meanings": [
+        "gentle",
+        "mild"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v1330"
+      ]
+    },
+    {
+      "id": "sfa25ea9ce325",
+      "sourceNumber": null,
+      "word": "買い換（替）え",
+      "reading": "かいかえ",
+      "meanings": [
+        "replacement purchase"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v0227"
+      ]
+    },
+    {
+      "id": "s7759441b304b",
+      "sourceNumber": null,
+      "word": "外見",
+      "reading": "がいけん",
+      "meanings": [
+        "outward appearance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "se5592fd0cdef",
+        "v0815"
+      ]
+    },
+    {
+      "id": "s7ae3cbe19973",
+      "sourceNumber": null,
+      "word": "会合",
+      "reading": "かいごう",
+      "meanings": [
+        "meeting",
+        "gathering"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "sb6d52ac11c9a",
+        "v0702"
+      ]
+    },
+    {
+      "id": "s2e2c23483b4d",
+      "sourceNumber": null,
+      "word": "外交官",
+      "reading": "がいこうかん",
+      "meanings": [
+        "diplomat"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v1227"
+      ]
+    },
+    {
+      "id": "s7e5977917312",
+      "sourceNumber": null,
+      "word": "介護士",
+      "reading": "かいごし",
+      "meanings": [
+        "care worker"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        144,
+        286
+      ],
+      "relatedIds": [
+        "v0020"
+      ]
+    },
+    {
+      "id": "s0e58ffbf060a",
+      "sourceNumber": null,
+      "word": "介護施設",
+      "reading": "かいごしせつ",
+      "meanings": [
+        "nursing care facility"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v0418"
+      ]
+    },
+    {
+      "id": "s8c0f8088c6a7",
+      "sourceNumber": null,
+      "word": "海底",
+      "reading": "かいてい",
+      "meanings": [
+        "seabed"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v0972"
+      ]
+    },
+    {
+      "id": "s1e169ec3d97f",
+      "sourceNumber": null,
+      "word": "解答用紙",
+      "reading": "かいとうようし",
+      "meanings": [
+        "answer sheet"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "s00edc4fca024",
+        "s9f18612e3f75",
+        "v0560"
+      ]
+    },
+    {
+      "id": "sd2f417fe45d1",
+      "sourceNumber": null,
+      "word": "外務大臣",
+      "reading": "がいむだいじん",
+      "meanings": [
+        "foreign minister"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "s20880b87d9df",
+        "v1233"
+      ]
+    },
+    {
+      "id": "sec0b9eaa0cb7",
+      "sourceNumber": null,
+      "word": "換える",
+      "reading": "かえる",
+      "meanings": [
+        "to exchange",
+        "to convert"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v0286"
+      ]
+    },
+    {
+      "id": "sfeb0f266ec71",
+      "sourceNumber": null,
+      "word": "書き込み",
+      "reading": "かきこみ",
+      "meanings": [
+        "written note",
+        "posted comment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v0529"
+      ]
+    },
+    {
+      "id": "s00588c3fa52d",
+      "sourceNumber": null,
+      "word": "書き取り",
+      "reading": "かきとり",
+      "meanings": [
+        "dictation",
+        "writing down what one hears"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "s62fee2c7aacc",
+        "v0530"
+      ]
+    },
+    {
+      "id": "s3e0ab5bed622",
+      "sourceNumber": null,
+      "word": "各自",
+      "reading": "かくじ",
+      "meanings": [
+        "each person",
+        "individually"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        211,
+        286
+      ],
+      "relatedIds": [
+        "v1238"
+      ]
+    },
+    {
+      "id": "sa980f1b9fbdb",
+      "sourceNumber": null,
+      "word": "学習法",
+      "reading": "がくしゅうほう",
+      "meanings": [
+        "study method"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        286
+      ],
+      "relatedIds": [
+        "v0525"
+      ]
+    },
+    {
+      "id": "sdee8be872758",
+      "sourceNumber": null,
+      "word": "学歴不問",
+      "reading": "がくれきふもん",
+      "meanings": [
+        "no academic qualifications required"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "s85d5e30cd870",
+        "s96359c2c3e2d",
+        "sc6ead31822cd",
+        "v0643"
+      ]
+    },
+    {
+      "id": "sfa76069a6356",
+      "sourceNumber": null,
+      "word": "隠れる",
+      "reading": "かくれる",
+      "meanings": [
+        "to hide",
+        "to be concealed"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v1247"
+      ]
+    },
+    {
+      "id": "s4f6fb0a77965",
+      "sourceNumber": null,
+      "word": "肩書き",
+      "reading": "かたがき",
+      "meanings": [
+        "title",
+        "professional designation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "se1d9222fd0b4",
+        "v0729"
+      ]
+    },
+    {
+      "id": "se666b6d306bb",
+      "sourceNumber": null,
+      "word": "固める",
+      "reading": "かためる",
+      "meanings": [
+        "to harden",
+        "to make firm"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v0325"
+      ]
+    },
+    {
+      "id": "s730bd2fddce2",
+      "sourceNumber": null,
+      "word": "価値観",
+      "reading": "かちかん",
+      "meanings": [
+        "values",
+        "sense of what matters"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        112,
+        287
+      ],
+      "relatedIds": [
+        "v0220"
+      ]
+    },
+    {
+      "id": "s0d2ad8b76e8c",
+      "sourceNumber": null,
+      "word": "勝ち負け",
+      "reading": "かちまけ",
+      "meanings": [
+        "winning and losing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "s33372c854e02",
+        "v0782"
+      ]
+    },
+    {
+      "id": "s6b18fa9442b8",
+      "sourceNumber": null,
+      "word": "かっこいい",
+      "reading": "かっこいい",
+      "meanings": [
+        "cool",
+        "good-looking"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "s41f958545b8e",
+        "v0806"
+      ]
+    },
+    {
+      "id": "s9c2250bc19d0",
+      "sourceNumber": null,
+      "word": "学校推薦",
+      "reading": "がっこうすいせん",
+      "meanings": [
+        "school recommendation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "sef5386b83fe1",
+        "sf9c1d6392b14",
+        "v0504"
+      ]
+    },
+    {
+      "id": "s41f958545b8e",
+      "sourceNumber": null,
+      "word": "かっこ悪い",
+      "reading": "かっこわるい",
+      "meanings": [
+        "uncool",
+        "embarrassing-looking"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "s6b18fa9442b8",
+        "v0806"
+      ]
+    },
+    {
+      "id": "s62491293d1f5",
+      "sourceNumber": null,
+      "word": "家庭環境",
+      "reading": "かていかんきょう",
+      "meanings": [
+        "home environment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "s00b4338f86c5",
+        "sb13a0c0577f0",
+        "sead78a721e3f",
+        "v1315"
+      ]
+    },
+    {
+      "id": "sdce1c696677c",
+      "sourceNumber": null,
+      "word": "可能性",
+      "reading": "かのうせい",
+      "meanings": [
+        "possibility"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        222,
+        287
+      ],
+      "relatedIds": [
+        "s49fc1185f16a",
+        "v0548"
+      ]
+    },
+    {
+      "id": "s9c7f2493cd9f",
+      "sourceNumber": null,
+      "word": "紙おむつ",
+      "reading": "かみおむつ",
+      "meanings": [
+        "disposable paper diaper"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v0358"
+      ]
+    },
+    {
+      "id": "s6013a55482ef",
+      "sourceNumber": null,
+      "word": "体を壊す",
+      "reading": "からだをこわす",
+      "meanings": [
+        "to damage one's health",
+        "to become ill"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v1072"
+      ]
+    },
+    {
+      "id": "s459bfff149d9",
+      "sourceNumber": null,
+      "word": "換気扇",
+      "reading": "かんきせん",
+      "meanings": [
+        "ventilation fan"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v0294"
+      ]
+    },
+    {
+      "id": "s98780fe12bae",
+      "sourceNumber": null,
+      "word": "環境汚染",
+      "reading": "かんきょうおせん",
+      "meanings": [
+        "environmental pollution"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v1324"
+      ]
+    },
+    {
+      "id": "sb13a0c0577f0",
+      "sourceNumber": null,
+      "word": "環境問題",
+      "reading": "かんきょうもんだい",
+      "meanings": [
+        "environmental problem"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "s00b4338f86c5",
+        "s62491293d1f5",
+        "sead78a721e3f",
+        "v1315"
+      ]
+    },
+    {
+      "id": "s32bd534b19b7",
+      "sourceNumber": null,
+      "word": "観光名所",
+      "reading": "かんこうめいしょ",
+      "meanings": [
+        "tourist attraction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v1037"
+      ]
+    },
+    {
+      "id": "s6797ebb583bf",
+      "sourceNumber": null,
+      "word": "勘定〈する〉",
+      "reading": "かんじょうする",
+      "meanings": [
+        "bill",
+        "calculation",
+        "to count"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        287
+      ],
+      "relatedIds": [
+        "v0199"
+      ]
+    },
+    {
+      "id": "sa7b3fd750798",
+      "sourceNumber": null,
+      "word": "感染〈する〉",
+      "reading": "かんせんする",
+      "meanings": [
+        "infection",
+        "to become infected"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "sd84197db463f",
+        "v1112"
+      ]
+    },
+    {
+      "id": "sc37ff0ae808e",
+      "sourceNumber": null,
+      "word": "感想文",
+      "reading": "かんそうぶん",
+      "meanings": [
+        "written account of one's impressions"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v0855"
+      ]
+    },
+    {
+      "id": "sf82380ecf2dd",
+      "sourceNumber": null,
+      "word": "気圧",
+      "reading": "きあつ",
+      "meanings": [
+        "air pressure"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v0947"
+      ]
+    },
+    {
+      "id": "s365a4ef5d762",
+      "sourceNumber": null,
+      "word": "キープ〈する〉",
+      "reading": "キープする",
+      "meanings": [
+        "to keep",
+        "to maintain"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "s6f89f77d6284",
+        "v1144"
+      ]
+    },
+    {
+      "id": "s2892879e37b9",
+      "sourceNumber": null,
+      "word": "記憶",
+      "reading": "きおく",
+      "meanings": [
+        "memory"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v0060"
+      ]
+    },
+    {
+      "id": "s1be043dc297f",
+      "sourceNumber": null,
+      "word": "気が短い",
+      "reading": "きがみじかい",
+      "meanings": [
+        "to be short-tempered"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v1348"
+      ]
+    },
+    {
+      "id": "s5247e77f0647",
+      "sourceNumber": null,
+      "word": "気が弱い",
+      "reading": "きがよわい",
+      "meanings": [
+        "to be timid"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v1440"
+      ]
+    },
+    {
+      "id": "sdfece0e0ced7",
+      "sourceNumber": null,
+      "word": "聞き手",
+      "reading": "ききて",
+      "meanings": [
+        "listener"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "sab9ee088afcc",
+        "sda261e31af9f",
+        "v0861"
+      ]
+    },
+    {
+      "id": "s62fee2c7aacc",
+      "sourceNumber": null,
+      "word": "聞き取る",
+      "reading": "ききとる",
+      "meanings": [
+        "to catch what is said",
+        "to understand by listening"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "s00588c3fa52d",
+        "v0530"
+      ]
+    },
+    {
+      "id": "sb3492cf13baf",
+      "sourceNumber": null,
+      "word": "聞き慣れる",
+      "reading": "ききなれる",
+      "meanings": [
+        "to become accustomed to hearing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v0445"
+      ]
+    },
+    {
+      "id": "sa9193f98c285",
+      "sourceNumber": null,
+      "word": "危険防止",
+      "reading": "きけんぼうし",
+      "meanings": [
+        "prevention of danger"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v1203"
+      ]
+    },
+    {
+      "id": "sa6312a3081e5",
+      "sourceNumber": null,
+      "word": "着心地",
+      "reading": "きごこち",
+      "meanings": [
+        "comfort of clothing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "s2459a3fe3ea0",
+        "s8d00e4566eec",
+        "v0381"
+      ]
+    },
+    {
+      "id": "s0c11e21bdc95",
+      "sourceNumber": null,
+      "word": "起床時間",
+      "reading": "きしょうじかん",
+      "meanings": [
+        "time for getting up"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "sabbe69eb82e3",
+        "v0269"
+      ]
+    },
+    {
+      "id": "s66361c1f7134",
+      "sourceNumber": null,
+      "word": "傷口",
+      "reading": "きずぐち",
+      "meanings": [
+        "wound opening"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v1066"
+      ]
+    },
+    {
+      "id": "s240a1095594b",
+      "sourceNumber": null,
+      "word": "傷つける",
+      "reading": "きずつける",
+      "meanings": [
+        "to injure",
+        "to hurt someone's feelings"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v1382"
+      ]
+    },
+    {
+      "id": "s4ee0e8e8e27f",
+      "sourceNumber": null,
+      "word": "基礎的な",
+      "reading": "きそてきな",
+      "meanings": [
+        "basic",
+        "foundational"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v0543"
+      ]
+    },
+    {
+      "id": "s56a4d24ec4a6",
+      "sourceNumber": null,
+      "word": "北向き",
+      "reading": "きたむき",
+      "meanings": [
+        "north-facing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "s11c1200b1b0e",
+        "s63dfa063ce4d",
+        "v0149"
+      ]
+    },
+    {
+      "id": "s6e5f7c591383",
+      "sourceNumber": null,
+      "word": "貴重品",
+      "reading": "きちょうひん",
+      "meanings": [
+        "valuables"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v1412"
+      ]
+    },
+    {
+      "id": "s863ccd01b0e3",
+      "sourceNumber": null,
+      "word": "気にかける",
+      "reading": "きにかける",
+      "meanings": [
+        "to be concerned about",
+        "to care about"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v1444"
+      ]
+    },
+    {
+      "id": "s35ffe27f4341",
+      "sourceNumber": null,
+      "word": "記念撮影〈する〉",
+      "reading": "きねんさつえいする",
+      "meanings": [
+        "commemorative photograph",
+        "to take a souvenir photo"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v0904"
+      ]
+    },
+    {
+      "id": "sed19ff0f11cf",
+      "sourceNumber": null,
+      "word": "基本的な",
+      "reading": "きほんてきな",
+      "meanings": [
+        "fundamental",
+        "basic"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        288
+      ],
+      "relatedIds": [
+        "v0544"
+      ]
+    },
+    {
+      "id": "sc2ae6fa0af42",
+      "sourceNumber": null,
+      "word": "吸収力",
+      "reading": "きゅうしゅうりょく",
+      "meanings": [
+        "absorptive capacity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "sc4f4322beec3",
+        "v0346"
+      ]
+    },
+    {
+      "id": "s8accffd12401",
+      "sourceNumber": null,
+      "word": "求人広告",
+      "reading": "きゅうじんこうこく",
+      "meanings": [
+        "job advertisement"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v0633"
+      ]
+    },
+    {
+      "id": "sead78a721e3f",
+      "sourceNumber": null,
+      "word": "教育環境",
+      "reading": "きょういくかんきょう",
+      "meanings": [
+        "educational environment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "s00b4338f86c5",
+        "s62491293d1f5",
+        "sb13a0c0577f0",
+        "v1315"
+      ]
+    },
+    {
+      "id": "s83f3e570b7a5",
+      "sourceNumber": null,
+      "word": "競技会",
+      "reading": "きょうぎかい",
+      "meanings": [
+        "athletic competition"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "sdf3b9ed570ad",
+        "v0778"
+      ]
+    },
+    {
+      "id": "sdf3b9ed570ad",
+      "sourceNumber": null,
+      "word": "競技場",
+      "reading": "きょうぎじょう",
+      "meanings": [
+        "sports ground",
+        "stadium"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "s83f3e570b7a5",
+        "v0778"
+      ]
+    },
+    {
+      "id": "s28904c001f23",
+      "sourceNumber": null,
+      "word": "協調性",
+      "reading": "きょうちょうせい",
+      "meanings": [
+        "cooperativeness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v0646"
+      ]
+    },
+    {
+      "id": "s01031d0353c9",
+      "sourceNumber": null,
+      "word": "漁村",
+      "reading": "ぎょそん",
+      "meanings": [
+        "fishing village"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "s7055152b9ab6",
+        "s72ab3fb722d0",
+        "v0485"
+      ]
+    },
+    {
+      "id": "sa96df030eed7",
+      "sourceNumber": null,
+      "word": "気力",
+      "reading": "きりょく",
+      "meanings": [
+        "willpower",
+        "mental energy"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v1051"
+      ]
+    },
+    {
+      "id": "s54e3c3639698",
+      "sourceNumber": null,
+      "word": "禁句",
+      "reading": "きんく",
+      "meanings": [
+        "taboo word",
+        "forbidden expression"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v0094"
+      ]
+    },
+    {
+      "id": "s59a286495b98",
+      "sourceNumber": null,
+      "word": "筋肉痛",
+      "reading": "きんにくつう",
+      "meanings": [
+        "muscle soreness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v1063"
+      ]
+    },
+    {
+      "id": "s3382870bc4ad",
+      "sourceNumber": null,
+      "word": "区域",
+      "reading": "くいき",
+      "meanings": [
+        "area",
+        "zone"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "s3d25cd963e03",
+        "v0397"
+      ]
+    },
+    {
+      "id": "sa4cda6d172f1",
+      "sourceNumber": null,
+      "word": "区会議員",
+      "reading": "くかいぎいん",
+      "meanings": [
+        "ward assembly member"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "s943dee4610ad",
+        "v1234"
+      ]
+    },
+    {
+      "id": "s2999742a6b03",
+      "sourceNumber": null,
+      "word": "区切り",
+      "reading": "くぎり",
+      "meanings": [
+        "division",
+        "stopping point"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v0623"
+      ]
+    },
+    {
+      "id": "s94a256c417e5",
+      "sourceNumber": null,
+      "word": "くじ引き",
+      "reading": "くじびき",
+      "meanings": [
+        "drawing lots"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v0401"
+      ]
+    },
+    {
+      "id": "s913b8bf70ed4",
+      "sourceNumber": null,
+      "word": "口げんか〈する〉",
+      "reading": "くちげんかする",
+      "meanings": [
+        "verbal quarrel",
+        "to argue"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v0119"
+      ]
+    },
+    {
+      "id": "sd06b5ab9cc28",
+      "sourceNumber": null,
+      "word": "口コミ",
+      "reading": "くちコミ",
+      "meanings": [
+        "word of mouth"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "s192961446b14",
+        "v1283"
+      ]
+    },
+    {
+      "id": "s59314400b3df",
+      "sourceNumber": null,
+      "word": "口に合わない",
+      "reading": "くちにあわない",
+      "meanings": [
+        "not to suit one's taste"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v1482"
+      ]
+    },
+    {
+      "id": "s58a6f3e982de",
+      "sourceNumber": null,
+      "word": "口を滑らす",
+      "reading": "くちをすべらす",
+      "meanings": [
+        "to let something slip"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        289
+      ],
+      "relatedIds": [
+        "v1479"
+      ]
+    },
+    {
+      "id": "s8735f6abc46d",
+      "sourceNumber": null,
+      "word": "組み合わせ",
+      "reading": "くみあわせ",
+      "meanings": [
+        "combination"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v0910"
+      ]
+    },
+    {
+      "id": "sdbf11036f277",
+      "sourceNumber": null,
+      "word": "クライアント",
+      "reading": "クライアント",
+      "meanings": [
+        "client"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s04306227bd3a",
+        "v0712"
+      ]
+    },
+    {
+      "id": "se1d935aea701",
+      "sourceNumber": null,
+      "word": "グランプリ",
+      "reading": "グランプリ",
+      "meanings": [
+        "grand prize"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s4d9e725eb343",
+        "sbac89987e8f2",
+        "v0856"
+      ]
+    },
+    {
+      "id": "se7cefb462531",
+      "sourceNumber": null,
+      "word": "玄人",
+      "reading": "くろうと",
+      "meanings": [
+        "expert",
+        "professional"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v0891"
+      ]
+    },
+    {
+      "id": "s5a025aa413db",
+      "sourceNumber": null,
+      "word": "計画",
+      "reading": "けいかく",
+      "meanings": [
+        "plan"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v1021"
+      ]
+    },
+    {
+      "id": "s37366c3def2c",
+      "sourceNumber": null,
+      "word": "経済危機",
+      "reading": "けいざいきき",
+      "meanings": [
+        "economic crisis"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v1309"
+      ]
+    },
+    {
+      "id": "sf8096bfb6d08",
+      "sourceNumber": null,
+      "word": "芸術鑑賞〈する〉",
+      "reading": "げいじゅつかんしょうする",
+      "meanings": [
+        "appreciation of art"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v0842"
+      ]
+    },
+    {
+      "id": "s3c417fd77de4",
+      "sourceNumber": null,
+      "word": "軽傷",
+      "reading": "けいしょう",
+      "meanings": [
+        "minor injury"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s10a8949ded40",
+        "v1116"
+      ]
+    },
+    {
+      "id": "s2bc7bb77a597",
+      "sourceNumber": null,
+      "word": "芸能人",
+      "reading": "げいのうじん",
+      "meanings": [
+        "entertainer",
+        "celebrity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "sf37f32eaf5f7",
+        "v0830"
+      ]
+    },
+    {
+      "id": "s4fd4ef68e2f2",
+      "sourceNumber": null,
+      "word": "経費",
+      "reading": "けいひ",
+      "meanings": [
+        "expenses",
+        "costs"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v0162"
+      ]
+    },
+    {
+      "id": "s4fde66af6144",
+      "sourceNumber": null,
+      "word": "警備員",
+      "reading": "けいびいん",
+      "meanings": [
+        "security guard"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s404595809350",
+        "v0157"
+      ]
+    },
+    {
+      "id": "s404595809350",
+      "sourceNumber": null,
+      "word": "警備会社",
+      "reading": "けいびがいしゃ",
+      "meanings": [
+        "security company"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s4fde66af6144",
+        "v0157"
+      ]
+    },
+    {
+      "id": "sb08c61608773",
+      "sourceNumber": null,
+      "word": "契約社員",
+      "reading": "けいやくしゃいん",
+      "meanings": [
+        "fixed-term contract employee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s9fb9a15489eb",
+        "v0659"
+      ]
+    },
+    {
+      "id": "s9fb9a15489eb",
+      "sourceNumber": null,
+      "word": "契約書",
+      "reading": "けいやくしょ",
+      "meanings": [
+        "written contract"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "sb08c61608773",
+        "v0659"
+      ]
+    },
+    {
+      "id": "sc05809978198",
+      "sourceNumber": null,
+      "word": "激減〈する〉",
+      "reading": "げきげんする",
+      "meanings": [
+        "sharp decrease",
+        "to decrease sharply"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "scf1478834a05",
+        "v0488"
+      ]
+    },
+    {
+      "id": "scf1478834a05",
+      "sourceNumber": null,
+      "word": "激増〈する〉",
+      "reading": "げきぞうする",
+      "meanings": [
+        "sharp increase",
+        "to increase sharply"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "sc05809978198",
+        "v0488"
+      ]
+    },
+    {
+      "id": "s1335be7182da",
+      "sourceNumber": null,
+      "word": "血液型占い",
+      "reading": "けつえきがたうらない",
+      "meanings": [
+        "fortune-telling based on blood type"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s0e87530141f6",
+        "s46a8a4b60ece",
+        "v0900"
+      ]
+    },
+    {
+      "id": "s85438bf00183",
+      "sourceNumber": null,
+      "word": "下品な",
+      "reading": "げひんな",
+      "meanings": [
+        "vulgar",
+        "coarse"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "s4c68a1e25bf9",
+        "sace49171b3d9",
+        "v1406"
+      ]
+    },
+    {
+      "id": "s44e9d89ed553",
+      "sourceNumber": null,
+      "word": "下痢〈する〉",
+      "reading": "げりする",
+      "meanings": [
+        "diarrhea",
+        "to have diarrhea"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v1102"
+      ]
+    },
+    {
+      "id": "s1ed7463894c4",
+      "sourceNumber": null,
+      "word": "けれども",
+      "reading": "けれども",
+      "meanings": [
+        "however",
+        "although"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "saec2d5b924ef",
+        "v1532"
+      ]
+    },
+    {
+      "id": "s7581344c7c57",
+      "sourceNumber": null,
+      "word": "建築家",
+      "reading": "けんちくか",
+      "meanings": [
+        "architect"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        139,
+        290
+      ],
+      "relatedIds": [
+        "s3e1b44d185e7",
+        "v0420"
+      ]
+    },
+    {
+      "id": "s31823180e797",
+      "sourceNumber": null,
+      "word": "件名",
+      "reading": "けんめい",
+      "meanings": [
+        "subject line",
+        "title of a matter"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v0722"
+      ]
+    },
+    {
+      "id": "sb1456c4c007d",
+      "sourceNumber": null,
+      "word": "コインロッカー",
+      "reading": "コインロッカー",
+      "meanings": [
+        "coin-operated locker"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        290
+      ],
+      "relatedIds": [
+        "v0419"
+      ]
+    },
+    {
+      "id": "s359222c34124",
+      "sourceNumber": null,
+      "word": "幸運〈な〉",
+      "reading": "こううんな",
+      "meanings": [
+        "good luck",
+        "fortunate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "s18f10d70d9bc",
+        "s6936b4080905",
+        "v1366"
+      ]
+    },
+    {
+      "id": "s41e51eefe40c",
+      "sourceNumber": null,
+      "word": "後悔〈する〉",
+      "reading": "こうかいする",
+      "meanings": [
+        "regret",
+        "to regret"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0770"
+      ]
+    },
+    {
+      "id": "se18d718d85a1",
+      "sourceNumber": null,
+      "word": "高学歴",
+      "reading": "こうがくれき",
+      "meanings": [
+        "high academic qualifications"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        14,
+        291
+      ],
+      "relatedIds": [
+        "v0642"
+      ]
+    },
+    {
+      "id": "s56d053e1cda4",
+      "sourceNumber": null,
+      "word": "高級な",
+      "reading": "こうきゅうな",
+      "meanings": [
+        "high-class",
+        "high-grade"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0748"
+      ]
+    },
+    {
+      "id": "s7055152b9ab6",
+      "sourceNumber": null,
+      "word": "工業",
+      "reading": "こうぎょう",
+      "meanings": [
+        "manufacturing industry"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "s01031d0353c9",
+        "s72ab3fb722d0",
+        "v0485"
+      ]
+    },
+    {
+      "id": "s48717c50597f",
+      "sourceNumber": null,
+      "word": "高血圧",
+      "reading": "こうけつあつ",
+      "meanings": [
+        "high blood pressure"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        14,
+        291
+      ],
+      "relatedIds": [
+        "sba03f3f7ad43",
+        "v1050"
+      ]
+    },
+    {
+      "id": "s16c220945781",
+      "sourceNumber": null,
+      "word": "公私混同〈する〉",
+      "reading": "こうしこんどうする",
+      "meanings": [
+        "mixing public and private matters"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0550"
+      ]
+    },
+    {
+      "id": "s21c406ed8962",
+      "sourceNumber": null,
+      "word": "後進国",
+      "reading": "こうしんこく",
+      "meanings": [
+        "less-developed country"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "s6fda1e0f7764",
+        "v1294"
+      ]
+    },
+    {
+      "id": "s65b61b8b720d",
+      "sourceNumber": null,
+      "word": "洪水",
+      "reading": "こうずい",
+      "meanings": [
+        "flood"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0944"
+      ]
+    },
+    {
+      "id": "s076aaa271639",
+      "sourceNumber": null,
+      "word": "公正〈な〉",
+      "reading": "こうせいな",
+      "meanings": [
+        "fair",
+        "impartial"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "sc42008a148a6",
+        "v0654"
+      ]
+    },
+    {
+      "id": "s29556f72cb98",
+      "sourceNumber": null,
+      "word": "降雪量",
+      "reading": "こうせつりょう",
+      "meanings": [
+        "snowfall amount"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "s35ab594296ee",
+        "v0945"
+      ]
+    },
+    {
+      "id": "s813b0dfcc992",
+      "sourceNumber": null,
+      "word": "好調〈な〉",
+      "reading": "こうちょうな",
+      "meanings": [
+        "in good condition",
+        "going well"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v1071"
+      ]
+    },
+    {
+      "id": "s7f08691de6e7",
+      "sourceNumber": null,
+      "word": "肯定〈する〉",
+      "reading": "こうていする",
+      "meanings": [
+        "affirmation",
+        "to affirm"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v1298"
+      ]
+    },
+    {
+      "id": "s077127275913",
+      "sourceNumber": null,
+      "word": "公的な",
+      "reading": "こうてきな",
+      "meanings": [
+        "public",
+        "official"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v1282"
+      ]
+    },
+    {
+      "id": "sc56cc162b977",
+      "sourceNumber": null,
+      "word": "強盗",
+      "reading": "ごうとう",
+      "meanings": [
+        "robbery",
+        "robber"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "sb54b72a8ff12",
+        "v1172"
+      ]
+    },
+    {
+      "id": "s06c35b2d89f7",
+      "sourceNumber": null,
+      "word": "合同発表〈する〉",
+      "reading": "ごうどうはっぴょうする",
+      "meanings": [
+        "joint presentation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0651"
+      ]
+    },
+    {
+      "id": "s9e8df53dc6b6",
+      "sourceNumber": null,
+      "word": "候補者",
+      "reading": "こうほしゃ",
+      "meanings": [
+        "candidate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "s75b21d8cb38c",
+        "v1235"
+      ]
+    },
+    {
+      "id": "s81627f52549b",
+      "sourceNumber": null,
+      "word": "合理的な",
+      "reading": "ごうりてきな",
+      "meanings": [
+        "rational",
+        "reasonable"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0541"
+      ]
+    },
+    {
+      "id": "s30cc834bfca9",
+      "sourceNumber": null,
+      "word": "告知〈する〉",
+      "reading": "こくちする",
+      "meanings": [
+        "notification",
+        "to notify"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v1134"
+      ]
+    },
+    {
+      "id": "s5dbc86969d82",
+      "sourceNumber": null,
+      "word": "心得",
+      "reading": "こころえ",
+      "meanings": [
+        "knowledge",
+        "rules to keep in mind"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0661"
+      ]
+    },
+    {
+      "id": "sf6995fac392a",
+      "sourceNumber": null,
+      "word": "心掛け",
+      "reading": "こころがけ",
+      "meanings": [
+        "attitude",
+        "intention to take care"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v0582"
+      ]
+    },
+    {
+      "id": "s82491e90fddc",
+      "sourceNumber": null,
+      "word": "心が広い",
+      "reading": "こころがひろい",
+      "meanings": [
+        "to be broad-minded",
+        "to be generous"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v1447"
+      ]
+    },
+    {
+      "id": "s8abbfaf851f0",
+      "sourceNumber": null,
+      "word": "心配り",
+      "reading": "こころくばり",
+      "meanings": [
+        "thoughtful consideration"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        291
+      ],
+      "relatedIds": [
+        "v1449"
+      ]
+    },
+    {
+      "id": "s4de0d77d97de",
+      "sourceNumber": null,
+      "word": "個人旅行",
+      "reading": "こじんりょこう",
+      "meanings": [
+        "independent travel"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "s93f69f826e87",
+        "v1014"
+      ]
+    },
+    {
+      "id": "sd50b7443e556",
+      "sourceNumber": null,
+      "word": "古代",
+      "reading": "こだい",
+      "meanings": [
+        "ancient times"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0868"
+      ]
+    },
+    {
+      "id": "s88584922b74c",
+      "sourceNumber": null,
+      "word": "こっそり［と］",
+      "reading": "こっそりと",
+      "meanings": [
+        "secretly",
+        "stealthily"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0092"
+      ]
+    },
+    {
+      "id": "s828277f00405",
+      "sourceNumber": null,
+      "word": "コットン",
+      "reading": "コットン",
+      "meanings": [
+        "cotton"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0824"
+      ]
+    },
+    {
+      "id": "s0437a31c00fc",
+      "sourceNumber": null,
+      "word": "好む",
+      "reading": "このむ",
+      "meanings": [
+        "to like",
+        "to prefer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0653"
+      ]
+    },
+    {
+      "id": "sdc22bea7bee1",
+      "sourceNumber": null,
+      "word": "ごますり",
+      "reading": "ごますり",
+      "meanings": [
+        "flattery"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0747"
+      ]
+    },
+    {
+      "id": "s174dfbf95561",
+      "sourceNumber": null,
+      "word": "ごみ収集車",
+      "reading": "ごみしゅうしゅうしゃ",
+      "meanings": [
+        "garbage collection truck"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0426"
+      ]
+    },
+    {
+      "id": "s69dcd3c98a04",
+      "sourceNumber": null,
+      "word": "こらえる",
+      "reading": "こらえる",
+      "meanings": [
+        "to endure",
+        "to hold back"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v1101"
+      ]
+    },
+    {
+      "id": "s107ccbeeae80",
+      "sourceNumber": null,
+      "word": "娯楽",
+      "reading": "ごらく",
+      "meanings": [
+        "amusement",
+        "recreation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v1015"
+      ]
+    },
+    {
+      "id": "s2525d11ba500",
+      "sourceNumber": null,
+      "word": "凝り性",
+      "reading": "こりしょう",
+      "meanings": [
+        "tendency to become absorbed in things"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0887"
+      ]
+    },
+    {
+      "id": "s2b1dd6264b6e",
+      "sourceNumber": null,
+      "word": "コレクター",
+      "reading": "コレクター",
+      "meanings": [
+        "collector"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0889"
+      ]
+    },
+    {
+      "id": "saafa9b7b521d",
+      "sourceNumber": null,
+      "word": "転がす",
+      "reading": "ころがす",
+      "meanings": [
+        "to roll something"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0998"
+      ]
+    },
+    {
+      "id": "s3d65004387de",
+      "sourceNumber": null,
+      "word": "根気強い",
+      "reading": "こんきづよい",
+      "meanings": [
+        "patient",
+        "persevering"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0540"
+      ]
+    },
+    {
+      "id": "sdc5d493f8b4b",
+      "sourceNumber": null,
+      "word": "コントロール〈する〉",
+      "reading": "コントロールする",
+      "meanings": [
+        "control",
+        "to regulate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0301"
+      ]
+    },
+    {
+      "id": "s6167ee0760bc",
+      "sourceNumber": null,
+      "word": "再起動〈する〉",
+      "reading": "さいきどうする",
+      "meanings": [
+        "restart",
+        "to reboot"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0610"
+      ]
+    },
+    {
+      "id": "s9cfed9e8f381",
+      "sourceNumber": null,
+      "word": "裁判官",
+      "reading": "さいばんかん",
+      "meanings": [
+        "judge"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "see02ef098b64",
+        "v1169"
+      ]
+    },
+    {
+      "id": "see02ef098b64",
+      "sourceNumber": null,
+      "word": "裁判所",
+      "reading": "さいばんしょ",
+      "meanings": [
+        "court of law"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "s9cfed9e8f381",
+        "v1169"
+      ]
+    },
+    {
+      "id": "s0fd74b035ace",
+      "sourceNumber": null,
+      "word": "サイン〈する〉",
+      "reading": "サインする",
+      "meanings": [
+        "signature",
+        "to sign"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        293
+      ],
+      "relatedIds": [
+        "v0415"
+      ]
+    },
+    {
+      "id": "s10395ba98325",
+      "sourceNumber": null,
+      "word": "砂丘",
+      "reading": "さきゅう",
+      "meanings": [
+        "sand dune"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v0966"
+      ]
+    },
+    {
+      "id": "s7d4146ca0827",
+      "sourceNumber": null,
+      "word": "作者",
+      "reading": "さくしゃ",
+      "meanings": [
+        "author",
+        "creator of a work"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v0860"
+      ]
+    },
+    {
+      "id": "sb54b72a8ff12",
+      "sourceNumber": null,
+      "word": "殺人",
+      "reading": "さつじん",
+      "meanings": [
+        "murder"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "sc56cc162b977",
+        "v1172"
+      ]
+    },
+    {
+      "id": "s7f97ce67230e",
+      "sourceNumber": null,
+      "word": "札束",
+      "reading": "さつたば",
+      "meanings": [
+        "bundle of banknotes"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "s69fe87715a05",
+        "v0366"
+      ]
+    },
+    {
+      "id": "s4b8fb13be7f1",
+      "sourceNumber": null,
+      "word": "産婦人科",
+      "reading": "さんふじんか",
+      "meanings": [
+        "obstetrics and gynecology department"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "s2ea9803e5a74",
+        "v0024"
+      ]
+    },
+    {
+      "id": "sfff9ae264823",
+      "sourceNumber": null,
+      "word": "散歩日和",
+      "reading": "さんぽびより",
+      "meanings": [
+        "ideal weather for a walk"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v0930"
+      ]
+    },
+    {
+      "id": "s36e49e7b5db8",
+      "sourceNumber": null,
+      "word": "シーズンオフ",
+      "reading": "シーズンオフ",
+      "meanings": [
+        "off-season"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v0913"
+      ]
+    },
+    {
+      "id": "sc4cf9c3fad91",
+      "sourceNumber": null,
+      "word": "試飲〈する〉",
+      "reading": "しいんする",
+      "meanings": [
+        "tasting a drink",
+        "to sample a beverage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v0233"
+      ]
+    },
+    {
+      "id": "s9cbbaf2e7ae8",
+      "sourceNumber": null,
+      "word": "ジェネレーション",
+      "reading": "ジェネレーション",
+      "meanings": [
+        "generation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "sdaf1c3731805",
+        "v0022"
+      ]
+    },
+    {
+      "id": "sda68289f77f6",
+      "sourceNumber": null,
+      "word": "塩加減",
+      "reading": "しおかげん",
+      "meanings": [
+        "amount of salt",
+        "saltiness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "s1c18721211a6",
+        "v0324"
+      ]
+    },
+    {
+      "id": "sef8b35c319ba",
+      "sourceNumber": null,
+      "word": "視界",
+      "reading": "しかい",
+      "meanings": [
+        "field of vision",
+        "visibility"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v1098"
+      ]
+    },
+    {
+      "id": "s943dee4610ad",
+      "sourceNumber": null,
+      "word": "市会議員",
+      "reading": "しかいぎいん",
+      "meanings": [
+        "city assembly member"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "sa4cda6d172f1",
+        "v1234"
+      ]
+    },
+    {
+      "id": "s69e830f8fee4",
+      "sourceNumber": null,
+      "word": "自覚症状",
+      "reading": "じかくしょうじょう",
+      "meanings": [
+        "symptoms one notices oneself"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v0663"
+      ]
+    },
+    {
+      "id": "s20624d75f3de",
+      "sourceNumber": null,
+      "word": "支給額",
+      "reading": "しきゅうがく",
+      "meanings": [
+        "amount paid or provided"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v0676"
+      ]
+    },
+    {
+      "id": "sc9579e2a54d9",
+      "sourceNumber": null,
+      "word": "刺激的な",
+      "reading": "しげきてきな",
+      "meanings": [
+        "stimulating",
+        "exciting"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        294
+      ],
+      "relatedIds": [
+        "v1147"
+      ]
+    },
+    {
+      "id": "se917d5521706",
+      "sourceNumber": null,
+      "word": "自己アピール〈する〉",
+      "reading": "じこアピールする",
+      "meanings": [
+        "self-promotion",
+        "to present one's strengths"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0649"
+      ]
+    },
+    {
+      "id": "s9cf37fa0e75f",
+      "sourceNumber": null,
+      "word": "自己主張〈する〉",
+      "reading": "じこしゅちょうする",
+      "meanings": [
+        "self-assertion",
+        "to assert oneself"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v1306"
+      ]
+    },
+    {
+      "id": "sf6846a1640cf",
+      "sourceNumber": null,
+      "word": "自己満足",
+      "reading": "じこまんぞく",
+      "meanings": [
+        "self-satisfaction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0761"
+      ]
+    },
+    {
+      "id": "sc37e4c165db8",
+      "sourceNumber": null,
+      "word": "自己流",
+      "reading": "じこりゅう",
+      "meanings": [
+        "one's own way of doing things"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0051"
+      ]
+    },
+    {
+      "id": "sbdeb68070101",
+      "sourceNumber": null,
+      "word": "支持者",
+      "reading": "しじしゃ",
+      "meanings": [
+        "supporter"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "sb56d74f23c42",
+        "v1237"
+      ]
+    },
+    {
+      "id": "se67909686585",
+      "sourceNumber": null,
+      "word": "支出",
+      "reading": "ししゅつ",
+      "meanings": [
+        "expenditure"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "s14fd9d310d3f",
+        "s7787b9a545c5",
+        "v0159"
+      ]
+    },
+    {
+      "id": "sb56d74f23c42",
+      "sourceNumber": null,
+      "word": "支持率",
+      "reading": "しじりつ",
+      "meanings": [
+        "approval rating",
+        "support rate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "sbdeb68070101",
+        "v1237"
+      ]
+    },
+    {
+      "id": "s0d503792ad07",
+      "sourceNumber": null,
+      "word": "沈む",
+      "reading": "しずむ",
+      "meanings": [
+        "to sink",
+        "to set below the horizon"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0980"
+      ]
+    },
+    {
+      "id": "s00b4338f86c5",
+      "sourceNumber": null,
+      "word": "自然環境",
+      "reading": "しぜんかんきょう",
+      "meanings": [
+        "natural environment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "s62491293d1f5",
+        "sb13a0c0577f0",
+        "sead78a721e3f",
+        "v1315"
+      ]
+    },
+    {
+      "id": "sfd66c4e634f2",
+      "sourceNumber": null,
+      "word": "事前に",
+      "reading": "じぜんに",
+      "meanings": [
+        "in advance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0262"
+      ]
+    },
+    {
+      "id": "sf566058862e2",
+      "sourceNumber": null,
+      "word": "試着室",
+      "reading": "しちゃくしつ",
+      "meanings": [
+        "fitting room"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0234"
+      ]
+    },
+    {
+      "id": "s314905b0da87",
+      "sourceNumber": null,
+      "word": "市長",
+      "reading": "しちょう",
+      "meanings": [
+        "city mayor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "s82cb9f918e90",
+        "v0410"
+      ]
+    },
+    {
+      "id": "s6f221d551ecd",
+      "sourceNumber": null,
+      "word": "しつける",
+      "reading": "しつける",
+      "meanings": [
+        "to discipline",
+        "to train"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0009"
+      ]
+    },
+    {
+      "id": "sa4c21b894243",
+      "sourceNumber": null,
+      "word": "失言〈する〉",
+      "reading": "しつげんする",
+      "meanings": [
+        "verbal blunder",
+        "to say something inappropriate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v1229"
+      ]
+    },
+    {
+      "id": "s48da7bc94c83",
+      "sourceNumber": null,
+      "word": "失望感",
+      "reading": "しつぼうかん",
+      "meanings": [
+        "feeling of disappointment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v1380"
+      ]
+    },
+    {
+      "id": "sd928a36b6908",
+      "sourceNumber": null,
+      "word": "指導者",
+      "reading": "しどうしゃ",
+      "meanings": [
+        "leader",
+        "instructor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0800"
+      ]
+    },
+    {
+      "id": "s302db57559ef",
+      "sourceNumber": null,
+      "word": "芝居〈する〉",
+      "reading": "しばいする",
+      "meanings": [
+        "acting",
+        "to act a role"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "s430ee5eabee1",
+        "v0839"
+      ]
+    },
+    {
+      "id": "s8b98e5618044",
+      "sourceNumber": null,
+      "word": "［お］芝居",
+      "reading": "おしばい",
+      "meanings": [
+        "play",
+        "theatrical performance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0834"
+      ]
+    },
+    {
+      "id": "s82d3130fa582",
+      "sourceNumber": null,
+      "word": "死亡〈する〉",
+      "reading": "しぼうする",
+      "meanings": [
+        "death",
+        "to die"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "s85c48c1e2c3c",
+        "v1056"
+      ]
+    },
+    {
+      "id": "sbced6dc94517",
+      "sourceNumber": null,
+      "word": "志望校",
+      "reading": "しぼうこう",
+      "meanings": [
+        "school one wishes to attend"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "s5b70abd50b04",
+        "v0634"
+      ]
+    },
+    {
+      "id": "sef4365e91a65",
+      "sourceNumber": null,
+      "word": "志望動機",
+      "reading": "しぼうどうき",
+      "meanings": [
+        "reason for applying"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0640"
+      ]
+    },
+    {
+      "id": "s0c3e7528a04e",
+      "sourceNumber": null,
+      "word": "資本金",
+      "reading": "しほんきん",
+      "meanings": [
+        "capital stock",
+        "initial business capital"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0687"
+      ]
+    },
+    {
+      "id": "sd29b1961427c",
+      "sourceNumber": null,
+      "word": "しみじみ［と］",
+      "reading": "しみじみと",
+      "meanings": [
+        "deeply",
+        "with heartfelt feeling"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0004"
+      ]
+    },
+    {
+      "id": "s95d1494e5085",
+      "sourceNumber": null,
+      "word": "指名手配〈する〉",
+      "reading": "しめいてはいする",
+      "meanings": [
+        "wanted notice",
+        "to put a suspect on a wanted list"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v1024"
+      ]
+    },
+    {
+      "id": "s11ccea378e78",
+      "sourceNumber": null,
+      "word": "じゃ",
+      "reading": "じゃ",
+      "meanings": [
+        "well then",
+        "in that case"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "s0f97f38d9329",
+        "s39e28859c378",
+        "s4b8e0d7e4393",
+        "v1546"
+      ]
+    },
+    {
+      "id": "sa020c504f313",
+      "sourceNumber": null,
+      "word": "車内アナウンス",
+      "reading": "しゃないアナウンス",
+      "meanings": [
+        "announcement inside a train or vehicle"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        295
+      ],
+      "relatedIds": [
+        "v0463"
+      ]
+    },
+    {
+      "id": "s8b5251ac52fb",
+      "sourceNumber": null,
+      "word": "ジャンプ〈する〉",
+      "reading": "ジャンプする",
+      "meanings": [
+        "jump",
+        "to jump"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v1171"
+      ]
+    },
+    {
+      "id": "s24298c9d6561",
+      "sourceNumber": null,
+      "word": "ジャンル",
+      "reading": "ジャンル",
+      "meanings": [
+        "genre",
+        "category"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0584"
+      ]
+    },
+    {
+      "id": "sd3330fe450d6",
+      "sourceNumber": null,
+      "word": "自由行動",
+      "reading": "じゆうこうどう",
+      "meanings": [
+        "free time to act independently"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "sf0572fe517d2",
+        "v0959"
+      ]
+    },
+    {
+      "id": "sf0aa50070f37",
+      "sourceNumber": null,
+      "word": "充実感",
+      "reading": "じゅうじつかん",
+      "meanings": [
+        "sense of fulfillment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0513"
+      ]
+    },
+    {
+      "id": "s10a8949ded40",
+      "sourceNumber": null,
+      "word": "重傷",
+      "reading": "じゅうしょう",
+      "meanings": [
+        "serious injury"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "s3c417fd77de4",
+        "v1116"
+      ]
+    },
+    {
+      "id": "sabbe69eb82e3",
+      "sourceNumber": null,
+      "word": "就寝〈する〉",
+      "reading": "しゅうしんする",
+      "meanings": [
+        "going to bed",
+        "to go to bed"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "s0c11e21bdc95",
+        "v0269"
+      ]
+    },
+    {
+      "id": "s1e8a6c8de6d3",
+      "sourceNumber": null,
+      "word": "修正テープ",
+      "reading": "しゅうせいテープ",
+      "meanings": [
+        "correction tape"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0416"
+      ]
+    },
+    {
+      "id": "se84a36aafc11",
+      "sourceNumber": null,
+      "word": "住宅街",
+      "reading": "じゅうたくがい",
+      "meanings": [
+        "residential neighborhood"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "s7854ea657a3d",
+        "v0395"
+      ]
+    },
+    {
+      "id": "sa69798f797a3",
+      "sourceNumber": null,
+      "word": "住宅ローン",
+      "reading": "じゅうたくローン",
+      "meanings": [
+        "home loan",
+        "mortgage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0136"
+      ]
+    },
+    {
+      "id": "scda1425a2a80",
+      "sourceNumber": null,
+      "word": "修了証書",
+      "reading": "しゅうりょうしょうしょ",
+      "meanings": [
+        "certificate of course completion"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0520"
+      ]
+    },
+    {
+      "id": "s0e855d2e8840",
+      "sourceNumber": null,
+      "word": "主観的な",
+      "reading": "しゅかんてきな",
+      "meanings": [
+        "subjective"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v1398"
+      ]
+    },
+    {
+      "id": "s092a4a0ba550",
+      "sourceNumber": null,
+      "word": "縮小〈する〉",
+      "reading": "しゅくしょうする",
+      "meanings": [
+        "reduction in size",
+        "to shrink"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0626"
+      ]
+    },
+    {
+      "id": "sbac89987e8f2",
+      "sourceNumber": null,
+      "word": "受賞〈する〉",
+      "reading": "じゅしょうする",
+      "meanings": [
+        "receiving a prize",
+        "to win an award"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "s4d9e725eb343",
+        "se1d935aea701",
+        "v0856"
+      ]
+    },
+    {
+      "id": "sd38b851a3fba",
+      "sourceNumber": null,
+      "word": "出産祝い",
+      "reading": "しゅっさんいわい",
+      "meanings": [
+        "gift celebrating a birth"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0025"
+      ]
+    },
+    {
+      "id": "s6feaed6494b1",
+      "sourceNumber": null,
+      "word": "春夏秋冬",
+      "reading": "しゅんかしゅうとう",
+      "meanings": [
+        "spring, summer, autumn, and winter"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0914"
+      ]
+    },
+    {
+      "id": "s12aac55afbcb",
+      "sourceNumber": null,
+      "word": "障がい者",
+      "reading": "しょうがいしゃ",
+      "meanings": [
+        "person with a disability"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v1064"
+      ]
+    },
+    {
+      "id": "sbe7fcd73e742",
+      "sourceNumber": null,
+      "word": "しょうがない",
+      "reading": "しょうがない",
+      "meanings": [
+        "it cannot be helped"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v1389"
+      ]
+    },
+    {
+      "id": "s6fb1e5d2a7a8",
+      "sourceNumber": null,
+      "word": "証言〈する〉",
+      "reading": "しょうげんする",
+      "meanings": [
+        "testimony",
+        "to testify"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "sf83b222d72f1",
+        "v1206"
+      ]
+    },
+    {
+      "id": "sff3fbc95ab92",
+      "sourceNumber": null,
+      "word": "少子高齢化",
+      "reading": "しょうしこうれいか",
+      "meanings": [
+        "declining birthrate and aging population"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v1313"
+      ]
+    },
+    {
+      "id": "sdef0173ec2e7",
+      "sourceNumber": null,
+      "word": "少女",
+      "reading": "しょうじょ",
+      "meanings": [
+        "girl"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "s2f2f7e4fb0da",
+        "seb14c2b0e42c",
+        "v1201"
+      ]
+    },
+    {
+      "id": "sf5261ae14a3d",
+      "sourceNumber": null,
+      "word": "小心な",
+      "reading": "しょうしんな",
+      "meanings": [
+        "timid",
+        "fainthearted"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v1340"
+      ]
+    },
+    {
+      "id": "s0d85098a678c",
+      "sourceNumber": null,
+      "word": "消費期限",
+      "reading": "しょうひきげん",
+      "meanings": [
+        "use-by date"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "v0331"
+      ]
+    },
+    {
+      "id": "sace49171b3d9",
+      "sourceNumber": null,
+      "word": "上品な",
+      "reading": "じょうひんな",
+      "meanings": [
+        "refined",
+        "elegant"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        296
+      ],
+      "relatedIds": [
+        "s4c68a1e25bf9",
+        "s85438bf00183",
+        "v1406"
+      ]
+    },
+    {
+      "id": "sb3096967f070",
+      "sourceNumber": null,
+      "word": "食欲旺盛な",
+      "reading": "しょくよくおうせいな",
+      "meanings": [
+        "having a hearty appetite"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0542"
+      ]
+    },
+    {
+      "id": "scde2f5a95d8d",
+      "sourceNumber": null,
+      "word": "書籍",
+      "reading": "しょせき",
+      "meanings": [
+        "books",
+        "publications"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0857"
+      ]
+    },
+    {
+      "id": "s7787b9a545c5",
+      "sourceNumber": null,
+      "word": "所得",
+      "reading": "しょとく",
+      "meanings": [
+        "income",
+        "earnings"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "s14fd9d310d3f",
+        "se67909686585",
+        "v0159"
+      ]
+    },
+    {
+      "id": "sb35c7769ecf1",
+      "sourceNumber": null,
+      "word": "初歩",
+      "reading": "しょほ",
+      "meanings": [
+        "first steps",
+        "elementary level"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0892"
+      ]
+    },
+    {
+      "id": "s04b9ef2c2cb0",
+      "sourceNumber": null,
+      "word": "城跡",
+      "reading": "しろあと",
+      "meanings": [
+        "castle ruins"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "sf2eb16e7d52f",
+        "v1043"
+      ]
+    },
+    {
+      "id": "s893ace576988",
+      "sourceNumber": null,
+      "word": "深呼吸〈する〉",
+      "reading": "しんこきゅうする",
+      "meanings": [
+        "deep breathing",
+        "to take a deep breath"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v1099"
+      ]
+    },
+    {
+      "id": "sbe8aa8b6ec79",
+      "sourceNumber": null,
+      "word": "身体測定",
+      "reading": "しんたいそくてい",
+      "meanings": [
+        "measurement of height and weight"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v1048"
+      ]
+    },
+    {
+      "id": "se3ccc276481f",
+      "sourceNumber": null,
+      "word": "人身事故",
+      "reading": "じんしんじこ",
+      "meanings": [
+        "accident involving personal injury"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0464"
+      ]
+    },
+    {
+      "id": "s27a7363dd39f",
+      "sourceNumber": null,
+      "word": "新入生",
+      "reading": "しんにゅうせい",
+      "meanings": [
+        "new student"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        88,
+        297
+      ],
+      "relatedIds": [
+        "v0671"
+      ]
+    },
+    {
+      "id": "s1b59812f0a0d",
+      "sourceNumber": null,
+      "word": "新聞配達",
+      "reading": "しんぶんはいたつ",
+      "meanings": [
+        "newspaper delivery"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0275"
+      ]
+    },
+    {
+      "id": "se2b94dafa455",
+      "sourceNumber": null,
+      "word": "辛抱強い",
+      "reading": "しんぼうづよい",
+      "meanings": [
+        "patient",
+        "persevering"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0762"
+      ]
+    },
+    {
+      "id": "s87812bc9bfc2",
+      "sourceNumber": null,
+      "word": "森林火災",
+      "reading": "しんりんかさい",
+      "meanings": [
+        "forest fire"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "sb7e1adb585e5",
+        "v1219"
+      ]
+    },
+    {
+      "id": "s2a8420d0480d",
+      "sourceNumber": null,
+      "word": "人類",
+      "reading": "じんるい",
+      "meanings": [
+        "humankind"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0977"
+      ]
+    },
+    {
+      "id": "sc4f4322beec3",
+      "sourceNumber": null,
+      "word": "吸い込む",
+      "reading": "すいこむ",
+      "meanings": [
+        "to suck in",
+        "to inhale"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "sc2ae6fa0af42",
+        "v0346"
+      ]
+    },
+    {
+      "id": "sf9c1d6392b14",
+      "sourceNumber": null,
+      "word": "推薦状",
+      "reading": "すいせんじょう",
+      "meanings": [
+        "letter of recommendation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "s9c2250bc19d0",
+        "sef5386b83fe1",
+        "v0504"
+      ]
+    },
+    {
+      "id": "sef5386b83fe1",
+      "sourceNumber": null,
+      "word": "推薦入試",
+      "reading": "すいせんにゅうし",
+      "meanings": [
+        "entrance examination based on recommendation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "s9c2250bc19d0",
+        "sf9c1d6392b14",
+        "v0504"
+      ]
+    },
+    {
+      "id": "s047348a32aec",
+      "sourceNumber": null,
+      "word": "水分不足",
+      "reading": "すいぶんぶそく",
+      "meanings": [
+        "insufficient water",
+        "dehydration"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "sc4caeecd2fa8",
+        "sdce68161cf70",
+        "sec05f6102b91",
+        "v1085"
+      ]
+    },
+    {
+      "id": "sdce68161cf70",
+      "sourceNumber": null,
+      "word": "睡眠不足",
+      "reading": "すいみんぶそく",
+      "meanings": [
+        "lack of sleep"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "s047348a32aec",
+        "sc4caeecd2fa8",
+        "sec05f6102b91",
+        "v1085"
+      ]
+    },
+    {
+      "id": "s7f074a57db22",
+      "sourceNumber": null,
+      "word": "図々しい",
+      "reading": "ずうずうしい",
+      "meanings": [
+        "shameless",
+        "impudent"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v1342"
+      ]
+    },
+    {
+      "id": "s73f1b5b2c4f1",
+      "sourceNumber": null,
+      "word": "スキンケア",
+      "reading": "スキンケア",
+      "meanings": [
+        "skin care"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "sdf8f97912945",
+        "v1143"
+      ]
+    },
+    {
+      "id": "sd2c6b60347bf",
+      "sourceNumber": null,
+      "word": "図形",
+      "reading": "ずけい",
+      "meanings": [
+        "geometric figure",
+        "shape"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v0532"
+      ]
+    },
+    {
+      "id": "s5db9682ad80d",
+      "sourceNumber": null,
+      "word": "すなわち",
+      "reading": "すなわち",
+      "meanings": [
+        "that is",
+        "namely"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "s8975114e0f31",
+        "v1526"
+      ]
+    },
+    {
+      "id": "see1ab492b091",
+      "sourceNumber": null,
+      "word": "素肌",
+      "reading": "すはだ",
+      "meanings": [
+        "bare skin"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "v1141"
+      ]
+    },
+    {
+      "id": "s7854ea657a3d",
+      "sourceNumber": null,
+      "word": "住まい",
+      "reading": "すまい",
+      "meanings": [
+        "dwelling",
+        "home"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        297
+      ],
+      "relatedIds": [
+        "se84a36aafc11",
+        "v0395"
+      ]
+    },
+    {
+      "id": "s4198d8626035",
+      "sourceNumber": null,
+      "word": "ずらっと",
+      "reading": "ずらっと",
+      "meanings": [
+        "in a long row"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "v0204"
+      ]
+    },
+    {
+      "id": "s2459a3fe3ea0",
+      "sourceNumber": null,
+      "word": "座り心地",
+      "reading": "すわりごこち",
+      "meanings": [
+        "comfort of a seat"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "s8d00e4566eec",
+        "sa6312a3081e5",
+        "v0381"
+      ]
+    },
+    {
+      "id": "s733000d5880a",
+      "sourceNumber": null,
+      "word": "税込",
+      "reading": "ぜいこみ",
+      "meanings": [
+        "including tax"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "v0165"
+      ]
+    },
+    {
+      "id": "s0e87530141f6",
+      "sourceNumber": null,
+      "word": "星座占い",
+      "reading": "せいざうらない",
+      "meanings": [
+        "horoscope",
+        "astrology by zodiac sign"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "s1335be7182da",
+        "s46a8a4b60ece",
+        "v0900"
+      ]
+    },
+    {
+      "id": "s440d0f235dca",
+      "sourceNumber": null,
+      "word": "贅沢〈な〉",
+      "reading": "ぜいたくな",
+      "meanings": [
+        "luxury",
+        "extravagant"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "v1413"
+      ]
+    },
+    {
+      "id": "s2f2f7e4fb0da",
+      "sourceNumber": null,
+      "word": "青年",
+      "reading": "せいねん",
+      "meanings": [
+        "young person",
+        "youth"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "sdef0173ec2e7",
+        "seb14c2b0e42c",
+        "v1201"
+      ]
+    },
+    {
+      "id": "s96359c2c3e2d",
+      "sourceNumber": null,
+      "word": "性別不問",
+      "reading": "せいべつふもん",
+      "meanings": [
+        "open to any gender"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "s85d5e30cd870",
+        "sc6ead31822cd",
+        "sdee8be872758",
+        "v0643"
+      ]
+    },
+    {
+      "id": "s9e478c0f8370",
+      "sourceNumber": null,
+      "word": "セールス",
+      "reading": "セールス",
+      "meanings": [
+        "sales",
+        "selling"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "v0692"
+      ]
+    },
+    {
+      "id": "sdaf1c3731805",
+      "sourceNumber": null,
+      "word": "世代交代",
+      "reading": "せだいこうたい",
+      "meanings": [
+        "generational change"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "s9cbbaf2e7ae8",
+        "v0022"
+      ]
+    },
+    {
+      "id": "seb3297c8a4f0",
+      "sourceNumber": null,
+      "word": "せっかち〈な〉",
+      "reading": "せっかちな",
+      "meanings": [
+        "impatient",
+        "hasty"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "v1435"
+      ]
+    },
+    {
+      "id": "s8e68d5b938c4",
+      "sourceNumber": null,
+      "word": "節水〈する〉",
+      "reading": "せっすいする",
+      "meanings": [
+        "water conservation",
+        "to save water"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "v1321"
+      ]
+    },
+    {
+      "id": "sedd17c6a8169",
+      "sourceNumber": null,
+      "word": "絶望感",
+      "reading": "ぜつぼうかん",
+      "meanings": [
+        "feeling of despair"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "sbfa37c7c5f4a",
+        "v1381"
+      ]
+    },
+    {
+      "id": "sbfa37c7c5f4a",
+      "sourceNumber": null,
+      "word": "絶望的な",
+      "reading": "ぜつぼうてきな",
+      "meanings": [
+        "hopeless",
+        "desperate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "sedd17c6a8169",
+        "v1381"
+      ]
+    },
+    {
+      "id": "s75b21d8cb38c",
+      "sourceNumber": null,
+      "word": "選挙権",
+      "reading": "せんきょけん",
+      "meanings": [
+        "right to vote"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "s9e8df53dc6b6",
+        "v1235"
+      ]
+    },
+    {
+      "id": "s351d1ae5eb3a",
+      "sourceNumber": null,
+      "word": "選択肢",
+      "reading": "せんたくし",
+      "meanings": [
+        "option",
+        "choice"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "v0562"
+      ]
+    },
+    {
+      "id": "s20880b87d9df",
+      "sourceNumber": null,
+      "word": "総理大臣",
+      "reading": "そうりだいじん",
+      "meanings": [
+        "prime minister"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        298
+      ],
+      "relatedIds": [
+        "sd2f417fe45d1",
+        "v1233"
+      ]
+    },
+    {
+      "id": "s281465b06b2e",
+      "sourceNumber": null,
+      "word": "速度制限",
+      "reading": "そくどせいげん",
+      "meanings": [
+        "speed limit"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "sd112e9a248c5",
+        "v0644"
+      ]
+    },
+    {
+      "id": "sd5d33591b288",
+      "sourceNumber": null,
+      "word": "その結果",
+      "reading": "そのけっか",
+      "meanings": [
+        "as a result"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s14f41a1f1a9f",
+        "s7ff97b2f65b6",
+        "v1521"
+      ]
+    },
+    {
+      "id": "s14f41a1f1a9f",
+      "sourceNumber": null,
+      "word": "そのため",
+      "reading": "そのため",
+      "meanings": [
+        "for that reason",
+        "therefore"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s7ff97b2f65b6",
+        "sd5d33591b288",
+        "v1521"
+      ]
+    },
+    {
+      "id": "s0f97f38d9329",
+      "sourceNumber": null,
+      "word": "それじゃ",
+      "reading": "それじゃ",
+      "meanings": [
+        "well then"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s11ccea378e78",
+        "s39e28859c378",
+        "s4b8e0d7e4393",
+        "v1546"
+      ]
+    },
+    {
+      "id": "s4b8e0d7e4393",
+      "sourceNumber": null,
+      "word": "それなら",
+      "reading": "それなら",
+      "meanings": [
+        "if that is the case"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s0f97f38d9329",
+        "s11ccea378e78",
+        "s39e28859c378",
+        "v1546"
+      ]
+    },
+    {
+      "id": "s4f42101368b5",
+      "sourceNumber": null,
+      "word": "それに",
+      "reading": "それに",
+      "meanings": [
+        "besides",
+        "moreover"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v1528"
+      ]
+    },
+    {
+      "id": "s2389e307453a",
+      "sourceNumber": null,
+      "word": "それに対して",
+      "reading": "それにたいして",
+      "meanings": [
+        "in contrast",
+        "whereas"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v1538"
+      ]
+    },
+    {
+      "id": "s781bcd896190",
+      "sourceNumber": null,
+      "word": "そればかりでなく",
+      "reading": "そればかりでなく",
+      "meanings": [
+        "not only that",
+        "furthermore"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v1529"
+      ]
+    },
+    {
+      "id": "s5b70abd50b04",
+      "sourceNumber": null,
+      "word": "第一志望",
+      "reading": "だいいちしぼう",
+      "meanings": [
+        "first choice of school or job"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "sbced6dc94517",
+        "v0634"
+      ]
+    },
+    {
+      "id": "sc239a6eaa32e",
+      "sourceNumber": null,
+      "word": "大好物",
+      "reading": "だいこうぶつ",
+      "meanings": [
+        "favorite food"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v0184"
+      ]
+    },
+    {
+      "id": "s7c53670a8b28",
+      "sourceNumber": null,
+      "word": "大至急",
+      "reading": "だいしきゅう",
+      "meanings": [
+        "with the utmost urgency"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v0724"
+      ]
+    },
+    {
+      "id": "scd21918a436b",
+      "sourceNumber": null,
+      "word": "体脂肪",
+      "reading": "たいしぼう",
+      "meanings": [
+        "body fat"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v1152"
+      ]
+    },
+    {
+      "id": "s3331aa8ccc18",
+      "sourceNumber": null,
+      "word": "退社〈する〉",
+      "reading": "たいしゃする",
+      "meanings": [
+        "leaving work or a company"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v0660"
+      ]
+    },
+    {
+      "id": "s4d9e725eb343",
+      "sourceNumber": null,
+      "word": "大賞",
+      "reading": "たいしょう",
+      "meanings": [
+        "grand prize"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "sbac89987e8f2",
+        "se1d935aea701",
+        "v0856"
+      ]
+    },
+    {
+      "id": "see2791460e4a",
+      "sourceNumber": null,
+      "word": "退職金",
+      "reading": "たいしょくきん",
+      "meanings": [
+        "retirement allowance",
+        "severance pay"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s401b64981d39",
+        "s80d911ade360",
+        "se2ee2b0e73dc",
+        "v0753"
+      ]
+    },
+    {
+      "id": "se2ee2b0e73dc",
+      "sourceNumber": null,
+      "word": "退職届",
+      "reading": "たいしょくとどけ",
+      "meanings": [
+        "letter of resignation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s401b64981d39",
+        "s80d911ade360",
+        "see2791460e4a",
+        "v0753"
+      ]
+    },
+    {
+      "id": "sa58e4fd1c653",
+      "sourceNumber": null,
+      "word": "対戦〈する〉",
+      "reading": "たいせんする",
+      "meanings": [
+        "match against an opponent",
+        "to compete against"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v0780"
+      ]
+    },
+    {
+      "id": "sb0295c6a6b4a",
+      "sourceNumber": null,
+      "word": "大都市",
+      "reading": "だいとし",
+      "meanings": [
+        "large city"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s77c167f5e040",
+        "s9eb612eef83a",
+        "v0386"
+      ]
+    },
+    {
+      "id": "sa730ae68d4e4",
+      "sourceNumber": null,
+      "word": "ダイビング",
+      "reading": "ダイビング",
+      "meanings": [
+        "diving"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "v1042"
+      ]
+    },
+    {
+      "id": "saec2d5b924ef",
+      "sourceNumber": null,
+      "word": "だが",
+      "reading": "だが",
+      "meanings": [
+        "but",
+        "however"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s1ed7463894c4",
+        "v1532"
+      ]
+    },
+    {
+      "id": "s7ff97b2f65b6",
+      "sourceNumber": null,
+      "word": "だから",
+      "reading": "だから",
+      "meanings": [
+        "so",
+        "therefore"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        299
+      ],
+      "relatedIds": [
+        "s14f41a1f1a9f",
+        "sd5d33591b288",
+        "v1521"
+      ]
+    },
+    {
+      "id": "s553e5fbef06a",
+      "sourceNumber": null,
+      "word": "ただの",
+      "reading": "ただの",
+      "meanings": [
+        "mere",
+        "ordinary"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v1111"
+      ]
+    },
+    {
+      "id": "s20b9ad031a1f",
+      "sourceNumber": null,
+      "word": "達人",
+      "reading": "たつじん",
+      "meanings": [
+        "expert",
+        "master"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v0894"
+      ]
+    },
+    {
+      "id": "s9c4fa106497d",
+      "sourceNumber": null,
+      "word": "他人同士",
+      "reading": "たにんどうし",
+      "meanings": [
+        "people unrelated to each other"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "sd5bdaa787c64",
+        "v0078"
+      ]
+    },
+    {
+      "id": "s3c06ecf05498",
+      "sourceNumber": null,
+      "word": "だぶだぶ〈な／する〉",
+      "reading": "だぶだぶな／する",
+      "meanings": [
+        "loose",
+        "baggy"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v0822"
+      ]
+    },
+    {
+      "id": "s6f89f77d6284",
+      "sourceNumber": null,
+      "word": "保つ",
+      "reading": "たもつ",
+      "meanings": [
+        "to keep",
+        "to maintain"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s365a4ef5d762",
+        "v1144"
+      ]
+    },
+    {
+      "id": "s22ff04c4f798",
+      "sourceNumber": null,
+      "word": "頼りにする",
+      "reading": "たよりにする",
+      "meanings": [
+        "to rely on"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s9bba462d8cca",
+        "v0033"
+      ]
+    },
+    {
+      "id": "s9bba462d8cca",
+      "sourceNumber": null,
+      "word": "頼りになる",
+      "reading": "たよりになる",
+      "meanings": [
+        "to be dependable"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s22ff04c4f798",
+        "v0033"
+      ]
+    },
+    {
+      "id": "sf37f32eaf5f7",
+      "sourceNumber": null,
+      "word": "タレント",
+      "reading": "タレント",
+      "meanings": [
+        "television personality",
+        "entertainer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s2bc7bb77a597",
+        "v0830"
+      ]
+    },
+    {
+      "id": "s61d2ed739ab9",
+      "sourceNumber": null,
+      "word": "男女平等",
+      "reading": "だんじょびょうどう",
+      "meanings": [
+        "gender equality"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s9f6dfc871506",
+        "v1258"
+      ]
+    },
+    {
+      "id": "sc10cc44b3dce",
+      "sourceNumber": null,
+      "word": "単身赴任〈する〉",
+      "reading": "たんしんふにんする",
+      "meanings": [
+        "job transfer away from one's family"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v0680"
+      ]
+    },
+    {
+      "id": "sf0572fe517d2",
+      "sourceNumber": null,
+      "word": "団体行動",
+      "reading": "だんたいこうどう",
+      "meanings": [
+        "acting as a group"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "sd3330fe450d6",
+        "v0959"
+      ]
+    },
+    {
+      "id": "s3d3808377d12",
+      "sourceNumber": null,
+      "word": "近づく",
+      "reading": "ちかづく",
+      "meanings": [
+        "to approach",
+        "to get closer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v0422"
+      ]
+    },
+    {
+      "id": "s77de2850c97d",
+      "sourceNumber": null,
+      "word": "地球温暖化",
+      "reading": "ちきゅうおんだんか",
+      "meanings": [
+        "global warming"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v1316"
+      ]
+    },
+    {
+      "id": "s82361d34832e",
+      "sourceNumber": null,
+      "word": "築年数",
+      "reading": "ちくねんすう",
+      "meanings": [
+        "age of a building"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v0158"
+      ]
+    },
+    {
+      "id": "s3d25cd963e03",
+      "sourceNumber": null,
+      "word": "地帯",
+      "reading": "ちたい",
+      "meanings": [
+        "zone",
+        "belt of land"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s3382870bc4ad",
+        "v0397"
+      ]
+    },
+    {
+      "id": "sc086fcb5ebc0",
+      "sourceNumber": null,
+      "word": "縮む",
+      "reading": "ちぢむ",
+      "meanings": [
+        "to shrink",
+        "to contract"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s7b6176497a8e",
+        "v1181"
+      ]
+    },
+    {
+      "id": "s7b6176497a8e",
+      "sourceNumber": null,
+      "word": "縮める",
+      "reading": "ちぢめる",
+      "meanings": [
+        "to shorten",
+        "to make smaller"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "sc086fcb5ebc0",
+        "v1181"
+      ]
+    },
+    {
+      "id": "s9eb612eef83a",
+      "sourceNumber": null,
+      "word": "地方都市",
+      "reading": "ちほうとし",
+      "meanings": [
+        "regional city"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s77c167f5e040",
+        "sb0295c6a6b4a",
+        "v0386"
+      ]
+    },
+    {
+      "id": "s1e6d5af187f6",
+      "sourceNumber": null,
+      "word": "着陸〈する〉",
+      "reading": "ちゃくりくする",
+      "meanings": [
+        "landing",
+        "to land"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "s0d03e09f20a8",
+        "v1029"
+      ]
+    },
+    {
+      "id": "s3d60fd179363",
+      "sourceNumber": null,
+      "word": "チャレンジ〈する〉",
+      "reading": "チャレンジする",
+      "meanings": [
+        "challenge",
+        "to attempt"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v0553"
+      ]
+    },
+    {
+      "id": "sa2259027bb25",
+      "sourceNumber": null,
+      "word": "中小企業",
+      "reading": "ちゅうしょうきぎょう",
+      "meanings": [
+        "small and medium-sized enterprise"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "sdd7227c7c916",
+        "v0665"
+      ]
+    },
+    {
+      "id": "s79636f6ec9de",
+      "sourceNumber": null,
+      "word": "抽象的な",
+      "reading": "ちゅうしょうてきな",
+      "meanings": [
+        "abstract"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        300
+      ],
+      "relatedIds": [
+        "v1092"
+      ]
+    },
+    {
+      "id": "seb14c2b0e42c",
+      "sourceNumber": null,
+      "word": "中年",
+      "reading": "ちゅうねん",
+      "meanings": [
+        "middle age"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s2f2f7e4fb0da",
+        "sdef0173ec2e7",
+        "v1201"
+      ]
+    },
+    {
+      "id": "s82cb9f918e90",
+      "sourceNumber": null,
+      "word": "町長",
+      "reading": "ちょうちょう",
+      "meanings": [
+        "town mayor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s314905b0da87",
+        "v0410"
+      ]
+    },
+    {
+      "id": "sa7729a8c3a54",
+      "sourceNumber": null,
+      "word": "直前",
+      "reading": "ちょくぜん",
+      "meanings": [
+        "immediately before"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0958"
+      ]
+    },
+    {
+      "id": "s5de6547f9a23",
+      "sourceNumber": null,
+      "word": "直感",
+      "reading": "ちょっかん",
+      "meanings": [
+        "intuition"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0570"
+      ]
+    },
+    {
+      "id": "saf3dc2948eb1",
+      "sourceNumber": null,
+      "word": "ちらりと",
+      "reading": "ちらりと",
+      "meanings": [
+        "briefly",
+        "at a glance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0086"
+      ]
+    },
+    {
+      "id": "s0be48c3803db",
+      "sourceNumber": null,
+      "word": "賃貸住宅",
+      "reading": "ちんたいじゅうたく",
+      "meanings": [
+        "rental housing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0133"
+      ]
+    },
+    {
+      "id": "s6936b4080905",
+      "sourceNumber": null,
+      "word": "ついてる",
+      "reading": "ついてる",
+      "meanings": [
+        "to be lucky"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s18f10d70d9bc",
+        "s359222c34124",
+        "v1366"
+      ]
+    },
+    {
+      "id": "s2e4aa5d28ae5",
+      "sourceNumber": null,
+      "word": "通行禁止",
+      "reading": "つうこうきんし",
+      "meanings": [
+        "no passage",
+        "entry prohibited"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s0fc08964f8a0",
+        "v0456"
+      ]
+    },
+    {
+      "id": "s0fc08964f8a0",
+      "sourceNumber": null,
+      "word": "通行止め",
+      "reading": "つうこうどめ",
+      "meanings": [
+        "road closure"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s2e4aa5d28ae5",
+        "v0456"
+      ]
+    },
+    {
+      "id": "s26e5bbec5164",
+      "sourceNumber": null,
+      "word": "通行人",
+      "reading": "つうこうにん",
+      "meanings": [
+        "passerby"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0457"
+      ]
+    },
+    {
+      "id": "sf8e93ab6f36c",
+      "sourceNumber": null,
+      "word": "疲れ気味",
+      "reading": "つかれぎみ",
+      "meanings": [
+        "feeling somewhat tired"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s8ec30e972129",
+        "sac77c4d8fae5",
+        "v1103"
+      ]
+    },
+    {
+      "id": "s8943b95385d8",
+      "sourceNumber": null,
+      "word": "次々と",
+      "reading": "つぎつぎと",
+      "meanings": [
+        "one after another"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0458"
+      ]
+    },
+    {
+      "id": "s9aac105090b1",
+      "sourceNumber": null,
+      "word": "詰める",
+      "reading": "つめる",
+      "meanings": [
+        "to pack",
+        "to fill tightly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v1100"
+      ]
+    },
+    {
+      "id": "s553bdd1dcb1b",
+      "sourceNumber": null,
+      "word": "梅雨明け",
+      "reading": "つゆあけ",
+      "meanings": [
+        "end of the rainy season"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s3cb7039c5b8c",
+        "s4e9d3ac5ea49",
+        "v0916"
+      ]
+    },
+    {
+      "id": "s4e9d3ac5ea49",
+      "sourceNumber": null,
+      "word": "梅雨入り",
+      "reading": "つゆいり",
+      "meanings": [
+        "start of the rainy season"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s3cb7039c5b8c",
+        "s553bdd1dcb1b",
+        "v0916"
+      ]
+    },
+    {
+      "id": "sb620ad55607f",
+      "sourceNumber": null,
+      "word": "強気〈な〉",
+      "reading": "つよきな",
+      "meanings": [
+        "confident",
+        "bullish"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v1378"
+      ]
+    },
+    {
+      "id": "s313b50760330",
+      "sourceNumber": null,
+      "word": "つる",
+      "reading": "つる",
+      "meanings": [
+        "to hang something"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0379"
+      ]
+    },
+    {
+      "id": "sba03f3f7ad43",
+      "sourceNumber": null,
+      "word": "低血圧",
+      "reading": "ていけつあつ",
+      "meanings": [
+        "low blood pressure"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        21,
+        301
+      ],
+      "relatedIds": [
+        "s48717c50597f",
+        "v1050"
+      ]
+    },
+    {
+      "id": "s0d40173188b3",
+      "sourceNumber": null,
+      "word": "抵抗〈する〉",
+      "reading": "ていこうする",
+      "meanings": [
+        "resistance",
+        "to resist"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "v0017"
+      ]
+    },
+    {
+      "id": "s80d911ade360",
+      "sourceNumber": null,
+      "word": "定年退職〈する〉",
+      "reading": "ていねんたいしょくする",
+      "meanings": [
+        "retirement at the mandatory age"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        301
+      ],
+      "relatedIds": [
+        "s401b64981d39",
+        "se2ee2b0e73dc",
+        "see2791460e4a",
+        "v0753"
+      ]
+    },
+    {
+      "id": "sa602c2d1cb4c",
+      "sourceNumber": null,
+      "word": "テクニック",
+      "reading": "テクニック",
+      "meanings": [
+        "technique",
+        "skill"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v0804"
+      ]
+    },
+    {
+      "id": "s46a8a4b60ece",
+      "sourceNumber": null,
+      "word": "手相占い",
+      "reading": "てそううらない",
+      "meanings": [
+        "palm reading"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "s0e87530141f6",
+        "s1335be7182da",
+        "v0900"
+      ]
+    },
+    {
+      "id": "s47773836bdad",
+      "sourceNumber": null,
+      "word": "手に入る",
+      "reading": "てにはいる",
+      "meanings": [
+        "to come into one's possession"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v1488"
+      ]
+    },
+    {
+      "id": "s39e28859c378",
+      "sourceNumber": null,
+      "word": "では",
+      "reading": "では",
+      "meanings": [
+        "well then",
+        "in that case"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "s0f97f38d9329",
+        "s11ccea378e78",
+        "s4b8e0d7e4393",
+        "v1546"
+      ]
+    },
+    {
+      "id": "sdd867febd4ae",
+      "sourceNumber": null,
+      "word": "デフレ",
+      "reading": "デフレ",
+      "meanings": [
+        "deflation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "scfe4cb96519f",
+        "v1263"
+      ]
+    },
+    {
+      "id": "s99454e6badce",
+      "sourceNumber": null,
+      "word": "手料理",
+      "reading": "てりょうり",
+      "meanings": [
+        "home cooking"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "s0e9e616e1599",
+        "v0332"
+      ]
+    },
+    {
+      "id": "s3e3bcad9cf8c",
+      "sourceNumber": null,
+      "word": "点検中",
+      "reading": "てんけんちゅう",
+      "meanings": [
+        "under inspection"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v0152"
+      ]
+    },
+    {
+      "id": "s45ec1a16f5b8",
+      "sourceNumber": null,
+      "word": "天候",
+      "reading": "てんこう",
+      "meanings": [
+        "weather conditions"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v0912"
+      ]
+    },
+    {
+      "id": "s696a3c670d56",
+      "sourceNumber": null,
+      "word": "展示会",
+      "reading": "てんじかい",
+      "meanings": [
+        "exhibition",
+        "trade show"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v1002"
+      ]
+    },
+    {
+      "id": "sd84197db463f",
+      "sourceNumber": null,
+      "word": "伝染病",
+      "reading": "でんせんびょう",
+      "meanings": [
+        "infectious disease"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "sa7b3fd750798",
+        "v1112"
+      ]
+    },
+    {
+      "id": "s117e15fdd6f2",
+      "sourceNumber": null,
+      "word": "伝統的な",
+      "reading": "でんとうてきな",
+      "meanings": [
+        "traditional"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v0902"
+      ]
+    },
+    {
+      "id": "sfe423e8c8806",
+      "sourceNumber": null,
+      "word": "天然ガス",
+      "reading": "てんねんガス",
+      "meanings": [
+        "natural gas"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "sccfeadee53b9",
+        "v0978"
+      ]
+    },
+    {
+      "id": "sccfeadee53b9",
+      "sourceNumber": null,
+      "word": "天然自然",
+      "reading": "てんねんしぜん",
+      "meanings": [
+        "nature in its untouched state"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "sfe423e8c8806",
+        "v0978"
+      ]
+    },
+    {
+      "id": "s848b0979af5d",
+      "sourceNumber": null,
+      "word": "というのは",
+      "reading": "というのは",
+      "meanings": [
+        "the reason is",
+        "as for"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v1525"
+      ]
+    },
+    {
+      "id": "sa34979859b1f",
+      "sourceNumber": null,
+      "word": "といっても",
+      "reading": "といっても",
+      "meanings": [
+        "although",
+        "even so"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v1536"
+      ]
+    },
+    {
+      "id": "s00edc4fca024",
+      "sourceNumber": null,
+      "word": "答案用紙",
+      "reading": "とうあんようし",
+      "meanings": [
+        "examination answer sheet"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "s1e169ec3d97f",
+        "s9f18612e3f75",
+        "v0560"
+      ]
+    },
+    {
+      "id": "s87cd072273bb",
+      "sourceNumber": null,
+      "word": "統一感",
+      "reading": "とういつかん",
+      "meanings": [
+        "sense of unity",
+        "coordinated appearance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v0820"
+      ]
+    },
+    {
+      "id": "s96ad1e31a415",
+      "sourceNumber": null,
+      "word": "当日",
+      "reading": "とうじつ",
+      "meanings": [
+        "the day of an event"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        302
+      ],
+      "relatedIds": [
+        "v0571"
+      ]
+    },
+    {
+      "id": "s77c167f5e040",
+      "sourceNumber": null,
+      "word": "都会",
+      "reading": "とかい",
+      "meanings": [
+        "city",
+        "urban area"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s9eb612eef83a",
+        "sb0295c6a6b4a",
+        "v0386"
+      ]
+    },
+    {
+      "id": "sbebdd3c90b0a",
+      "sourceNumber": null,
+      "word": "特産",
+      "reading": "とくさん",
+      "meanings": [
+        "local specialty product"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "sd83cab289255",
+        "v0224"
+      ]
+    },
+    {
+      "id": "s61c1d936c2bb",
+      "sourceNumber": null,
+      "word": "土地柄",
+      "reading": "とちがら",
+      "meanings": [
+        "character of a locality"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s52291628c6c6",
+        "v1327"
+      ]
+    },
+    {
+      "id": "s5905ed5077ac",
+      "sourceNumber": null,
+      "word": "整う",
+      "reading": "ととのう",
+      "meanings": [
+        "to be in order",
+        "to be ready"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v0287"
+      ]
+    },
+    {
+      "id": "s06da1cdda6ed",
+      "sourceNumber": null,
+      "word": "戸惑い",
+      "reading": "とまどい",
+      "meanings": [
+        "bewilderment",
+        "confusion"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v1385"
+      ]
+    },
+    {
+      "id": "s4d42de23777c",
+      "sourceNumber": null,
+      "word": "ともかく",
+      "reading": "ともかく",
+      "meanings": [
+        "anyway",
+        "at any rate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "sa0ed54600859",
+        "v1516"
+      ]
+    },
+    {
+      "id": "s415c3af0e9bb",
+      "sourceNumber": null,
+      "word": "友達付き合い",
+      "reading": "ともだちづきあい",
+      "meanings": [
+        "relations with friends"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v0053"
+      ]
+    },
+    {
+      "id": "sd5bdaa787c64",
+      "sourceNumber": null,
+      "word": "友達同士",
+      "reading": "ともだちどうし",
+      "meanings": [
+        "friends with each other"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s9c4fa106497d",
+        "v0078"
+      ]
+    },
+    {
+      "id": "sa0ed54600859",
+      "sourceNumber": null,
+      "word": "とりあえず",
+      "reading": "とりあえず",
+      "meanings": [
+        "for the time being",
+        "first of all"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s4d42de23777c",
+        "v1516"
+      ]
+    },
+    {
+      "id": "s47da50a29c77",
+      "sourceNumber": null,
+      "word": "取り扱う",
+      "reading": "とりあつかう",
+      "meanings": [
+        "to handle",
+        "to deal in"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v0226"
+      ]
+    },
+    {
+      "id": "s69a248812432",
+      "sourceNumber": null,
+      "word": "取り組み",
+      "reading": "とりくみ",
+      "meanings": [
+        "effort",
+        "initiative"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v0585"
+      ]
+    },
+    {
+      "id": "sd52cec5e9d0a",
+      "sourceNumber": null,
+      "word": "取り締まる",
+      "reading": "とりしまる",
+      "meanings": [
+        "to regulate",
+        "to crack down on"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v1202"
+      ]
+    },
+    {
+      "id": "s04306227bd3a",
+      "sourceNumber": null,
+      "word": "取引先",
+      "reading": "とりひきさき",
+      "meanings": [
+        "business partner",
+        "client company"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "sdbf11036f277",
+        "v0712"
+      ]
+    },
+    {
+      "id": "sabe26aa668de",
+      "sourceNumber": null,
+      "word": "努力〈する〉",
+      "reading": "どりょくする",
+      "meanings": [
+        "effort",
+        "to make an effort"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v0178"
+      ]
+    },
+    {
+      "id": "se503c742cbd6",
+      "sourceNumber": null,
+      "word": "努力家",
+      "reading": "どりょくか",
+      "meanings": [
+        "hard worker"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s39596ef3832d",
+        "v0883"
+      ]
+    },
+    {
+      "id": "s22fa5a734af2",
+      "sourceNumber": null,
+      "word": "［お］取り寄せ〈する〉",
+      "reading": "おとりよせする",
+      "meanings": [
+        "ordering goods for delivery"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v0225"
+      ]
+    },
+    {
+      "id": "s3d6e1d5b606d",
+      "sourceNumber": null,
+      "word": "泥だらけ",
+      "reading": "どろだらけ",
+      "meanings": [
+        "covered in mud"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s001f0f06729f",
+        "v0347"
+      ]
+    },
+    {
+      "id": "s001f0f06729f",
+      "sourceNumber": null,
+      "word": "泥んこ",
+      "reading": "どろんこ",
+      "meanings": [
+        "mud",
+        "muddy state"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s3d6e1d5b606d",
+        "v0347"
+      ]
+    },
+    {
+      "id": "sc6ead31822cd",
+      "sourceNumber": null,
+      "word": "問わない",
+      "reading": "とわない",
+      "meanings": [
+        "not to require",
+        "regardless of"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "s85d5e30cd870",
+        "s96359c2c3e2d",
+        "sdee8be872758",
+        "v0643"
+      ]
+    },
+    {
+      "id": "sbb5e2425be94",
+      "sourceNumber": null,
+      "word": "内向的な",
+      "reading": "ないこうてきな",
+      "meanings": [
+        "introverted"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v1331"
+      ]
+    },
+    {
+      "id": "s021b771f73df",
+      "sourceNumber": null,
+      "word": "なおいっそう",
+      "reading": "なおいっそう",
+      "meanings": [
+        "even more"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v1518"
+      ]
+    },
+    {
+      "id": "s9b8d5092381e",
+      "sourceNumber": null,
+      "word": "流し台",
+      "reading": "ながしだい",
+      "meanings": [
+        "kitchen sink unit"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v0314"
+      ]
+    },
+    {
+      "id": "sd693e7870978",
+      "sourceNumber": null,
+      "word": "流れる",
+      "reading": "ながれる",
+      "meanings": [
+        "to flow"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        303
+      ],
+      "relatedIds": [
+        "v1216"
+      ]
+    },
+    {
+      "id": "s5ee38eafac61",
+      "sourceNumber": null,
+      "word": "なぜかというと",
+      "reading": "なぜかというと",
+      "meanings": [
+        "the reason is that"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v1524"
+      ]
+    },
+    {
+      "id": "s3e92823953b0",
+      "sourceNumber": null,
+      "word": "斜め後ろ",
+      "reading": "ななめうしろ",
+      "meanings": [
+        "diagonally behind"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v0400"
+      ]
+    },
+    {
+      "id": "sbdb08441c92b",
+      "sourceNumber": null,
+      "word": "生中継〈する〉",
+      "reading": "なまちゅうけいする",
+      "meanings": [
+        "live broadcast"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "s84ced153416d",
+        "v1287"
+      ]
+    },
+    {
+      "id": "s32e3be150c70",
+      "sourceNumber": null,
+      "word": "生ビール",
+      "reading": "なまビール",
+      "meanings": [
+        "draft beer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "s8a671c1fee8f",
+        "v0206"
+      ]
+    },
+    {
+      "id": "s8a671c1fee8f",
+      "sourceNumber": null,
+      "word": "生野菜",
+      "reading": "なまやさい",
+      "meanings": [
+        "raw vegetables"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "s32e3be150c70",
+        "v0206"
+      ]
+    },
+    {
+      "id": "s63dfa063ce4d",
+      "sourceNumber": null,
+      "word": "西向き",
+      "reading": "にしむき",
+      "meanings": [
+        "west-facing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "s11c1200b1b0e",
+        "s56a4d24ec4a6",
+        "v0149"
+      ]
+    },
+    {
+      "id": "sc63cdc531f78",
+      "sourceNumber": null,
+      "word": "日光浴〈する〉",
+      "reading": "にっこうよくする",
+      "meanings": [
+        "sunbathing",
+        "to sunbathe"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v0979"
+      ]
+    },
+    {
+      "id": "sa14f23af7016",
+      "sourceNumber": null,
+      "word": "日程",
+      "reading": "にってい",
+      "meanings": [
+        "schedule",
+        "itinerary"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v0246"
+      ]
+    },
+    {
+      "id": "sb5163578782f",
+      "sourceNumber": null,
+      "word": "入学願書",
+      "reading": "にゅうがくがんしょ",
+      "meanings": [
+        "school admission application form"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v0503"
+      ]
+    },
+    {
+      "id": "sa622d33485c1",
+      "sourceNumber": null,
+      "word": "にわか雨",
+      "reading": "にわかあめ",
+      "meanings": [
+        "sudden rain shower"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v0922"
+      ]
+    },
+    {
+      "id": "sd3a08e19b059",
+      "sourceNumber": null,
+      "word": "認識不足",
+      "reading": "にんしきぶそく",
+      "meanings": [
+        "lack of understanding or awareness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v0522"
+      ]
+    },
+    {
+      "id": "sd112e9a248c5",
+      "sourceNumber": null,
+      "word": "人数制限",
+      "reading": "にんずうせいげん",
+      "meanings": [
+        "limit on the number of people"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "s281465b06b2e",
+        "v0644"
+      ]
+    },
+    {
+      "id": "s2ea9803e5a74",
+      "sourceNumber": null,
+      "word": "妊婦",
+      "reading": "にんぷ",
+      "meanings": [
+        "pregnant woman"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "s4b8fb13be7f1",
+        "v0024"
+      ]
+    },
+    {
+      "id": "sb65f4b08b97c",
+      "sourceNumber": null,
+      "word": "抜ける",
+      "reading": "ぬける",
+      "meanings": [
+        "to come out",
+        "to be missing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v1218"
+      ]
+    },
+    {
+      "id": "s0c554a4cec34",
+      "sourceNumber": null,
+      "word": "寝言",
+      "reading": "ねごと",
+      "meanings": [
+        "talking in one's sleep"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v1067"
+      ]
+    },
+    {
+      "id": "sad5dca4335e4",
+      "sourceNumber": null,
+      "word": "ねじれる",
+      "reading": "ねじれる",
+      "meanings": [
+        "to become twisted"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        304
+      ],
+      "relatedIds": [
+        "v1105"
+      ]
+    },
+    {
+      "id": "s14fd9d310d3f",
+      "sourceNumber": null,
+      "word": "年収",
+      "reading": "ねんしゅう",
+      "meanings": [
+        "annual income"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s7787b9a545c5",
+        "se67909686585",
+        "v0159"
+      ]
+    },
+    {
+      "id": "s20fdab401ec8",
+      "sourceNumber": null,
+      "word": "年度末",
+      "reading": "ねんどまつ",
+      "meanings": [
+        "end of the fiscal or school year"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0424"
+      ]
+    },
+    {
+      "id": "s85d5e30cd870",
+      "sourceNumber": null,
+      "word": "年齢不問",
+      "reading": "ねんれいふもん",
+      "meanings": [
+        "no age restriction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s96359c2c3e2d",
+        "sc6ead31822cd",
+        "sdee8be872758",
+        "v0643"
+      ]
+    },
+    {
+      "id": "s72ab3fb722d0",
+      "sourceNumber": null,
+      "word": "農業",
+      "reading": "のうぎょう",
+      "meanings": [
+        "agriculture"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s01031d0353c9",
+        "s7055152b9ab6",
+        "v0485"
+      ]
+    },
+    {
+      "id": "se21507aa8285",
+      "sourceNumber": null,
+      "word": "載せる",
+      "reading": "のせる",
+      "meanings": [
+        "to place on",
+        "to publish"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0442"
+      ]
+    },
+    {
+      "id": "s69c528390d67",
+      "sourceNumber": null,
+      "word": "後ほど",
+      "reading": "のちほど",
+      "meanings": [
+        "later on"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0255"
+      ]
+    },
+    {
+      "id": "s736446211b85",
+      "sourceNumber": null,
+      "word": "延ばす",
+      "reading": "のばす",
+      "meanings": [
+        "to extend",
+        "to postpone"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v1232"
+      ]
+    },
+    {
+      "id": "s8d00e4566eec",
+      "sourceNumber": null,
+      "word": "乗り心地",
+      "reading": "のりごこち",
+      "meanings": [
+        "ride comfort"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s2459a3fe3ea0",
+        "sa6312a3081e5",
+        "v0381"
+      ]
+    },
+    {
+      "id": "s4f8d8809af0d",
+      "sourceNumber": null,
+      "word": "のろい",
+      "reading": "のろい",
+      "meanings": [
+        "slow"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0475"
+      ]
+    },
+    {
+      "id": "s95c11f15724f",
+      "sourceNumber": null,
+      "word": "ハードトレーニング",
+      "reading": "ハードトレーニング",
+      "meanings": [
+        "intensive training"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0802"
+      ]
+    },
+    {
+      "id": "s3cb7039c5b8c",
+      "sourceNumber": null,
+      "word": "梅雨前線",
+      "reading": "ばいうぜんせん",
+      "meanings": [
+        "seasonal rain front"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s4e9d3ac5ea49",
+        "s553bdd1dcb1b",
+        "v0916"
+      ]
+    },
+    {
+      "id": "se25e6da21913",
+      "sourceNumber": null,
+      "word": "はいはい〈する〉",
+      "reading": "はいはいする",
+      "meanings": [
+        "crawling on hands and knees"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0285"
+      ]
+    },
+    {
+      "id": "s615677de0373",
+      "sourceNumber": null,
+      "word": "配付する",
+      "reading": "はいふする",
+      "meanings": [
+        "to hand out to individuals"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0427"
+      ]
+    },
+    {
+      "id": "sa5191aca11c0",
+      "sourceNumber": null,
+      "word": "［お］墓参り〈する〉",
+      "reading": "おはかまいりする",
+      "meanings": [
+        "visiting a grave"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s8d14ba8c00ed",
+        "v1005"
+      ]
+    },
+    {
+      "id": "s658b8585d24a",
+      "sourceNumber": null,
+      "word": "ばからしい",
+      "reading": "ばからしい",
+      "meanings": [
+        "absurd",
+        "foolish"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0847"
+      ]
+    },
+    {
+      "id": "sfd0d2fe84d26",
+      "sourceNumber": null,
+      "word": "掃き掃除",
+      "reading": "はきそうじ",
+      "meanings": [
+        "cleaning by sweeping"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s9b0838fafb33",
+        "v0339"
+      ]
+    },
+    {
+      "id": "scbaf1648816e",
+      "sourceNumber": null,
+      "word": "派遣会社",
+      "reading": "はけんがいしゃ",
+      "meanings": [
+        "temporary staffing agency"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "v0672"
+      ]
+    },
+    {
+      "id": "s4315931bafe0",
+      "sourceNumber": null,
+      "word": "外れる",
+      "reading": "はずれる",
+      "meanings": [
+        "to come off",
+        "to miss a target"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        305
+      ],
+      "relatedIds": [
+        "s0b3fe7caacba",
+        "sa4c8e1ee466d",
+        "v0907"
+      ]
+    },
+    {
+      "id": "s6fda1e0f7764",
+      "sourceNumber": null,
+      "word": "発展途上国",
+      "reading": "はってんとじょうこく",
+      "meanings": [
+        "developing country"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "s21c406ed8962",
+        "v1294"
+      ]
+    },
+    {
+      "id": "s5ed1e6fcf564",
+      "sourceNumber": null,
+      "word": "発売〈する〉",
+      "reading": "はつばいする",
+      "meanings": [
+        "putting on sale",
+        "to release for sale"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0228"
+      ]
+    },
+    {
+      "id": "sd34a42a07754",
+      "sourceNumber": null,
+      "word": "発明家",
+      "reading": "はつめいか",
+      "meanings": [
+        "inventor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0588"
+      ]
+    },
+    {
+      "id": "sda261e31af9f",
+      "sourceNumber": null,
+      "word": "話し手",
+      "reading": "はなして",
+      "meanings": [
+        "speaker"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "sab9ee088afcc",
+        "sdfece0e0ced7",
+        "v0861"
+      ]
+    },
+    {
+      "id": "s69fe87715a05",
+      "sourceNumber": null,
+      "word": "花束",
+      "reading": "はなたば",
+      "meanings": [
+        "bouquet"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "s7f97ce67230e",
+        "v0366"
+      ]
+    },
+    {
+      "id": "s6d62894cbaa0",
+      "sourceNumber": null,
+      "word": "花むこ",
+      "reading": "はなむこ",
+      "meanings": [
+        "bridegroom"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0102"
+      ]
+    },
+    {
+      "id": "s3706620375d1",
+      "sourceNumber": null,
+      "word": "浜辺",
+      "reading": "はまべ",
+      "meanings": [
+        "beach",
+        "seashore"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0970"
+      ]
+    },
+    {
+      "id": "scf754fc73d57",
+      "sourceNumber": null,
+      "word": "反省会",
+      "reading": "はんせいかい",
+      "meanings": [
+        "meeting to review and reflect"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0018"
+      ]
+    },
+    {
+      "id": "s116a1678322b",
+      "sourceNumber": null,
+      "word": "販売〈する〉",
+      "reading": "はんばいする",
+      "meanings": [
+        "sale",
+        "to sell"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0210"
+      ]
+    },
+    {
+      "id": "s58ad66811efd",
+      "sourceNumber": null,
+      "word": "ヒーロー",
+      "reading": "ヒーロー",
+      "meanings": [
+        "hero"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "sf3a77f534e5e",
+        "v0863"
+      ]
+    },
+    {
+      "id": "s1cd514a8f21b",
+      "sourceNumber": null,
+      "word": "冷え込み",
+      "reading": "ひえこみ",
+      "meanings": [
+        "drop in temperature",
+        "economic downturn"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0928"
+      ]
+    },
+    {
+      "id": "s8cc35b6ca2c1",
+      "sourceNumber": null,
+      "word": "比較的",
+      "reading": "ひかくてき",
+      "meanings": [
+        "relatively"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v1308"
+      ]
+    },
+    {
+      "id": "s11c1200b1b0e",
+      "sourceNumber": null,
+      "word": "東向き",
+      "reading": "ひがしむき",
+      "meanings": [
+        "east-facing"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "s56a4d24ec4a6",
+        "s63dfa063ce4d",
+        "v0149"
+      ]
+    },
+    {
+      "id": "s3226f1ed5582",
+      "sourceNumber": null,
+      "word": "引き落とす",
+      "reading": "ひきおとす",
+      "meanings": [
+        "to debit from an account"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0170"
+      ]
+    },
+    {
+      "id": "s8dc9d30df464",
+      "sourceNumber": null,
+      "word": "ひきょう者",
+      "reading": "ひきょうもの",
+      "meanings": [
+        "coward",
+        "unfair person"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v1349"
+      ]
+    },
+    {
+      "id": "s33372c854e02",
+      "sourceNumber": null,
+      "word": "引き分ける",
+      "reading": "ひきわける",
+      "meanings": [
+        "to end in a draw"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "s0d2ad8b76e8c",
+        "v0782"
+      ]
+    },
+    {
+      "id": "s81bb7d955203",
+      "sourceNumber": null,
+      "word": "久しぶり",
+      "reading": "ひさしぶり",
+      "meanings": [
+        "after a long time"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0049"
+      ]
+    },
+    {
+      "id": "s1ec05bf42a55",
+      "sourceNumber": null,
+      "word": "ビジネスマン",
+      "reading": "ビジネスマン",
+      "meanings": [
+        "businessperson"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0697"
+      ]
+    },
+    {
+      "id": "s9aedd2c3767a",
+      "sourceNumber": null,
+      "word": "びしょぬれ",
+      "reading": "びしょぬれ",
+      "meanings": [
+        "soaking wet"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0924"
+      ]
+    },
+    {
+      "id": "s4c260932604c",
+      "sourceNumber": null,
+      "word": "引っ掛ける",
+      "reading": "ひっかける",
+      "meanings": [
+        "to hook",
+        "to catch something on"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0372"
+      ]
+    },
+    {
+      "id": "sc20703eef8ac",
+      "sourceNumber": null,
+      "word": "ひっそり［と］する",
+      "reading": "ひっそりとする",
+      "meanings": [
+        "to be quiet and deserted"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0985"
+      ]
+    },
+    {
+      "id": "sf50b5b32a850",
+      "sourceNumber": null,
+      "word": "人手不足",
+      "reading": "ひとでぶそく",
+      "meanings": [
+        "labor shortage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        306
+      ],
+      "relatedIds": [
+        "v0684"
+      ]
+    },
+    {
+      "id": "sb27b459fa39a",
+      "sourceNumber": null,
+      "word": "一人暮らし",
+      "reading": "ひとりぐらし",
+      "meanings": [
+        "living alone"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0132"
+      ]
+    },
+    {
+      "id": "s93f69f826e87",
+      "sourceNumber": null,
+      "word": "一人旅",
+      "reading": "ひとりたび",
+      "meanings": [
+        "traveling alone"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "s4de0d77d97de",
+        "v1014"
+      ]
+    },
+    {
+      "id": "sbf5d79ad853c",
+      "sourceNumber": null,
+      "word": "日なた",
+      "reading": "ひなた",
+      "meanings": [
+        "sunny place"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0981"
+      ]
+    },
+    {
+      "id": "s142b547a4a75",
+      "sourceNumber": null,
+      "word": "避難場所",
+      "reading": "ひなんばしょ",
+      "meanings": [
+        "evacuation site"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0402"
+      ]
+    },
+    {
+      "id": "sd32ccfaa052b",
+      "sourceNumber": null,
+      "word": "非凡な",
+      "reading": "ひぼんな",
+      "meanings": [
+        "extraordinary",
+        "exceptional"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v1422"
+      ]
+    },
+    {
+      "id": "sd29e8cf35310",
+      "sourceNumber": null,
+      "word": "ひやひや〈する〉",
+      "reading": "ひやひやする",
+      "meanings": [
+        "to feel nervous about possible danger"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v1004"
+      ]
+    },
+    {
+      "id": "s2ef05ba2c5c2",
+      "sourceNumber": null,
+      "word": "ビュッフェ",
+      "reading": "ビュッフェ",
+      "meanings": [
+        "buffet"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0200"
+      ]
+    },
+    {
+      "id": "sc5b72a43efc4",
+      "sourceNumber": null,
+      "word": "表示価格",
+      "reading": "ひょうじかかく",
+      "meanings": [
+        "displayed price"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0342"
+      ]
+    },
+    {
+      "id": "se9af5efb37c1",
+      "sourceNumber": null,
+      "word": "ひょっとすると",
+      "reading": "ひょっとすると",
+      "meanings": [
+        "perhaps",
+        "possibly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "sb7f0c97aff3e",
+        "sdb68ca096ec3",
+        "v0087"
+      ]
+    },
+    {
+      "id": "sb7e1adb585e5",
+      "sourceNumber": null,
+      "word": "ビル火災",
+      "reading": "ビルかさい",
+      "meanings": [
+        "building fire"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "s87812bc9bfc2",
+        "v1219"
+      ]
+    },
+    {
+      "id": "sf3a77f534e5e",
+      "sourceNumber": null,
+      "word": "ヒロイン",
+      "reading": "ヒロイン",
+      "meanings": [
+        "heroine"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "s58ad66811efd",
+        "v0863"
+      ]
+    },
+    {
+      "id": "s4c68a1e25bf9",
+      "sourceNumber": null,
+      "word": "品格",
+      "reading": "ひんかく",
+      "meanings": [
+        "dignity",
+        "refinement"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "s85438bf00183",
+        "sace49171b3d9",
+        "v1406"
+      ]
+    },
+    {
+      "id": "s5d58e02b76cf",
+      "sourceNumber": null,
+      "word": "ファミリー",
+      "reading": "ファミリー",
+      "meanings": [
+        "family"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "s5fe46a8ec4c0",
+        "v0001"
+      ]
+    },
+    {
+      "id": "s80a70a1258e5",
+      "sourceNumber": null,
+      "word": "ファミリーレストラン",
+      "reading": "ファミリーレストラン",
+      "meanings": [
+        "family restaurant"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0195"
+      ]
+    },
+    {
+      "id": "s87b80a1fe0b0",
+      "sourceNumber": null,
+      "word": "不安定な",
+      "reading": "ふあんていな",
+      "meanings": [
+        "unstable"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        248,
+        307
+      ],
+      "relatedIds": [
+        "sb702516fa9d7",
+        "v0182"
+      ]
+    },
+    {
+      "id": "s49fc1185f16a",
+      "sourceNumber": null,
+      "word": "不可能〈な〉",
+      "reading": "ふかのうな",
+      "meanings": [
+        "impossible"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        248,
+        307
+      ],
+      "relatedIds": [
+        "sdce1c696677c",
+        "v0548"
+      ]
+    },
+    {
+      "id": "s9b0838fafb33",
+      "sourceNumber": null,
+      "word": "拭き掃除",
+      "reading": "ふきそうじ",
+      "meanings": [
+        "cleaning by wiping"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "sfd0d2fe84d26",
+        "v0339"
+      ]
+    },
+    {
+      "id": "sf31f843ba869",
+      "sourceNumber": null,
+      "word": "不況",
+      "reading": "ふきょう",
+      "meanings": [
+        "economic recession"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "sc0b55da80544",
+        "v1262"
+      ]
+    },
+    {
+      "id": "s5e39d3630157",
+      "sourceNumber": null,
+      "word": "含める",
+      "reading": "ふくめる",
+      "meanings": [
+        "to include"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0167"
+      ]
+    },
+    {
+      "id": "se57d498e9d0d",
+      "sourceNumber": null,
+      "word": "ふくらます",
+      "reading": "ふくらます",
+      "meanings": [
+        "to inflate",
+        "to expand"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0915"
+      ]
+    },
+    {
+      "id": "sc0b55da80544",
+      "sourceNumber": null,
+      "word": "不景気〈な〉",
+      "reading": "ふけいきな",
+      "meanings": [
+        "economic slump",
+        "business being poor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        248,
+        307
+      ],
+      "relatedIds": [
+        "sf31f843ba869",
+        "v1262"
+      ]
+    },
+    {
+      "id": "sc828a029ba99",
+      "sourceNumber": null,
+      "word": "不潔な",
+      "reading": "ふけつな",
+      "meanings": [
+        "unclean",
+        "unhygienic"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v1397"
+      ]
+    },
+    {
+      "id": "s82880d3438e1",
+      "sourceNumber": null,
+      "word": "不幸〈な〉",
+      "reading": "ふこうな",
+      "meanings": [
+        "misfortune",
+        "unhappy"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v1367"
+      ]
+    },
+    {
+      "id": "sc42008a148a6",
+      "sourceNumber": null,
+      "word": "不公平〈な〉",
+      "reading": "ふこうへいな",
+      "meanings": [
+        "unfair"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        248,
+        307
+      ],
+      "relatedIds": [
+        "s076aaa271639",
+        "v0654"
+      ]
+    },
+    {
+      "id": "s0cd22c571c73",
+      "sourceNumber": null,
+      "word": "負傷者",
+      "reading": "ふしょうしゃ",
+      "meanings": [
+        "injured person"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v1115"
+      ]
+    },
+    {
+      "id": "s31bd10447fca",
+      "sourceNumber": null,
+      "word": "婦人",
+      "reading": "ふじん",
+      "meanings": [
+        "woman",
+        "lady"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0750"
+      ]
+    },
+    {
+      "id": "s16d2a5db83d2",
+      "sourceNumber": null,
+      "word": "舞台",
+      "reading": "ぶたい",
+      "meanings": [
+        "stage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0831"
+      ]
+    },
+    {
+      "id": "s8ec30e972129",
+      "sourceNumber": null,
+      "word": "太り気味",
+      "reading": "ふとりぎみ",
+      "meanings": [
+        "slightly overweight"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "sac77c4d8fae5",
+        "sf8e93ab6f36c",
+        "v1103"
+      ]
+    },
+    {
+      "id": "s19c047818fe3",
+      "sourceNumber": null,
+      "word": "不燃ごみ",
+      "reading": "ふねんごみ",
+      "meanings": [
+        "nonburnable garbage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        307
+      ],
+      "relatedIds": [
+        "v0349"
+      ]
+    },
+    {
+      "id": "s9f6dfc871506",
+      "sourceNumber": null,
+      "word": "不平等〈な〉",
+      "reading": "ふびょうどうな",
+      "meanings": [
+        "unequal",
+        "inequality"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "s61d2ed739ab9",
+        "v1258"
+      ]
+    },
+    {
+      "id": "safc69332d1e9",
+      "sourceNumber": null,
+      "word": "不平不満",
+      "reading": "ふへいふまん",
+      "meanings": [
+        "complaints and dissatisfaction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0760"
+      ]
+    },
+    {
+      "id": "s6fe0ccc865f4",
+      "sourceNumber": null,
+      "word": "フライト",
+      "reading": "フライト",
+      "meanings": [
+        "flight"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v1026"
+      ]
+    },
+    {
+      "id": "s9b93dcc4c9c3",
+      "sourceNumber": null,
+      "word": "フリーダイヤル",
+      "reading": "フリーダイヤル",
+      "meanings": [
+        "toll-free telephone service"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0759"
+      ]
+    },
+    {
+      "id": "s9f2baa8f4f29",
+      "sourceNumber": null,
+      "word": "振り込む",
+      "reading": "ふりこむ",
+      "meanings": [
+        "to transfer money into an account"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0169"
+      ]
+    },
+    {
+      "id": "sd7123671d6cf",
+      "sourceNumber": null,
+      "word": "プリントアウト〈する〉",
+      "reading": "プリントアウトする",
+      "meanings": [
+        "printout",
+        "to print out"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0630"
+      ]
+    },
+    {
+      "id": "se35be0bbf70c",
+      "sourceNumber": null,
+      "word": "古雑誌",
+      "reading": "ふるざっし",
+      "meanings": [
+        "old magazines"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0352"
+      ]
+    },
+    {
+      "id": "s796e8c152833",
+      "sourceNumber": null,
+      "word": "フレンドリーな",
+      "reading": "フレンドリーな",
+      "meanings": [
+        "friendly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "s1df95c69d3f0",
+        "v1341"
+      ]
+    },
+    {
+      "id": "seafd38d64b31",
+      "sourceNumber": null,
+      "word": "プロジェクトチーム",
+      "reading": "プロジェクトチーム",
+      "meanings": [
+        "project team"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0708"
+      ]
+    },
+    {
+      "id": "sb4997bec8b21",
+      "sourceNumber": null,
+      "word": "プロセス",
+      "reading": "プロセス",
+      "meanings": [
+        "process"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0516"
+      ]
+    },
+    {
+      "id": "s335f8f46f53a",
+      "sourceNumber": null,
+      "word": "文明的な",
+      "reading": "ぶんめいてきな",
+      "meanings": [
+        "civilized"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0869"
+      ]
+    },
+    {
+      "id": "s6741a3f494bc",
+      "sourceNumber": null,
+      "word": "ペア",
+      "reading": "ペア",
+      "meanings": [
+        "pair"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0076"
+      ]
+    },
+    {
+      "id": "sdf8f97912945",
+      "sourceNumber": null,
+      "word": "ヘアケア",
+      "reading": "ヘアケア",
+      "meanings": [
+        "hair care"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "s73f1b5b2c4f1",
+        "v1143"
+      ]
+    },
+    {
+      "id": "sdd8c17ec76f6",
+      "sourceNumber": null,
+      "word": "閉会〈する〉",
+      "reading": "へいかいする",
+      "meanings": [
+        "closing a meeting or event"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "s809511c74cb2",
+        "v0789"
+      ]
+    },
+    {
+      "id": "s809511c74cb2",
+      "sourceNumber": null,
+      "word": "閉会式",
+      "reading": "へいかいしき",
+      "meanings": [
+        "closing ceremony"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "sdd8c17ec76f6",
+        "v0789"
+      ]
+    },
+    {
+      "id": "s85c48c1e2c3c",
+      "sourceNumber": null,
+      "word": "平均寿命",
+      "reading": "へいきんじゅみょう",
+      "meanings": [
+        "average life expectancy"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "s82d3130fa582",
+        "v1056"
+      ]
+    },
+    {
+      "id": "s6cfd7567baa4",
+      "sourceNumber": null,
+      "word": "ヘルパー",
+      "reading": "ヘルパー",
+      "meanings": [
+        "helper",
+        "care assistant"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0021"
+      ]
+    },
+    {
+      "id": "s39596ef3832d",
+      "sourceNumber": null,
+      "word": "勉強家",
+      "reading": "べんきょうか",
+      "meanings": [
+        "diligent student",
+        "studious person"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "se503c742cbd6",
+        "v0883"
+      ]
+    },
+    {
+      "id": "sc4caeecd2fa8",
+      "sourceNumber": null,
+      "word": "勉強不足",
+      "reading": "べんきょうぶそく",
+      "meanings": [
+        "insufficient study"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "s047348a32aec",
+        "sdce68161cf70",
+        "sec05f6102b91",
+        "v1085"
+      ]
+    },
+    {
+      "id": "s08dc349cc573",
+      "sourceNumber": null,
+      "word": "編集者",
+      "reading": "へんしゅうしゃ",
+      "meanings": [
+        "editor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v0602"
+      ]
+    },
+    {
+      "id": "sd4cfe0d759e7",
+      "sourceNumber": null,
+      "word": "放映〈する〉",
+      "reading": "ほうえいする",
+      "meanings": [
+        "broadcasting",
+        "to televise"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "se11aedd7f293",
+        "v1161"
+      ]
+    },
+    {
+      "id": "sd9bed61fe836",
+      "sourceNumber": null,
+      "word": "報道番組",
+      "reading": "ほうどうばんぐみ",
+      "meanings": [
+        "news program"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "v1286"
+      ]
+    },
+    {
+      "id": "s9fdcb078047b",
+      "sourceNumber": null,
+      "word": "防犯カメラ",
+      "reading": "ぼうはんカメラ",
+      "meanings": [
+        "security camera"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "se1a1f16d3ec2",
+        "v0155"
+      ]
+    },
+    {
+      "id": "se1a1f16d3ec2",
+      "sourceNumber": null,
+      "word": "防犯ベル",
+      "reading": "ぼうはんベル",
+      "meanings": [
+        "burglar alarm"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        308
+      ],
+      "relatedIds": [
+        "s9fdcb078047b",
+        "v0155"
+      ]
+    },
+    {
+      "id": "sd1435a137553",
+      "sourceNumber": null,
+      "word": "募金〈する〉",
+      "reading": "ぼきんする",
+      "meanings": [
+        "fundraising",
+        "to collect donations"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v1257"
+      ]
+    },
+    {
+      "id": "sd20a2a94eb21",
+      "sourceNumber": null,
+      "word": "誇る",
+      "reading": "ほこる",
+      "meanings": [
+        "to take pride in",
+        "to boast of"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v0441"
+      ]
+    },
+    {
+      "id": "sbdc876f7f6a0",
+      "sourceNumber": null,
+      "word": "ポジティブな",
+      "reading": "ポジティブな",
+      "meanings": [
+        "positive",
+        "optimistic"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "seddea2703a43",
+        "v1364"
+      ]
+    },
+    {
+      "id": "s8d14ba8c00ed",
+      "sourceNumber": null,
+      "word": "墓地",
+      "reading": "ぼち",
+      "meanings": [
+        "cemetery"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "sa5191aca11c0",
+        "v1005"
+      ]
+    },
+    {
+      "id": "s210e95195d76",
+      "sourceNumber": null,
+      "word": "ほどく",
+      "reading": "ほどく",
+      "meanings": [
+        "to untie",
+        "to unravel"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "s196125719f75",
+        "v0367"
+      ]
+    },
+    {
+      "id": "s47a44b4982e8",
+      "sourceNumber": null,
+      "word": "本名",
+      "reading": "ほんみょう",
+      "meanings": [
+        "real name"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v0862"
+      ]
+    },
+    {
+      "id": "s55bd630b22fe",
+      "sourceNumber": null,
+      "word": "ぼんやり〈する〉",
+      "reading": "ぼんやりする",
+      "meanings": [
+        "to be absent-minded",
+        "to be indistinct"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v1094"
+      ]
+    },
+    {
+      "id": "s620ed9cf13b1",
+      "sourceNumber": null,
+      "word": "マイナンバー",
+      "reading": "マイナンバー",
+      "meanings": [
+        "individual identification number in Japan"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v1276"
+      ]
+    },
+    {
+      "id": "s2b00776e2ad4",
+      "sourceNumber": null,
+      "word": "まける",
+      "reading": "まける",
+      "meanings": [
+        "to reduce a price",
+        "to give a discount"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v0213"
+      ]
+    },
+    {
+      "id": "s01295a309899",
+      "sourceNumber": null,
+      "word": "負ける",
+      "reading": "まける",
+      "meanings": [
+        "to lose",
+        "to be defeated"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v0786"
+      ]
+    },
+    {
+      "id": "s65353c6d07ec",
+      "sourceNumber": null,
+      "word": "マジシャン",
+      "reading": "マジシャン",
+      "meanings": [
+        "magician"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "s0012573d0fab",
+        "v0899"
+      ]
+    },
+    {
+      "id": "s0012573d0fab",
+      "sourceNumber": null,
+      "word": "マジック",
+      "reading": "マジック",
+      "meanings": [
+        "magic",
+        "conjuring"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "s65353c6d07ec",
+        "v0899"
+      ]
+    },
+    {
+      "id": "s192961446b14",
+      "sourceNumber": null,
+      "word": "マスコミュニケーション",
+      "reading": "マスコミュニケーション",
+      "meanings": [
+        "mass communication"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "sd06b5ab9cc28",
+        "v1283"
+      ]
+    },
+    {
+      "id": "sc8d65f565c85",
+      "sourceNumber": null,
+      "word": "マッサージ〈する〉",
+      "reading": "マッサージする",
+      "meanings": [
+        "massage",
+        "to massage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v1133"
+      ]
+    },
+    {
+      "id": "se5592fd0cdef",
+      "sourceNumber": null,
+      "word": "見かけ",
+      "reading": "みかけ",
+      "meanings": [
+        "outward appearance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "s7759441b304b",
+        "v0815"
+      ]
+    },
+    {
+      "id": "scca39644759c",
+      "sourceNumber": null,
+      "word": "味方",
+      "reading": "みかた",
+      "meanings": [
+        "ally",
+        "supporter"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v0796"
+      ]
+    },
+    {
+      "id": "s41f4566ccc47",
+      "sourceNumber": null,
+      "word": "見知らぬ町",
+      "reading": "みしらぬまち",
+      "meanings": [
+        "unfamiliar town"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v1179"
+      ]
+    },
+    {
+      "id": "sd2531d1a848a",
+      "sourceNumber": null,
+      "word": "乱す",
+      "reading": "みだす",
+      "meanings": [
+        "to disturb",
+        "to disrupt"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        309
+      ],
+      "relatedIds": [
+        "v0465"
+      ]
+    },
+    {
+      "id": "sffcde00eb9b6",
+      "sourceNumber": null,
+      "word": "見つめ合う",
+      "reading": "みつめあう",
+      "meanings": [
+        "to gaze at each other"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v0084"
+      ]
+    },
+    {
+      "id": "s8c062293b756",
+      "sourceNumber": null,
+      "word": "見習い",
+      "reading": "みならい",
+      "meanings": [
+        "apprentice",
+        "trainee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v0035"
+      ]
+    },
+    {
+      "id": "se1d9222fd0b4",
+      "sourceNumber": null,
+      "word": "身分",
+      "reading": "みぶん",
+      "meanings": [
+        "social status",
+        "position"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "s4f6fb0a77965",
+        "v0729"
+      ]
+    },
+    {
+      "id": "sef363f12d4f1",
+      "sourceNumber": null,
+      "word": "見回り",
+      "reading": "みまわり",
+      "meanings": [
+        "patrol",
+        "inspection round"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v0404"
+      ]
+    },
+    {
+      "id": "sa6a89e68a2d9",
+      "sourceNumber": null,
+      "word": "無意識〈な〉",
+      "reading": "むいしきな",
+      "meanings": [
+        "unconscious",
+        "unintentional"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        245,
+        310
+      ],
+      "relatedIds": [
+        "v1096"
+      ]
+    },
+    {
+      "id": "sf0718bc7185a",
+      "sourceNumber": null,
+      "word": "向き",
+      "reading": "むき",
+      "meanings": [
+        "suitability",
+        "direction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v1329"
+      ]
+    },
+    {
+      "id": "sffcc81a14ee4",
+      "sourceNumber": null,
+      "word": "無限大〈な〉",
+      "reading": "むげんだいな",
+      "meanings": [
+        "infinite",
+        "infinity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v1320"
+      ]
+    },
+    {
+      "id": "s8734183ae01c",
+      "sourceNumber": null,
+      "word": "結びつける",
+      "reading": "むすびつける",
+      "meanings": [
+        "to connect",
+        "to link together"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v0062"
+      ]
+    },
+    {
+      "id": "s196125719f75",
+      "sourceNumber": null,
+      "word": "結ぶ",
+      "reading": "むすぶ",
+      "meanings": [
+        "to tie",
+        "to bind"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "s210e95195d76",
+        "v0367"
+      ]
+    },
+    {
+      "id": "s9ce604e815a9",
+      "sourceNumber": null,
+      "word": "名作",
+      "reading": "めいさく",
+      "meanings": [
+        "masterpiece"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        32,
+        310
+      ],
+      "relatedIds": [
+        "v0859"
+      ]
+    },
+    {
+      "id": "sd83cab289255",
+      "sourceNumber": null,
+      "word": "名産",
+      "reading": "めいさん",
+      "meanings": [
+        "famous local product"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        32,
+        310
+      ],
+      "relatedIds": [
+        "sbebdd3c90b0a",
+        "v0224"
+      ]
+    },
+    {
+      "id": "s06f0c4cc3016",
+      "sourceNumber": null,
+      "word": "名所巡り",
+      "reading": "めいしょめぐり",
+      "meanings": [
+        "tour of famous sights"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v1020"
+      ]
+    },
+    {
+      "id": "s6ac4ad0c8256",
+      "sourceNumber": null,
+      "word": "迷惑行為",
+      "reading": "めいわくこうい",
+      "meanings": [
+        "nuisance behavior"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v0118"
+      ]
+    },
+    {
+      "id": "s4521ef28623f",
+      "sourceNumber": null,
+      "word": "目下",
+      "reading": "めした",
+      "meanings": [
+        "person of lower status"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        310
+      ],
+      "relatedIds": [
+        "v0730"
+      ]
+    },
+    {
+      "id": "s73249b78be16",
+      "sourceNumber": null,
+      "word": "免許証",
+      "reading": "めんきょしょう",
+      "meanings": [
+        "license document"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0468"
+      ]
+    },
+    {
+      "id": "sfa3cb5ac9d19",
+      "sourceNumber": null,
+      "word": "免税品",
+      "reading": "めんぜいひん",
+      "meanings": [
+        "duty-free goods"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v1039"
+      ]
+    },
+    {
+      "id": "sf83b222d72f1",
+      "sourceNumber": null,
+      "word": "目撃者",
+      "reading": "もくげきしゃ",
+      "meanings": [
+        "eyewitness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "s6fb1e5d2a7a8",
+        "v1206"
+      ]
+    },
+    {
+      "id": "s3e1b44d185e7",
+      "sourceNumber": null,
+      "word": "木造建築",
+      "reading": "もくぞうけんちく",
+      "meanings": [
+        "wooden building",
+        "timber construction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "s7581344c7c57",
+        "v0420"
+      ]
+    },
+    {
+      "id": "s372c251e3b24",
+      "sourceNumber": null,
+      "word": "目的地",
+      "reading": "もくてきち",
+      "meanings": [
+        "destination"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0452"
+      ]
+    },
+    {
+      "id": "sdb68ca096ec3",
+      "sourceNumber": null,
+      "word": "もしかしたら",
+      "reading": "もしかしたら",
+      "meanings": [
+        "perhaps",
+        "possibly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "sb7f0c97aff3e",
+        "se9af5efb37c1",
+        "v0087"
+      ]
+    },
+    {
+      "id": "sb7f0c97aff3e",
+      "sourceNumber": null,
+      "word": "もしかして",
+      "reading": "もしかして",
+      "meanings": [
+        "could it be",
+        "perhaps"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "sdb68ca096ec3",
+        "se9af5efb37c1",
+        "v0087"
+      ]
+    },
+    {
+      "id": "s283290b477f3",
+      "sourceNumber": null,
+      "word": "［お］もてなし",
+      "reading": "おもてなし",
+      "meanings": [
+        "hospitality"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0333"
+      ]
+    },
+    {
+      "id": "s12f59715b12b",
+      "sourceNumber": null,
+      "word": "もともと",
+      "reading": "もともと",
+      "meanings": [
+        "originally",
+        "from the beginning"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0336"
+      ]
+    },
+    {
+      "id": "s032989cb0399",
+      "sourceNumber": null,
+      "word": "物干しざお",
+      "reading": "ものほしざお",
+      "meanings": [
+        "laundry pole"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0296"
+      ]
+    },
+    {
+      "id": "sd428aab2e029",
+      "sourceNumber": null,
+      "word": "もめ事",
+      "reading": "もめごと",
+      "meanings": [
+        "dispute",
+        "trouble"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v1214"
+      ]
+    },
+    {
+      "id": "se9621b7aec70",
+      "sourceNumber": null,
+      "word": "もらす",
+      "reading": "もらす",
+      "meanings": [
+        "to leak",
+        "to let something escape"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0334"
+      ]
+    },
+    {
+      "id": "s41e6adb0b3fb",
+      "sourceNumber": null,
+      "word": "問題集",
+      "reading": "もんだいしゅう",
+      "meanings": [
+        "exercise book",
+        "collection of practice questions"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0528"
+      ]
+    },
+    {
+      "id": "s9f18612e3f75",
+      "sourceNumber": null,
+      "word": "問題用紙",
+      "reading": "もんだいようし",
+      "meanings": [
+        "question paper"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "s00edc4fca024",
+        "s1e169ec3d97f",
+        "v0560"
+      ]
+    },
+    {
+      "id": "s46027dcb885e",
+      "sourceNumber": null,
+      "word": "役員",
+      "reading": "やくいん",
+      "meanings": [
+        "company officer",
+        "board member"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0674"
+      ]
+    },
+    {
+      "id": "sf86411e5ffb0",
+      "sourceNumber": null,
+      "word": "薬品会社",
+      "reading": "やくひんがいしゃ",
+      "meanings": [
+        "pharmaceutical company"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v1127"
+      ]
+    },
+    {
+      "id": "sb95ef0df9e84",
+      "sourceNumber": null,
+      "word": "夜景",
+      "reading": "やけい",
+      "meanings": [
+        "night view"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v1040"
+      ]
+    },
+    {
+      "id": "s28ae76be6e72",
+      "sourceNumber": null,
+      "word": "安く済む",
+      "reading": "やすくすむ",
+      "meanings": [
+        "to cost little",
+        "to get by cheaply"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0173"
+      ]
+    },
+    {
+      "id": "sac77c4d8fae5",
+      "sourceNumber": null,
+      "word": "やせ気味",
+      "reading": "やせぎみ",
+      "meanings": [
+        "slightly underweight"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "s8ec30e972129",
+        "sf8e93ab6f36c",
+        "v1103"
+      ]
+    },
+    {
+      "id": "s8bad93de16a1",
+      "sourceNumber": null,
+      "word": "やつ",
+      "reading": "やつ",
+      "meanings": [
+        "that person",
+        "fellow"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "v0130"
+      ]
+    },
+    {
+      "id": "s75ec4758f61e",
+      "sourceNumber": null,
+      "word": "野党",
+      "reading": "やとう",
+      "meanings": [
+        "opposition party"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "s1b7c0198a73a",
+        "v1225"
+      ]
+    },
+    {
+      "id": "s401b64981d39",
+      "sourceNumber": null,
+      "word": "辞める",
+      "reading": "やめる",
+      "meanings": [
+        "to resign",
+        "to quit a job"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        311
+      ],
+      "relatedIds": [
+        "s80d911ade360",
+        "se2ee2b0e73dc",
+        "see2791460e4a",
+        "v0753"
+      ]
+    },
+    {
+      "id": "s92e6a8742f11",
+      "sourceNumber": null,
+      "word": "有休",
+      "reading": "ゆうきゅう",
+      "meanings": [
+        "paid leave"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v0681"
+      ]
+    },
+    {
+      "id": "s9fb3551a2b28",
+      "sourceNumber": null,
+      "word": "友人達",
+      "reading": "ゆうじんたち",
+      "meanings": [
+        "friends"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v0027"
+      ]
+    },
+    {
+      "id": "s871c31c07061",
+      "sourceNumber": null,
+      "word": "行方不明",
+      "reading": "ゆくえふめい",
+      "meanings": [
+        "missing",
+        "whereabouts unknown"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v1211"
+      ]
+    },
+    {
+      "id": "s5063cdcca631",
+      "sourceNumber": null,
+      "word": "豊かな",
+      "reading": "ゆたかな",
+      "meanings": [
+        "abundant",
+        "prosperous"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v1428"
+      ]
+    },
+    {
+      "id": "s3ccc8e591cc7",
+      "sourceNumber": null,
+      "word": "用心深い",
+      "reading": "ようじんぶかい",
+      "meanings": [
+        "cautious",
+        "wary"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v0309"
+      ]
+    },
+    {
+      "id": "s8975114e0f31",
+      "sourceNumber": null,
+      "word": "要するに",
+      "reading": "ようするに",
+      "meanings": [
+        "in short",
+        "to sum up"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "s5db9682ad80d",
+        "v1526"
+      ]
+    },
+    {
+      "id": "sc3b187c6f34b",
+      "sourceNumber": null,
+      "word": "要点",
+      "reading": "ようてん",
+      "meanings": [
+        "main point",
+        "key point"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v0603"
+      ]
+    },
+    {
+      "id": "sc4482d192afe",
+      "sourceNumber": null,
+      "word": "予期せぬ",
+      "reading": "よきせぬ",
+      "meanings": [
+        "unexpected",
+        "unforeseen"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v1215"
+      ]
+    },
+    {
+      "id": "s81555ece79fa",
+      "sourceNumber": null,
+      "word": "欲張る",
+      "reading": "よくばる",
+      "meanings": [
+        "to be greedy",
+        "to want too much"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v1343"
+      ]
+    },
+    {
+      "id": "s1df95c69d3f0",
+      "sourceNumber": null,
+      "word": "よそよそしい",
+      "reading": "よそよそしい",
+      "meanings": [
+        "distant",
+        "unfriendly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "s796e8c152833",
+        "v1341"
+      ]
+    },
+    {
+      "id": "s1b7c0198a73a",
+      "sourceNumber": null,
+      "word": "与党",
+      "reading": "よとう",
+      "meanings": [
+        "ruling party"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "s75ec4758f61e",
+        "v1225"
+      ]
+    },
+    {
+      "id": "s6e28480f4e49",
+      "sourceNumber": null,
+      "word": "夜更かし〈する〉",
+      "reading": "よふかしする",
+      "meanings": [
+        "staying up late"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v0536"
+      ]
+    },
+    {
+      "id": "sabcd2cee9843",
+      "sourceNumber": null,
+      "word": "予防注射〈する〉",
+      "reading": "よぼうちゅうしゃする",
+      "meanings": [
+        "vaccination",
+        "to give a preventive injection"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v1083"
+      ]
+    },
+    {
+      "id": "sab9ee088afcc",
+      "sourceNumber": null,
+      "word": "読み手",
+      "reading": "よみて",
+      "meanings": [
+        "reader"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "sda261e31af9f",
+        "sdfece0e0ced7",
+        "v0861"
+      ]
+    },
+    {
+      "id": "se7b81a331c2e",
+      "sourceNumber": null,
+      "word": "ランキング",
+      "reading": "ランキング",
+      "meanings": [
+        "ranking"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v0798"
+      ]
+    },
+    {
+      "id": "s9289fa041200",
+      "sourceNumber": null,
+      "word": "リストアップ〈する〉",
+      "reading": "リストアップする",
+      "meanings": [
+        "to make a list"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        313
+      ],
+      "relatedIds": [
+        "v0371"
+      ]
+    },
+    {
+      "id": "sa6c47c4511c0",
+      "sourceNumber": null,
+      "word": "リハビリテーション",
+      "reading": "リハビリテーション",
+      "meanings": [
+        "rehabilitation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "v1140"
+      ]
+    },
+    {
+      "id": "saecbe4cbd444",
+      "sourceNumber": null,
+      "word": "了解〈する〉",
+      "reading": "りょうかいする",
+      "meanings": [
+        "understanding",
+        "to acknowledge or agree"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "v1275"
+      ]
+    },
+    {
+      "id": "s0d03e09f20a8",
+      "sourceNumber": null,
+      "word": "離陸〈する〉",
+      "reading": "りりくする",
+      "meanings": [
+        "takeoff",
+        "to take off"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "s1e6d5af187f6",
+        "v1029"
+      ]
+    },
+    {
+      "id": "sda04c3c5dfbe",
+      "sourceNumber": null,
+      "word": "礼金",
+      "reading": "れいきん",
+      "meanings": [
+        "nonrefundable key money paid when renting"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "v0134"
+      ]
+    },
+    {
+      "id": "s4ccdf3675bc4",
+      "sourceNumber": null,
+      "word": "連絡手段",
+      "reading": "れんらくしゅだん",
+      "meanings": [
+        "means of communication"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "v0459"
+      ]
+    },
+    {
+      "id": "se36c45c106c9",
+      "sourceNumber": null,
+      "word": "労働者",
+      "reading": "ろうどうしゃ",
+      "meanings": [
+        "worker",
+        "laborer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "v0670"
+      ]
+    },
+    {
+      "id": "sc4815aa13419",
+      "sourceNumber": null,
+      "word": "ろくな（～ない）",
+      "reading": "ろくな",
+      "meanings": [
+        "decent",
+        "satisfactory, used with a negative"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "v0288"
+      ]
+    },
+    {
+      "id": "s99645078cba5",
+      "sourceNumber": null,
+      "word": "ロマンティスト",
+      "reading": "ロマンティスト",
+      "meanings": [
+        "romantic person"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "s2f81d2601069",
+        "v0864"
+      ]
+    },
+    {
+      "id": "s2f81d2601069",
+      "sourceNumber": null,
+      "word": "ロマンティックな",
+      "reading": "ロマンティックな",
+      "meanings": [
+        "romantic"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "s99645078cba5",
+        "v0864"
+      ]
+    },
+    {
+      "id": "sfa1301e737b5",
+      "sourceNumber": null,
+      "word": "我が国",
+      "reading": "わがくに",
+      "meanings": [
+        "our country"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "s3fccf7d49fb6",
+        "v0140"
+      ]
+    },
+    {
+      "id": "s3fccf7d49fb6",
+      "sourceNumber": null,
+      "word": "我が町",
+      "reading": "わがまち",
+      "meanings": [
+        "our town"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "sfa1301e737b5",
+        "v0140"
+      ]
+    },
+    {
+      "id": "s45665db3c28b",
+      "sourceNumber": null,
+      "word": "ワンパターン",
+      "reading": "ワンパターン",
+      "meanings": [
+        "repetitive",
+        "always following the same pattern"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        314
+      ],
+      "relatedIds": [
+        "v0555"
+      ]
+    },
+    {
+      "id": "s3eeb73d8bcb5",
+      "sourceNumber": null,
+      "word": "高学年",
+      "reading": "こうがくねん",
+      "meanings": [
+        "upper school grades"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        14
+      ]
+    },
+    {
+      "id": "sa5e40e62f5c4",
+      "sourceNumber": null,
+      "word": "高収入",
+      "reading": "こうしゅうにゅう",
+      "meanings": [
+        "high income"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        14
+      ]
+    },
+    {
+      "id": "s4fbe6bf6f691",
+      "sourceNumber": null,
+      "word": "高性能",
+      "reading": "こうせいのう",
+      "meanings": [
+        "high performance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        14
+      ]
+    },
+    {
+      "id": "s43145b7363f4",
+      "sourceNumber": null,
+      "word": "高気圧",
+      "reading": "こうきあつ",
+      "meanings": [
+        "high atmospheric pressure"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        14
+      ]
+    },
+    {
+      "id": "s7efcba0a396e",
+      "sourceNumber": null,
+      "word": "低予算",
+      "reading": "ていよさん",
+      "meanings": [
+        "low budget"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        21
+      ]
+    },
+    {
+      "id": "sc71c5dae8b32",
+      "sourceNumber": null,
+      "word": "低学年",
+      "reading": "ていがくねん",
+      "meanings": [
+        "lower school grades"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        21
+      ]
+    },
+    {
+      "id": "s70f7f895960d",
+      "sourceNumber": null,
+      "word": "低姿勢",
+      "reading": "ていしせい",
+      "meanings": [
+        "humble attitude",
+        "low profile"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        21
+      ]
+    },
+    {
+      "id": "sb61a05f92a9b",
+      "sourceNumber": null,
+      "word": "低次元",
+      "reading": "ていじげん",
+      "meanings": [
+        "low level",
+        "trivial standard"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        21
+      ]
+    },
+    {
+      "id": "s6e146572cdbe",
+      "sourceNumber": null,
+      "word": "低レベル",
+      "reading": "ていレベル",
+      "meanings": [
+        "low level"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        21
+      ]
+    },
+    {
+      "id": "s4974f9eef629",
+      "sourceNumber": null,
+      "word": "好印象",
+      "reading": "こういんしょう",
+      "meanings": [
+        "good impression"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "sd026490d2799",
+      "sourceNumber": null,
+      "word": "好条件",
+      "reading": "こうじょうけん",
+      "meanings": [
+        "favorable conditions"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s9f567d167609",
+      "sourceNumber": null,
+      "word": "好成績",
+      "reading": "こうせいせき",
+      "meanings": [
+        "good results",
+        "good grades"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "sfb22006da3e1",
+      "sourceNumber": null,
+      "word": "好景気",
+      "reading": "こうけいき",
+      "meanings": [
+        "booming economy"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s3e823d2efab6",
+      "sourceNumber": null,
+      "word": "好人物",
+      "reading": "こうじんぶつ",
+      "meanings": [
+        "good-natured person"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s1ed799b76224",
+      "sourceNumber": null,
+      "word": "好都合",
+      "reading": "こうつごう",
+      "meanings": [
+        "convenient",
+        "favorable circumstances"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s0e9c5ab4da78",
+      "sourceNumber": null,
+      "word": "悪条件",
+      "reading": "あくじょうけん",
+      "meanings": [
+        "unfavorable conditions"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "sb9286cd647fe",
+      "sourceNumber": null,
+      "word": "悪趣味",
+      "reading": "あくしゅみ",
+      "meanings": [
+        "bad taste"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s096237faa710",
+      "sourceNumber": null,
+      "word": "悪影響",
+      "reading": "あくえいきょう",
+      "meanings": [
+        "bad influence"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "se62eff031dc7",
+      "sourceNumber": null,
+      "word": "悪天候",
+      "reading": "あくてんこう",
+      "meanings": [
+        "bad weather"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s3c1c486d6191",
+      "sourceNumber": null,
+      "word": "悪習慣",
+      "reading": "あくしゅうかん",
+      "meanings": [
+        "bad habit"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "sca303d0b6a18",
+      "sourceNumber": null,
+      "word": "悪循環",
+      "reading": "あくじゅんかん",
+      "meanings": [
+        "vicious cycle"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s849af78a5884",
+      "sourceNumber": null,
+      "word": "悪知恵",
+      "reading": "わるぢえ",
+      "meanings": [
+        "craftiness",
+        "cunning ideas"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s6be54790c901",
+      "sourceNumber": null,
+      "word": "悪酔い",
+      "reading": "わるよい",
+      "meanings": [
+        "feeling sick from drinking"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s446be42c9d5b",
+      "sourceNumber": null,
+      "word": "悪ふざけ",
+      "reading": "わるふざけ",
+      "meanings": [
+        "mischievous prank"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        26
+      ]
+    },
+    {
+      "id": "s622c88d435b6",
+      "sourceNumber": null,
+      "word": "名案",
+      "reading": "めいあん",
+      "meanings": [
+        "good idea"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "sb6e3d2ca0f05",
+      "sourceNumber": null,
+      "word": "名画",
+      "reading": "めいが",
+      "meanings": [
+        "masterpiece painting"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "s94991b8c87a1",
+      "sourceNumber": null,
+      "word": "名曲",
+      "reading": "めいきょく",
+      "meanings": [
+        "famous song",
+        "fine musical composition"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "sf1ea257bbabd",
+      "sourceNumber": null,
+      "word": "名医",
+      "reading": "めいい",
+      "meanings": [
+        "excellent doctor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "s728b38975f0b",
+      "sourceNumber": null,
+      "word": "名文",
+      "reading": "めいぶん",
+      "meanings": [
+        "fine prose"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "s0e7f0cc2f5a0",
+      "sourceNumber": null,
+      "word": "名著",
+      "reading": "めいちょ",
+      "meanings": [
+        "great book"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "se4298f1c407b",
+      "sourceNumber": null,
+      "word": "名声",
+      "reading": "めいせい",
+      "meanings": [
+        "fame",
+        "renown"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "s6c4139a2f94b",
+      "sourceNumber": null,
+      "word": "名場面",
+      "reading": "めいばめん",
+      "meanings": [
+        "famous scene"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "s6cb080ee161d",
+      "sourceNumber": null,
+      "word": "名女優",
+      "reading": "めいじょゆう",
+      "meanings": [
+        "great actress"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "人と人との関係",
+      "pdfPages": [
+        32
+      ]
+    },
+    {
+      "id": "sfd126a66db26",
+      "sourceNumber": null,
+      "word": "教育費",
+      "reading": "きょういくひ",
+      "meanings": [
+        "education expenses"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s8e7c414159fd",
+      "sourceNumber": null,
+      "word": "学費",
+      "reading": "がくひ",
+      "meanings": [
+        "tuition",
+        "school expenses"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s90a439fbd41a",
+      "sourceNumber": null,
+      "word": "会費",
+      "reading": "かいひ",
+      "meanings": [
+        "membership fee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s7b96c26b45e8",
+      "sourceNumber": null,
+      "word": "食費",
+      "reading": "しょくひ",
+      "meanings": [
+        "food expenses"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s85d684cf9eb5",
+      "sourceNumber": null,
+      "word": "交際費",
+      "reading": "こうさいひ",
+      "meanings": [
+        "social and entertainment expenses"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s0d5367a5fe5f",
+      "sourceNumber": null,
+      "word": "住居費",
+      "reading": "じゅうきょひ",
+      "meanings": [
+        "housing expenses"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "scc0c0182b59f",
+      "sourceNumber": null,
+      "word": "光熱費",
+      "reading": "こうねつひ",
+      "meanings": [
+        "cost of heating and electricity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s173050b5a2de",
+      "sourceNumber": null,
+      "word": "生活費",
+      "reading": "せいかつひ",
+      "meanings": [
+        "living expenses"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s4b17a341e11c",
+      "sourceNumber": null,
+      "word": "人件費",
+      "reading": "じんけんひ",
+      "meanings": [
+        "labor costs"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "scdcfcf6312c7",
+      "sourceNumber": null,
+      "word": "医療費",
+      "reading": "いりょうひ",
+      "meanings": [
+        "medical expenses"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        42
+      ]
+    },
+    {
+      "id": "s2e041197c958",
+      "sourceNumber": null,
+      "word": "電話代",
+      "reading": "でんわだい",
+      "meanings": [
+        "telephone bill"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "s007b6896c22a",
+      "sourceNumber": null,
+      "word": "部屋代",
+      "reading": "へやだい",
+      "meanings": [
+        "room rent"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "s8612dd649600",
+      "sourceNumber": null,
+      "word": "電気代",
+      "reading": "でんきだい",
+      "meanings": [
+        "electricity bill"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "s2bd8a4baca07",
+      "sourceNumber": null,
+      "word": "ガス代",
+      "reading": "ガスだい",
+      "meanings": [
+        "gas bill"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "sf6e121454617",
+      "sourceNumber": null,
+      "word": "バイト代",
+      "reading": "バイトだい",
+      "meanings": [
+        "pay from a part-time job"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "s2b6a7be38347",
+      "sourceNumber": null,
+      "word": "バス代",
+      "reading": "バスだい",
+      "meanings": [
+        "bus fare"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "s921a3a90ebeb",
+      "sourceNumber": null,
+      "word": "電車代",
+      "reading": "でんしゃだい",
+      "meanings": [
+        "train fare"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "s62f0da03d8ab",
+      "sourceNumber": null,
+      "word": "食事代",
+      "reading": "しょくじだい",
+      "meanings": [
+        "cost of a meal"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "s37fdee14e075",
+      "sourceNumber": null,
+      "word": "品代",
+      "reading": "しなだい",
+      "meanings": [
+        "price of an article"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        47
+      ]
+    },
+    {
+      "id": "sea2536b34122",
+      "sourceNumber": null,
+      "word": "使用料",
+      "reading": "しようりょう",
+      "meanings": [
+        "usage fee",
+        "rental fee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "s8e6791377f9f",
+      "sourceNumber": null,
+      "word": "保険料",
+      "reading": "ほけんりょう",
+      "meanings": [
+        "insurance premium"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "s3050c10e6d16",
+      "sourceNumber": null,
+      "word": "授業料",
+      "reading": "じゅぎょうりょう",
+      "meanings": [
+        "tuition fee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "s4fbe927da2e4",
+      "sourceNumber": null,
+      "word": "サービス料",
+      "reading": "サービスりょう",
+      "meanings": [
+        "service charge"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "sfc0596566668",
+      "sourceNumber": null,
+      "word": "送料",
+      "reading": "そうりょう",
+      "meanings": [
+        "shipping fee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "sb2a6255ce5c0",
+      "sourceNumber": null,
+      "word": "入場料",
+      "reading": "にゅうじょうりょう",
+      "meanings": [
+        "admission fee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "s45d7a37ed854",
+      "sourceNumber": null,
+      "word": "レンタル料",
+      "reading": "レンタルりょう",
+      "meanings": [
+        "rental fee"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "s09672c8ded08",
+      "sourceNumber": null,
+      "word": "家賃",
+      "reading": "やちん",
+      "meanings": [
+        "house rent"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "sc770ff2ab459",
+      "sourceNumber": null,
+      "word": "電車賃",
+      "reading": "でんしゃちん",
+      "meanings": [
+        "train fare"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "暮らし",
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "id": "s9d37e309e436",
+      "sourceNumber": null,
+      "word": "家庭用",
+      "reading": "かていよう",
+      "meanings": [
+        "for family use"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "sd4eb54de8800",
+      "sourceNumber": null,
+      "word": "自宅用",
+      "reading": "じたくよう",
+      "meanings": [
+        "for home use"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "s16f1f0f1696e",
+      "sourceNumber": null,
+      "word": "外出用",
+      "reading": "がいしゅつよう",
+      "meanings": [
+        "for use when going out"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "sf4b74cc97f61",
+      "sourceNumber": null,
+      "word": "婦人用",
+      "reading": "ふじんよう",
+      "meanings": [
+        "for ladies"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "sae7ba660af8e",
+      "sourceNumber": null,
+      "word": "女性用",
+      "reading": "じょせいよう",
+      "meanings": [
+        "for women"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "sbebe6824ad65",
+      "sourceNumber": null,
+      "word": "男性用",
+      "reading": "だんせいよう",
+      "meanings": [
+        "for men"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "s22f65eb066b2",
+      "sourceNumber": null,
+      "word": "大人用",
+      "reading": "おとなよう",
+      "meanings": [
+        "for adults"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "s791c316b39a7",
+      "sourceNumber": null,
+      "word": "子供用",
+      "reading": "こどもよう",
+      "meanings": [
+        "for children"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "s6c4ed3ce3c05",
+      "sourceNumber": null,
+      "word": "公用",
+      "reading": "こうよう",
+      "meanings": [
+        "official use"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "s673f2ac0ff2d",
+      "sourceNumber": null,
+      "word": "私用",
+      "reading": "しよう",
+      "meanings": [
+        "private use"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        72
+      ]
+    },
+    {
+      "id": "se0b9c07f11bf",
+      "sourceNumber": null,
+      "word": "子供向き",
+      "reading": "こどもむき",
+      "meanings": [
+        "suitable for children"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        77
+      ]
+    },
+    {
+      "id": "s99b86a76f42d",
+      "sourceNumber": null,
+      "word": "高齢者向き",
+      "reading": "こうれいしゃむき",
+      "meanings": [
+        "suitable for the elderly"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        77
+      ]
+    },
+    {
+      "id": "s5a1c6a4e3f71",
+      "sourceNumber": null,
+      "word": "老人向き",
+      "reading": "ろうじんむき",
+      "meanings": [
+        "suitable for elderly people"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        77
+      ]
+    },
+    {
+      "id": "sc5acd403b1e9",
+      "sourceNumber": null,
+      "word": "独身向き",
+      "reading": "どくしんむき",
+      "meanings": [
+        "suitable for single people"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        77
+      ]
+    },
+    {
+      "id": "s5c22288a68b2",
+      "sourceNumber": null,
+      "word": "単身者向き",
+      "reading": "たんしんしゃむき",
+      "meanings": [
+        "suitable for people living alone"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        77
+      ]
+    },
+    {
+      "id": "sc4eec5b5b96d",
+      "sourceNumber": null,
+      "word": "子供向け",
+      "reading": "こどもむけ",
+      "meanings": [
+        "intended for children"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "s27c73342b214",
+      "sourceNumber": null,
+      "word": "若者向け",
+      "reading": "わかものむけ",
+      "meanings": [
+        "intended for young people"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "sf3340db2282b",
+      "sourceNumber": null,
+      "word": "学生向け",
+      "reading": "がくせいむけ",
+      "meanings": [
+        "intended for students"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "sc3da6023a06a",
+      "sourceNumber": null,
+      "word": "女性向け",
+      "reading": "じょせいむけ",
+      "meanings": [
+        "intended for women"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "s2e85d1e1320b",
+      "sourceNumber": null,
+      "word": "男性向け",
+      "reading": "だんせいむけ",
+      "meanings": [
+        "intended for men"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "sf673cf43aef2",
+      "sourceNumber": null,
+      "word": "主婦向け",
+      "reading": "しゅふむけ",
+      "meanings": [
+        "intended for homemakers"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "sc13fac7a9d5f",
+      "sourceNumber": null,
+      "word": "ＯＬ向け",
+      "reading": "オーエルむけ",
+      "meanings": [
+        "intended for women office workers"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "sbf357f7e3c1c",
+      "sourceNumber": null,
+      "word": "国内向け",
+      "reading": "こくないむけ",
+      "meanings": [
+        "intended for the domestic market"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "s34959545ac67",
+      "sourceNumber": null,
+      "word": "外国人向け",
+      "reading": "がいこくじんむけ",
+      "meanings": [
+        "intended for foreigners"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "scdb6b4082558",
+      "sourceNumber": null,
+      "word": "海外向け",
+      "reading": "かいがいむけ",
+      "meanings": [
+        "intended for overseas markets"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "家で",
+      "pdfPages": [
+        79
+      ]
+    },
+    {
+      "id": "s573c1c9f5b8f",
+      "sourceNumber": null,
+      "word": "新学期",
+      "reading": "しんがっき",
+      "meanings": [
+        "new school term"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "s01ae351ce914",
+      "sourceNumber": null,
+      "word": "新入学",
+      "reading": "しんにゅうがく",
+      "meanings": [
+        "entry into a new school"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "s6c49363d9e40",
+      "sourceNumber": null,
+      "word": "新体制",
+      "reading": "しんたいせい",
+      "meanings": [
+        "new system",
+        "new organizational structure"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "s2aa78b9deb19",
+      "sourceNumber": null,
+      "word": "新記録",
+      "reading": "しんきろく",
+      "meanings": [
+        "new record"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "s33d3284f0372",
+      "sourceNumber": null,
+      "word": "新世界",
+      "reading": "しんせかい",
+      "meanings": [
+        "new world"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "s4632d705e0bd",
+      "sourceNumber": null,
+      "word": "新体操",
+      "reading": "しんたいそう",
+      "meanings": [
+        "rhythmic gymnastics"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "sd138cd7eab64",
+      "sourceNumber": null,
+      "word": "新天地",
+      "reading": "しんてんち",
+      "meanings": [
+        "new place to begin a life or activity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "s31cc2341645b",
+      "sourceNumber": null,
+      "word": "新生児",
+      "reading": "しんせいじ",
+      "meanings": [
+        "newborn baby"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        88
+      ]
+    },
+    {
+      "id": "s3e4b3acc82cb",
+      "sourceNumber": null,
+      "word": "再利用",
+      "reading": "さいりよう",
+      "meanings": [
+        "reuse"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "se55331caa0e9",
+      "sourceNumber": null,
+      "word": "再開発",
+      "reading": "さいかいはつ",
+      "meanings": [
+        "redevelopment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "sff0f2c942e9d",
+      "sourceNumber": null,
+      "word": "再発見",
+      "reading": "さいはっけん",
+      "meanings": [
+        "rediscovery"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "s2d6ec4004b26",
+      "sourceNumber": null,
+      "word": "再試験",
+      "reading": "さいしけん",
+      "meanings": [
+        "reexamination"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "sab43b0907aab",
+      "sourceNumber": null,
+      "word": "再検討",
+      "reading": "さいけんとう",
+      "meanings": [
+        "reconsideration"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "s14ee35694a24",
+      "sourceNumber": null,
+      "word": "再認識",
+      "reading": "さいにんしき",
+      "meanings": [
+        "renewed recognition"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "s139fdd0fb738",
+      "sourceNumber": null,
+      "word": "再出発",
+      "reading": "さいしゅっぱつ",
+      "meanings": [
+        "fresh start"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "sa31de7c6f91a",
+      "sourceNumber": null,
+      "word": "再放送",
+      "reading": "さいほうそう",
+      "meanings": [
+        "rebroadcast",
+        "rerun"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "s7416fa725fb7",
+      "sourceNumber": null,
+      "word": "再生産",
+      "reading": "さいせいさん",
+      "meanings": [
+        "reproduction",
+        "producing again"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        92
+      ]
+    },
+    {
+      "id": "s5fd863f267fb",
+      "sourceNumber": null,
+      "word": "人生観",
+      "reading": "じんせいかん",
+      "meanings": [
+        "view of life"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        112
+      ]
+    },
+    {
+      "id": "s3b79ce746e41",
+      "sourceNumber": null,
+      "word": "先入観",
+      "reading": "せんにゅうかん",
+      "meanings": [
+        "preconception",
+        "prejudice"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        112
+      ]
+    },
+    {
+      "id": "s38fbea9fa176",
+      "sourceNumber": null,
+      "word": "世界観",
+      "reading": "せかいかん",
+      "meanings": [
+        "worldview"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        112
+      ]
+    },
+    {
+      "id": "s6bd186391735",
+      "sourceNumber": null,
+      "word": "結婚観",
+      "reading": "けっこんかん",
+      "meanings": [
+        "view of marriage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        112
+      ]
+    },
+    {
+      "id": "s96392e2bb3e4",
+      "sourceNumber": null,
+      "word": "職業観",
+      "reading": "しょくぎょうかん",
+      "meanings": [
+        "view of work"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        112
+      ]
+    },
+    {
+      "id": "s45fd27d63c75",
+      "sourceNumber": null,
+      "word": "好奇心",
+      "reading": "こうきしん",
+      "meanings": [
+        "curiosity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        119
+      ]
+    },
+    {
+      "id": "s55a3cafbcdff",
+      "sourceNumber": null,
+      "word": "親切心",
+      "reading": "しんせつしん",
+      "meanings": [
+        "kindness",
+        "desire to help"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        119
+      ]
+    },
+    {
+      "id": "s95dcb5adc589",
+      "sourceNumber": null,
+      "word": "恐怖心",
+      "reading": "きょうふしん",
+      "meanings": [
+        "fear"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        119
+      ]
+    },
+    {
+      "id": "s542b9c61669e",
+      "sourceNumber": null,
+      "word": "対抗心",
+      "reading": "たいこうしん",
+      "meanings": [
+        "sense of rivalry"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        119
+      ]
+    },
+    {
+      "id": "s68bd57909795",
+      "sourceNumber": null,
+      "word": "反抗心",
+      "reading": "はんこうしん",
+      "meanings": [
+        "defiance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        119
+      ]
+    },
+    {
+      "id": "s51f9a84b94c2",
+      "sourceNumber": null,
+      "word": "探究心",
+      "reading": "たんきゅうしん",
+      "meanings": [
+        "inquisitive mind"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        119
+      ]
+    },
+    {
+      "id": "sdab856504b69",
+      "sourceNumber": null,
+      "word": "作家",
+      "reading": "さっか",
+      "meanings": [
+        "author"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s06ef5abac1b7",
+      "sourceNumber": null,
+      "word": "画家",
+      "reading": "がか",
+      "meanings": [
+        "painter"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s79e977419232",
+      "sourceNumber": null,
+      "word": "作曲家",
+      "reading": "さっきょくか",
+      "meanings": [
+        "composer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s2a33cf1e7c21",
+      "sourceNumber": null,
+      "word": "漫画家",
+      "reading": "まんがか",
+      "meanings": [
+        "manga artist",
+        "cartoonist"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "sa9f15b25835f",
+      "sourceNumber": null,
+      "word": "医者",
+      "reading": "いしゃ",
+      "meanings": [
+        "doctor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s5474c5dcd3d0",
+      "sourceNumber": null,
+      "word": "記者",
+      "reading": "きしゃ",
+      "meanings": [
+        "reporter"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s20ac93cf4617",
+      "sourceNumber": null,
+      "word": "科学者",
+      "reading": "かがくしゃ",
+      "meanings": [
+        "scientist"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s230cc1d6c852",
+      "sourceNumber": null,
+      "word": "学者",
+      "reading": "がくしゃ",
+      "meanings": [
+        "scholar"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s90ed09e0f1d3",
+      "sourceNumber": null,
+      "word": "学界",
+      "reading": "がっかい",
+      "meanings": [
+        "academic world"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s8b78002a493f",
+      "sourceNumber": null,
+      "word": "政界",
+      "reading": "せいかい",
+      "meanings": [
+        "world of politics"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "se556d561cd36",
+      "sourceNumber": null,
+      "word": "財界",
+      "reading": "ざいかい",
+      "meanings": [
+        "financial world"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s3d418cfbdf5e",
+      "sourceNumber": null,
+      "word": "芸能界",
+      "reading": "げいのうかい",
+      "meanings": [
+        "entertainment world"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s2eb6d9aa964b",
+      "sourceNumber": null,
+      "word": "医学界",
+      "reading": "いがくかい",
+      "meanings": [
+        "medical world"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "s3bdfd3c1cecf",
+      "sourceNumber": null,
+      "word": "業界",
+      "reading": "ぎょうかい",
+      "meanings": [
+        "industry",
+        "business world"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        139
+      ]
+    },
+    {
+      "id": "sdf194452d161",
+      "sourceNumber": null,
+      "word": "教師",
+      "reading": "きょうし",
+      "meanings": [
+        "teacher"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "sf729a16d6a4d",
+      "sourceNumber": null,
+      "word": "技師",
+      "reading": "ぎし",
+      "meanings": [
+        "technician",
+        "engineer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "s6652975a61c9",
+      "sourceNumber": null,
+      "word": "美容師",
+      "reading": "びようし",
+      "meanings": [
+        "hairdresser"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "sbb2fda319cd8",
+      "sourceNumber": null,
+      "word": "看護師",
+      "reading": "かんごし",
+      "meanings": [
+        "nurse"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "s7f1ce765dacc",
+      "sourceNumber": null,
+      "word": "調理師",
+      "reading": "ちょうりし",
+      "meanings": [
+        "cook",
+        "chef"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "se515bb1781ef",
+      "sourceNumber": null,
+      "word": "弁護士",
+      "reading": "べんごし",
+      "meanings": [
+        "lawyer"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "s3711b7aca1e8",
+      "sourceNumber": null,
+      "word": "保育士",
+      "reading": "ほいくし",
+      "meanings": [
+        "nursery school teacher",
+        "childcare worker"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "sb3df946f3674",
+      "sourceNumber": null,
+      "word": "学士",
+      "reading": "がくし",
+      "meanings": [
+        "bachelor's degree holder"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "s40a6d936c8b9",
+      "sourceNumber": null,
+      "word": "修士",
+      "reading": "しゅうし",
+      "meanings": [
+        "master's degree holder"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "s76be2ede8610",
+      "sourceNumber": null,
+      "word": "博士",
+      "reading": "はくし",
+      "meanings": [
+        "doctoral degree holder"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "s017b913d7ce2",
+      "sourceNumber": null,
+      "word": "宇宙飛行士",
+      "reading": "うちゅうひこうし",
+      "meanings": [
+        "astronaut"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "会社で",
+      "pdfPages": [
+        144
+      ]
+    },
+    {
+      "id": "s427560d68a06",
+      "sourceNumber": null,
+      "word": "大地震",
+      "reading": "おおじしん",
+      "meanings": [
+        "major earthquake"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s085dae6b64f4",
+      "sourceNumber": null,
+      "word": "大急ぎ",
+      "reading": "おおいそぎ",
+      "meanings": [
+        "in a great hurry"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s022abdbec0f9",
+      "sourceNumber": null,
+      "word": "大仕事",
+      "reading": "おおしごと",
+      "meanings": [
+        "major task"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s81e4f1633e41",
+      "sourceNumber": null,
+      "word": "大騒ぎ",
+      "reading": "おおさわぎ",
+      "meanings": [
+        "uproar",
+        "great commotion"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s0e5fd1061321",
+      "sourceNumber": null,
+      "word": "大まじめ",
+      "reading": "おおまじめ",
+      "meanings": [
+        "dead serious"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "sad37f92db5b0",
+      "sourceNumber": null,
+      "word": "大掃除",
+      "reading": "おおそうじ",
+      "meanings": [
+        "thorough cleaning"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s66d33be36f9d",
+      "sourceNumber": null,
+      "word": "大喜び",
+      "reading": "おおよろこび",
+      "meanings": [
+        "great joy"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s7ca7ca2a7987",
+      "sourceNumber": null,
+      "word": "大震災",
+      "reading": "だいしんさい",
+      "meanings": [
+        "major earthquake disaster"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s3cebd9aff88c",
+      "sourceNumber": null,
+      "word": "大事件",
+      "reading": "だいじけん",
+      "meanings": [
+        "major incident"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s138c657f47d9",
+      "sourceNumber": null,
+      "word": "大問題",
+      "reading": "だいもんだい",
+      "meanings": [
+        "major problem"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "s71dafa834622",
+      "sourceNumber": null,
+      "word": "大好評",
+      "reading": "だいこうひょう",
+      "meanings": [
+        "highly favorable reception"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "seea6952a69ff",
+      "sourceNumber": null,
+      "word": "大人気",
+      "reading": "だいにんき",
+      "meanings": [
+        "great popularity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "sfe186e0c01f0",
+      "sourceNumber": null,
+      "word": "大評判",
+      "reading": "だいひょうばん",
+      "meanings": [
+        "great reputation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "sa3d4c0a1d0de",
+      "sourceNumber": null,
+      "word": "大恋愛",
+      "reading": "だいれんあい",
+      "meanings": [
+        "passionate love"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        154
+      ]
+    },
+    {
+      "id": "sc5d305e0be9c",
+      "sourceNumber": null,
+      "word": "超満員",
+      "reading": "ちょうまんいん",
+      "meanings": [
+        "extremely overcrowded"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s016a3650fef9",
+      "sourceNumber": null,
+      "word": "超能力",
+      "reading": "ちょうのうりょく",
+      "meanings": [
+        "supernatural power"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s6252cac31df9",
+      "sourceNumber": null,
+      "word": "超特急",
+      "reading": "ちょうとっきゅう",
+      "meanings": [
+        "superexpress train"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s9d48b772b83f",
+      "sourceNumber": null,
+      "word": "超音波",
+      "reading": "ちょうおんぱ",
+      "meanings": [
+        "ultrasound"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s89adb777088e",
+      "sourceNumber": null,
+      "word": "超音速",
+      "reading": "ちょうおんそく",
+      "meanings": [
+        "supersonic speed"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s3c6b596f9a58",
+      "sourceNumber": null,
+      "word": "超高層",
+      "reading": "ちょうこうそう",
+      "meanings": [
+        "high-rise",
+        "very tall building"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s2a7fe496ec17",
+      "sourceNumber": null,
+      "word": "超自然",
+      "reading": "ちょうしぜん",
+      "meanings": [
+        "supernatural"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "se2cd2adf1f82",
+      "sourceNumber": null,
+      "word": "最高級",
+      "reading": "さいこうきゅう",
+      "meanings": [
+        "highest grade"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s8ea7b2d77f22",
+      "sourceNumber": null,
+      "word": "最上級",
+      "reading": "さいじょうきゅう",
+      "meanings": [
+        "top class",
+        "highest degree"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s079d0c9fd60d",
+      "sourceNumber": null,
+      "word": "最高潮",
+      "reading": "さいこうちょう",
+      "meanings": [
+        "peak",
+        "climax"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s9a290eeddebf",
+      "sourceNumber": null,
+      "word": "最年長",
+      "reading": "さいねんちょう",
+      "meanings": [
+        "eldest"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s8157f8e42345",
+      "sourceNumber": null,
+      "word": "最年少",
+      "reading": "さいねんしょう",
+      "meanings": [
+        "youngest"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s6952bbc436db",
+      "sourceNumber": null,
+      "word": "最優秀",
+      "reading": "さいゆうしゅう",
+      "meanings": [
+        "most outstanding"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s422e2f663674",
+      "sourceNumber": null,
+      "word": "最大級",
+      "reading": "さいだいきゅう",
+      "meanings": [
+        "largest class"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "sec6e407435c8",
+      "sourceNumber": null,
+      "word": "最小限",
+      "reading": "さいしょうげん",
+      "meanings": [
+        "minimum"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "お気に入り",
+      "pdfPages": [
+        163
+      ]
+    },
+    {
+      "id": "s7b7086e1caa4",
+      "sourceNumber": null,
+      "word": "書きやすい",
+      "reading": "かきやすい",
+      "meanings": [
+        "easy to write"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "s246b243a60b5",
+      "sourceNumber": null,
+      "word": "見やすい",
+      "reading": "みやすい",
+      "meanings": [
+        "easy to see"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "sc7eae7136d02",
+      "sourceNumber": null,
+      "word": "話しやすい",
+      "reading": "はなしやすい",
+      "meanings": [
+        "easy to speak"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "sb9297a6eb955",
+      "sourceNumber": null,
+      "word": "食べやすい",
+      "reading": "たべやすい",
+      "meanings": [
+        "easy to eat"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "s9d938b9a2f58",
+      "sourceNumber": null,
+      "word": "飲みやすい",
+      "reading": "のみやすい",
+      "meanings": [
+        "easy to drink"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "s34eedf8052dc",
+      "sourceNumber": null,
+      "word": "わかりやすい",
+      "reading": "わかりやすい",
+      "meanings": [
+        "easy to understand"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "s39d501d9a46f",
+      "sourceNumber": null,
+      "word": "相談しやすい",
+      "reading": "そうだんしやすい",
+      "meanings": [
+        "easy to consult"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "s43342d838f52",
+      "sourceNumber": null,
+      "word": "汚れやすい",
+      "reading": "よごれやすい",
+      "meanings": [
+        "easily soiled"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "sb2b54bf4c995",
+      "sourceNumber": null,
+      "word": "切れやすい",
+      "reading": "きれやすい",
+      "meanings": [
+        "easily cut or broken"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "s830dbff3b93a",
+      "sourceNumber": null,
+      "word": "変わりやすい",
+      "reading": "かわりやすい",
+      "meanings": [
+        "changeable",
+        "easily changed"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "sb01fae91d194",
+      "sourceNumber": null,
+      "word": "間違えやすい",
+      "reading": "まちがえやすい",
+      "meanings": [
+        "easy to mistake"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        176
+      ]
+    },
+    {
+      "id": "s0e23d2b51a78",
+      "sourceNumber": null,
+      "word": "今世紀",
+      "reading": "こんせいき",
+      "meanings": [
+        "this century"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "s6215d5c01185",
+      "sourceNumber": null,
+      "word": "今年度",
+      "reading": "こんねんど",
+      "meanings": [
+        "this fiscal year"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "s3f5d4c7e1b39",
+      "sourceNumber": null,
+      "word": "今学期",
+      "reading": "こんがっき",
+      "meanings": [
+        "this school term"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "se6a45f585d3d",
+      "sourceNumber": null,
+      "word": "今大会",
+      "reading": "こんたいかい",
+      "meanings": [
+        "this tournament"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "s0559c589e123",
+      "sourceNumber": null,
+      "word": "現時点",
+      "reading": "げんじてん",
+      "meanings": [
+        "at this point in time"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "sc2a1cf4fef6e",
+      "sourceNumber": null,
+      "word": "現段階",
+      "reading": "げんだんかい",
+      "meanings": [
+        "at this stage"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "se52f54e8eddf",
+      "sourceNumber": null,
+      "word": "現住所",
+      "reading": "げんじゅうしょ",
+      "meanings": [
+        "current address"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "sf7943ab902b6",
+      "sourceNumber": null,
+      "word": "現政権",
+      "reading": "げんせいけん",
+      "meanings": [
+        "current government"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "se1227d6d2891",
+      "sourceNumber": null,
+      "word": "現物",
+      "reading": "げんぶつ",
+      "meanings": [
+        "actual article"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "s0342df83f4c4",
+      "sourceNumber": null,
+      "word": "現品",
+      "reading": "げんぴん",
+      "meanings": [
+        "actual goods"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "町",
+      "pdfPages": [
+        84
+      ]
+    },
+    {
+      "id": "s4444ed3ef78d",
+      "sourceNumber": null,
+      "word": "責任感",
+      "reading": "せきにんかん",
+      "meanings": [
+        "sense of responsibility"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s54235654a514",
+      "sourceNumber": null,
+      "word": "一体感",
+      "reading": "いったいかん",
+      "meanings": [
+        "sense of unity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s3af2c9cb0a59",
+      "sourceNumber": null,
+      "word": "親近感",
+      "reading": "しんきんかん",
+      "meanings": [
+        "feeling of closeness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s5aa7cbb155b0",
+      "sourceNumber": null,
+      "word": "満足感",
+      "reading": "まんぞくかん",
+      "meanings": [
+        "sense of satisfaction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "sa38c8cd14223",
+      "sourceNumber": null,
+      "word": "違和感",
+      "reading": "いわかん",
+      "meanings": [
+        "feeling that something is wrong",
+        "discomfort"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s269a9ab7fa4d",
+      "sourceNumber": null,
+      "word": "嫌悪感",
+      "reading": "けんおかん",
+      "meanings": [
+        "disgust",
+        "aversion"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s1be380841e91",
+      "sourceNumber": null,
+      "word": "安心感",
+      "reading": "あんしんかん",
+      "meanings": [
+        "sense of comfort and reassurance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s814c0eeeb62a",
+      "sourceNumber": null,
+      "word": "不安感",
+      "reading": "ふあんかん",
+      "meanings": [
+        "feeling of unease"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s1d086dbb9170",
+      "sourceNumber": null,
+      "word": "幸福感",
+      "reading": "こうふくかん",
+      "meanings": [
+        "feeling of happiness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "学校で",
+      "pdfPages": [
+        104
+      ]
+    },
+    {
+      "id": "s18f9f4ac0d2a",
+      "sourceNumber": null,
+      "word": "聞きづらい",
+      "reading": "ききづらい",
+      "meanings": [
+        "hard to hear"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        184
+      ]
+    },
+    {
+      "id": "s080a78b60e7d",
+      "sourceNumber": null,
+      "word": "見づらい",
+      "reading": "みづらい",
+      "meanings": [
+        "hard to see"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        184
+      ]
+    },
+    {
+      "id": "s54744654666e",
+      "sourceNumber": null,
+      "word": "歩きづらい",
+      "reading": "あるきづらい",
+      "meanings": [
+        "hard to walk"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        184
+      ]
+    },
+    {
+      "id": "sdecda414cbc8",
+      "sourceNumber": null,
+      "word": "使いづらい",
+      "reading": "つかいづらい",
+      "meanings": [
+        "hard to use"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        184
+      ]
+    },
+    {
+      "id": "sc3b4835d8024",
+      "sourceNumber": null,
+      "word": "入りづらい",
+      "reading": "はいりづらい",
+      "meanings": [
+        "hard to enter"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        184
+      ]
+    },
+    {
+      "id": "sc840c9441501",
+      "sourceNumber": null,
+      "word": "読みにくい",
+      "reading": "よみにくい",
+      "meanings": [
+        "hard to read"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "s69d7d821fd1a",
+      "sourceNumber": null,
+      "word": "使いにくい",
+      "reading": "つかいにくい",
+      "meanings": [
+        "hard to use"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "s873e6445e359",
+      "sourceNumber": null,
+      "word": "扱いにくい",
+      "reading": "あつかいにくい",
+      "meanings": [
+        "hard to handle"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "sf6bb961b074d",
+      "sourceNumber": null,
+      "word": "言いにくい",
+      "reading": "いいにくい",
+      "meanings": [
+        "hard to say"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "s36d2609cee3d",
+      "sourceNumber": null,
+      "word": "わかりにくい",
+      "reading": "わかりにくい",
+      "meanings": [
+        "hard to understand"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "s179019461dc0",
+      "sourceNumber": null,
+      "word": "はきにくい",
+      "reading": "はきにくい",
+      "meanings": [
+        "hard to sweep"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "sacfaa91771cd",
+      "sourceNumber": null,
+      "word": "付き合いにくい",
+      "reading": "つきあいにくい",
+      "meanings": [
+        "hard to get along with"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "s5e9a307193d4",
+      "sourceNumber": null,
+      "word": "壊れにくい",
+      "reading": "こわれにくい",
+      "meanings": [
+        "hard to break"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "sfcf6e5505914",
+      "sourceNumber": null,
+      "word": "破れにくい",
+      "reading": "やぶれにくい",
+      "meanings": [
+        "hard to tear"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "sa4a73a9e4428",
+      "sourceNumber": null,
+      "word": "割れにくい",
+      "reading": "われにくい",
+      "meanings": [
+        "hard to crack"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "s0f6d7b5f1326",
+      "sourceNumber": null,
+      "word": "焦げにくい",
+      "reading": "こげにくい",
+      "meanings": [
+        "hard to burn"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "自然・レジャー",
+      "pdfPages": [
+        190
+      ]
+    },
+    {
+      "id": "s0e12c6836295",
+      "sourceNumber": null,
+      "word": "反比例",
+      "reading": "はんぴれい",
+      "meanings": [
+        "inverse proportion"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "s28cde6b1a00c",
+      "sourceNumber": null,
+      "word": "反体制",
+      "reading": "はんたいせい",
+      "meanings": [
+        "anti-establishment"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "sbd366a589451",
+      "sourceNumber": null,
+      "word": "反作用",
+      "reading": "はんさよう",
+      "meanings": [
+        "reaction",
+        "counteraction"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "s31f89ef76344",
+      "sourceNumber": null,
+      "word": "反政府",
+      "reading": "はんせいふ",
+      "meanings": [
+        "anti-government"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "sdad38567fc2f",
+      "sourceNumber": null,
+      "word": "反社会",
+      "reading": "はんしゃかい",
+      "meanings": [
+        "antisocial"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "sacc7e7e99aa0",
+      "sourceNumber": null,
+      "word": "逆輸入",
+      "reading": "ぎゃくゆにゅう",
+      "meanings": [
+        "reimportation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "s594d152b814f",
+      "sourceNumber": null,
+      "word": "逆効果",
+      "reading": "ぎゃくこうか",
+      "meanings": [
+        "opposite effect",
+        "counterproductive result"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "s2e23ad7b6c92",
+      "sourceNumber": null,
+      "word": "逆回転",
+      "reading": "ぎゃくかいてん",
+      "meanings": [
+        "reverse rotation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "s7b295f65e39e",
+      "sourceNumber": null,
+      "word": "逆コース",
+      "reading": "ぎゃくコース",
+      "meanings": [
+        "reverse course"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        199
+      ]
+    },
+    {
+      "id": "s2919fcb5e226",
+      "sourceNumber": null,
+      "word": "各国",
+      "reading": "かっこく",
+      "meanings": [
+        "each country"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "sbff00c186541",
+      "sourceNumber": null,
+      "word": "各位",
+      "reading": "かくい",
+      "meanings": [
+        "all concerned",
+        "you all, in a formal address"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s00efc4381b71",
+      "sourceNumber": null,
+      "word": "各種",
+      "reading": "かくしゅ",
+      "meanings": [
+        "every kind"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s0a42d45ad915",
+      "sourceNumber": null,
+      "word": "各家庭",
+      "reading": "かくかてい",
+      "meanings": [
+        "each household"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s1624862e9619",
+      "sourceNumber": null,
+      "word": "各界",
+      "reading": "かっかい",
+      "meanings": [
+        "various circles of society"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s0075e79053a2",
+      "sourceNumber": null,
+      "word": "諸外国",
+      "reading": "しょがいこく",
+      "meanings": [
+        "foreign countries"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "sb8c8fb1c7008",
+      "sourceNumber": null,
+      "word": "諸国",
+      "reading": "しょこく",
+      "meanings": [
+        "various countries"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "sd7ca1baed613",
+      "sourceNumber": null,
+      "word": "諸事情",
+      "reading": "しょじじょう",
+      "meanings": [
+        "various circumstances"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s655fcb1759ce",
+      "sourceNumber": null,
+      "word": "諸説",
+      "reading": "しょせつ",
+      "meanings": [
+        "various theories"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s63eb77fb54e5",
+      "sourceNumber": null,
+      "word": "諸先輩",
+      "reading": "しょせんぱい",
+      "meanings": [
+        "various seniors"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s8f28c59eb546",
+      "sourceNumber": null,
+      "word": "諸問題",
+      "reading": "しょもんだい",
+      "meanings": [
+        "various problems"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "sb4dc75accfb9",
+      "sourceNumber": null,
+      "word": "諸島",
+      "reading": "しょとう",
+      "meanings": [
+        "group of islands"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "scc12f3f88a72",
+      "sourceNumber": null,
+      "word": "諸君",
+      "reading": "しょくん",
+      "meanings": [
+        "you all",
+        "ladies and gentlemen"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s8f56102eeb2b",
+      "sourceNumber": null,
+      "word": "諸悪",
+      "reading": "しょあく",
+      "meanings": [
+        "various evils"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "健康のために",
+      "pdfPages": [
+        211
+      ]
+    },
+    {
+      "id": "s41fbe9869302",
+      "sourceNumber": null,
+      "word": "人間性",
+      "reading": "にんげんせい",
+      "meanings": [
+        "humanity",
+        "human nature"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "scea7da3be2de",
+      "sourceNumber": null,
+      "word": "国民性",
+      "reading": "こくみんせい",
+      "meanings": [
+        "national character"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "sa3d21cf318f0",
+      "sourceNumber": null,
+      "word": "将来性",
+      "reading": "しょうらいせい",
+      "meanings": [
+        "future prospects",
+        "potential"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "sdfd745f3480a",
+      "sourceNumber": null,
+      "word": "必要性",
+      "reading": "ひつようせい",
+      "meanings": [
+        "necessity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "sc4f435c05ef1",
+      "sourceNumber": null,
+      "word": "重要性",
+      "reading": "じゅうようせい",
+      "meanings": [
+        "importance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "sf655c736189c",
+      "sourceNumber": null,
+      "word": "多様性",
+      "reading": "たようせい",
+      "meanings": [
+        "diversity"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "s8c4eac89b93f",
+      "sourceNumber": null,
+      "word": "危険性",
+      "reading": "きけんせい",
+      "meanings": [
+        "danger",
+        "risk"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "sc1920ea23cdc",
+      "sourceNumber": null,
+      "word": "安全性",
+      "reading": "あんぜんせい",
+      "meanings": [
+        "safety"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "sed90410e8f08",
+      "sourceNumber": null,
+      "word": "植物性",
+      "reading": "しょくぶつせい",
+      "meanings": [
+        "plant-based",
+        "vegetable origin"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "sb3229950ecd2",
+      "sourceNumber": null,
+      "word": "動物性",
+      "reading": "どうぶつせい",
+      "meanings": [
+        "animal-based",
+        "animal origin"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        222
+      ]
+    },
+    {
+      "id": "s2984e62bf88a",
+      "sourceNumber": null,
+      "word": "新鮮み",
+      "reading": "しんせんみ",
+      "meanings": [
+        "freshness",
+        "novelty"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        227
+      ]
+    },
+    {
+      "id": "s7c3ae2e58211",
+      "sourceNumber": null,
+      "word": "強み",
+      "reading": "つよみ",
+      "meanings": [
+        "strength",
+        "strong point"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        227
+      ]
+    },
+    {
+      "id": "s5a71dcbd9326",
+      "sourceNumber": null,
+      "word": "弱み",
+      "reading": "よわみ",
+      "meanings": [
+        "weakness",
+        "weak point"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        227
+      ]
+    },
+    {
+      "id": "s88b859e7eba4",
+      "sourceNumber": null,
+      "word": "温かみ",
+      "reading": "あたたかみ",
+      "meanings": [
+        "warmth"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        227
+      ]
+    },
+    {
+      "id": "s869dce1db44c",
+      "sourceNumber": null,
+      "word": "ありがたみ",
+      "reading": "ありがたみ",
+      "meanings": [
+        "gratitude",
+        "appreciation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        227
+      ]
+    },
+    {
+      "id": "sada424407d95",
+      "sourceNumber": null,
+      "word": "深み",
+      "reading": "ふかみ",
+      "meanings": [
+        "depth"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        227
+      ]
+    },
+    {
+      "id": "s11a46bdf92ad",
+      "sourceNumber": null,
+      "word": "めでたさ",
+      "reading": "めでたさ",
+      "meanings": [
+        "happiness",
+        "joyousness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s48b1927a9990",
+      "sourceNumber": null,
+      "word": "良さ",
+      "reading": "よさ",
+      "meanings": [
+        "goodness",
+        "merit"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s1f6bc8118fcc",
+      "sourceNumber": null,
+      "word": "美しさ",
+      "reading": "うつくしさ",
+      "meanings": [
+        "beauty"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s1f8387726d1b",
+      "sourceNumber": null,
+      "word": "静かさ",
+      "reading": "しずかさ",
+      "meanings": [
+        "quietness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "sdc874f3ec69d",
+      "sourceNumber": null,
+      "word": "やさしさ",
+      "reading": "やさしさ",
+      "meanings": [
+        "kindness",
+        "gentleness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "se50eee4a927f",
+      "sourceNumber": null,
+      "word": "おいしさ",
+      "reading": "おいしさ",
+      "meanings": [
+        "deliciousness"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s4710c57abd13",
+      "sourceNumber": null,
+      "word": "和風",
+      "reading": "わふう",
+      "meanings": [
+        "Japanese style"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s18e313d06bc0",
+      "sourceNumber": null,
+      "word": "西洋風",
+      "reading": "せいようふう",
+      "meanings": [
+        "Western style"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s82eb36af70a9",
+      "sourceNumber": null,
+      "word": "ＯＬ風",
+      "reading": "オーエルふう",
+      "meanings": [
+        "looking like a woman office worker"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s4ff818a79bea",
+      "sourceNumber": null,
+      "word": "サラリーマン風",
+      "reading": "サラリーマンふう",
+      "meanings": [
+        "looking like a salaried office worker"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "se77c709e3728",
+      "sourceNumber": null,
+      "word": "学生風",
+      "reading": "がくせいふう",
+      "meanings": [
+        "looking like a student"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "ニュース",
+      "pdfPages": [
+        238
+      ]
+    },
+    {
+      "id": "s72d41949188b",
+      "sourceNumber": null,
+      "word": "無意味",
+      "reading": "むいみ",
+      "meanings": [
+        "meaningless"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s281eda56d89c",
+      "sourceNumber": null,
+      "word": "無関心",
+      "reading": "むかんしん",
+      "meanings": [
+        "indifferent",
+        "uninterested"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s24a92eb6766b",
+      "sourceNumber": null,
+      "word": "無許可",
+      "reading": "むきょか",
+      "meanings": [
+        "unauthorized"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s91a9ce05327e",
+      "sourceNumber": null,
+      "word": "無責任",
+      "reading": "むせきにん",
+      "meanings": [
+        "irresponsible"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "sa106019965e3",
+      "sourceNumber": null,
+      "word": "無関係",
+      "reading": "むかんけい",
+      "meanings": [
+        "unrelated"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s1ff972d4603a",
+      "sourceNumber": null,
+      "word": "無計画",
+      "reading": "むけいかく",
+      "meanings": [
+        "unplanned"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s899a71104cf8",
+      "sourceNumber": null,
+      "word": "無差別",
+      "reading": "むさべつ",
+      "meanings": [
+        "indiscriminate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "sd2db77ce23d9",
+      "sourceNumber": null,
+      "word": "無制限",
+      "reading": "むせいげん",
+      "meanings": [
+        "unlimited"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s153414e2511a",
+      "sourceNumber": null,
+      "word": "無免許",
+      "reading": "むめんきょ",
+      "meanings": [
+        "unlicensed"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s56f9d1e7dc27",
+      "sourceNumber": null,
+      "word": "無表情",
+      "reading": "むひょうじょう",
+      "meanings": [
+        "expressionless"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s4912ed882380",
+      "sourceNumber": null,
+      "word": "無遠慮",
+      "reading": "ぶえんりょ",
+      "meanings": [
+        "brazen",
+        "lacking restraint"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s92c38ec83ab8",
+      "sourceNumber": null,
+      "word": "無作法",
+      "reading": "ぶさほう",
+      "meanings": [
+        "ill-mannered"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "s42238508a586",
+      "sourceNumber": null,
+      "word": "無愛想",
+      "reading": "ぶあいそう",
+      "meanings": [
+        "unfriendly",
+        "unsociable"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        245
+      ]
+    },
+    {
+      "id": "sb7fd1ec433b1",
+      "sourceNumber": null,
+      "word": "不自然",
+      "reading": "ふしぜん",
+      "meanings": [
+        "unnatural"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "sed0acbaddcef",
+      "sourceNumber": null,
+      "word": "不必要",
+      "reading": "ふひつよう",
+      "meanings": [
+        "unnecessary"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "s5265626f1d01",
+      "sourceNumber": null,
+      "word": "不完全",
+      "reading": "ふかんぜん",
+      "meanings": [
+        "incomplete",
+        "imperfect"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "s44fb18f3902d",
+      "sourceNumber": null,
+      "word": "不自由",
+      "reading": "ふじゆう",
+      "meanings": [
+        "restricted freedom",
+        "difficulty in moving freely"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "s7928ce88db94",
+      "sourceNumber": null,
+      "word": "不人気",
+      "reading": "ふにんき",
+      "meanings": [
+        "unpopular"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "sd60e2921445f",
+      "sourceNumber": null,
+      "word": "不まじめ",
+      "reading": "ふまじめ",
+      "meanings": [
+        "insincere",
+        "not serious"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "s08f69e042710",
+      "sourceNumber": null,
+      "word": "不合格",
+      "reading": "ふごうかく",
+      "meanings": [
+        "failure",
+        "disqualification"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "s1bc0b872e7fd",
+      "sourceNumber": null,
+      "word": "不透明",
+      "reading": "ふとうめい",
+      "meanings": [
+        "unclear",
+        "opaque"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        248
+      ]
+    },
+    {
+      "id": "sf8e14238ae3f",
+      "sourceNumber": null,
+      "word": "非日常",
+      "reading": "ひにちじょう",
+      "meanings": [
+        "extraordinary",
+        "outside everyday life"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s35572b3b9684",
+      "sourceNumber": null,
+      "word": "非公開",
+      "reading": "ひこうかい",
+      "meanings": [
+        "not open to the public"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s05ee9cd61a7d",
+      "sourceNumber": null,
+      "word": "非公式",
+      "reading": "ひこうしき",
+      "meanings": [
+        "unofficial"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "sf9b8bdb590c4",
+      "sourceNumber": null,
+      "word": "非常識",
+      "reading": "ひじょうしき",
+      "meanings": [
+        "lack of common sense"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s19965633de96",
+      "sourceNumber": null,
+      "word": "非科学",
+      "reading": "ひかがく",
+      "meanings": [
+        "unscientific"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "sfa73ed85e86a",
+      "sourceNumber": null,
+      "word": "未使用",
+      "reading": "みしよう",
+      "meanings": [
+        "unused"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s7d75a463ec8c",
+      "sourceNumber": null,
+      "word": "未確認",
+      "reading": "みかくにん",
+      "meanings": [
+        "unconfirmed"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s18109ada94cd",
+      "sourceNumber": null,
+      "word": "未解決",
+      "reading": "みかいけつ",
+      "meanings": [
+        "unsolved"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s1be665b06d5d",
+      "sourceNumber": null,
+      "word": "未開発",
+      "reading": "みかいはつ",
+      "meanings": [
+        "undeveloped"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s6707de42c29d",
+      "sourceNumber": null,
+      "word": "未完成",
+      "reading": "みかんせい",
+      "meanings": [
+        "unfinished",
+        "incomplete"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "se057fa01dd6b",
+      "sourceNumber": null,
+      "word": "未経験",
+      "reading": "みけいけん",
+      "meanings": [
+        "inexperienced"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s62e4be542d7e",
+      "sourceNumber": null,
+      "word": "未成年",
+      "reading": "みせいねん",
+      "meanings": [
+        "underage",
+        "minor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "様子・イメージ",
+      "pdfPages": [
+        254
+      ]
+    },
+    {
+      "id": "s98092f39425d",
+      "sourceNumber": null,
+      "word": "家に上がる",
+      "reading": "いえにあがる",
+      "meanings": [
+        "to enter a house"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "scaca813c0e0a",
+      "sourceNumber": null,
+      "word": "家に上げる",
+      "reading": "いえにあげる",
+      "meanings": [
+        "to let someone enter a house"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s7cb4064358b3",
+      "sourceNumber": null,
+      "word": "成績が上がる",
+      "reading": "せいせきがあがる",
+      "meanings": [
+        "for grades to improve"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "sa07af1d9d2b7",
+      "sourceNumber": null,
+      "word": "成績が下がる",
+      "reading": "せいせきがさがる",
+      "meanings": [
+        "for grades to fall"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s5844f1651fef",
+      "sourceNumber": null,
+      "word": "風呂から上がる",
+      "reading": "ふろからあがる",
+      "meanings": [
+        "to get out of the bath"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s7425fc2b58de",
+      "sourceNumber": null,
+      "word": "発表であがる",
+      "reading": "はっぴょうであがる",
+      "meanings": [
+        "to get nervous during a presentation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s6565a5b62cb3",
+      "sourceNumber": null,
+      "word": "線の内側に下がる",
+      "reading": "せんのうちがわにさがる",
+      "meanings": [
+        "to move back inside a line"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s97b1945c2a46",
+      "sourceNumber": null,
+      "word": "大声を上げる",
+      "reading": "おおごえをあげる",
+      "meanings": [
+        "to raise one's voice"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s3410b5ec8fd0",
+      "sourceNumber": null,
+      "word": "例をあげる",
+      "reading": "れいをあげる",
+      "meanings": [
+        "to give an example"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s27ae769ec1de",
+      "sourceNumber": null,
+      "word": "頭を下げる",
+      "reading": "あたまをさげる",
+      "meanings": [
+        "to lower one's head",
+        "to bow"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s48b5a00cbeba",
+      "sourceNumber": null,
+      "word": "皿を下げる",
+      "reading": "さらをさげる",
+      "meanings": [
+        "to clear away plates"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "sd5dfb087a669",
+      "sourceNumber": null,
+      "word": "電話がかかる",
+      "reading": "でんわがかかる",
+      "meanings": [
+        "to receive a telephone call"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "sacc663cf3dac",
+      "sourceNumber": null,
+      "word": "電話をかける",
+      "reading": "でんわをかける",
+      "meanings": [
+        "to make a telephone call"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "se89c5f3a1c5d",
+      "sourceNumber": null,
+      "word": "手間がかかる",
+      "reading": "てまがかかる",
+      "meanings": [
+        "to require time and effort"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s521e60948f2d",
+      "sourceNumber": null,
+      "word": "手間をかける",
+      "reading": "てまをかける",
+      "meanings": [
+        "to spend time and effort"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "sbb0fe818b5a9",
+      "sourceNumber": null,
+      "word": "インフルエンザにかかる",
+      "reading": "インフルエンザにかかる",
+      "meanings": [
+        "to catch influenza"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "sf90a97219f55",
+      "sourceNumber": null,
+      "word": "迷惑がかかる",
+      "reading": "めいわくがかかる",
+      "meanings": [
+        "for someone to be inconvenienced"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s9c906b5a466b",
+      "sourceNumber": null,
+      "word": "迷惑をかける",
+      "reading": "めいわくをかける",
+      "meanings": [
+        "to inconvenience someone"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "sa0f712542355",
+      "sourceNumber": null,
+      "word": "エンジンがかかる",
+      "reading": "エンジンがかかる",
+      "meanings": [
+        "for an engine to start"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s5dac945b6cfc",
+      "sourceNumber": null,
+      "word": "エンジンをかける",
+      "reading": "エンジンをかける",
+      "meanings": [
+        "to start an engine"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s5ddb33b96baf",
+      "sourceNumber": null,
+      "word": "ふとんをかける",
+      "reading": "ふとんをかける",
+      "meanings": [
+        "to cover someone with a quilt"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s69d6d9ed3718",
+      "sourceNumber": null,
+      "word": "アイロンをかける",
+      "reading": "アイロンをかける",
+      "meanings": [
+        "to iron"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s10238f52102f",
+      "sourceNumber": null,
+      "word": "声をかける",
+      "reading": "こえをかける",
+      "meanings": [
+        "to call out",
+        "to invite"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        278
+      ]
+    },
+    {
+      "id": "s0c8da410cd37",
+      "sourceNumber": null,
+      "word": "席を立つ",
+      "reading": "せきをたつ",
+      "meanings": [
+        "to leave one's seat"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s31189591f2a0",
+      "sourceNumber": null,
+      "word": "うわさが立つ",
+      "reading": "うわさがたつ",
+      "meanings": [
+        "for a rumor to spread"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "sd20c9d48c16b",
+      "sourceNumber": null,
+      "word": "煙が立つ",
+      "reading": "けむりがたつ",
+      "meanings": [
+        "for smoke to rise"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s9c4d70d25bf7",
+      "sourceNumber": null,
+      "word": "計画を立てる",
+      "reading": "けいかくをたてる",
+      "meanings": [
+        "to make a plan"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s8aa636145598",
+      "sourceNumber": null,
+      "word": "音を立てる",
+      "reading": "おとをたてる",
+      "meanings": [
+        "to make a sound"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s1e3b4dcc6787",
+      "sourceNumber": null,
+      "word": "味がつく",
+      "reading": "あじがつく",
+      "meanings": [
+        "to acquire a flavor"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "sf69191d35ee7",
+      "sourceNumber": null,
+      "word": "味をつける",
+      "reading": "あじをつける",
+      "meanings": [
+        "to add flavor",
+        "to season"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s43ae57a788ab",
+      "sourceNumber": null,
+      "word": "パワーがつく",
+      "reading": "パワーがつく",
+      "meanings": [
+        "to gain power"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "se3b971d13464",
+      "sourceNumber": null,
+      "word": "パワーをつける",
+      "reading": "パワーをつける",
+      "meanings": [
+        "to add power"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "sec5729f05659",
+      "sourceNumber": null,
+      "word": "見当がつく",
+      "reading": "けんとうがつく",
+      "meanings": [
+        "to get an idea",
+        "to make an estimate"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "sb1f88ef787cd",
+      "sourceNumber": null,
+      "word": "見当をつける",
+      "reading": "けんとうをつける",
+      "meanings": [
+        "to estimate",
+        "to make a guess"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s25e76c2d6ab9",
+      "sourceNumber": null,
+      "word": "勝負がつく",
+      "reading": "しょうぶがつく",
+      "meanings": [
+        "for a contest to be decided"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s62b42a7d8485",
+      "sourceNumber": null,
+      "word": "勝負をつける",
+      "reading": "しょうぶをつける",
+      "meanings": [
+        "to decide a contest"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s3f2b994bdfd0",
+      "sourceNumber": null,
+      "word": "差がつく",
+      "reading": "さがつく",
+      "meanings": [
+        "for a difference to become clear"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s06fc82c36f63",
+      "sourceNumber": null,
+      "word": "差をつける",
+      "reading": "さをつける",
+      "meanings": [
+        "to establish a difference"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "se65daee7a0ea",
+      "sourceNumber": null,
+      "word": "授業に出る",
+      "reading": "じゅぎょうにでる",
+      "meanings": [
+        "to attend class"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s266302da8d4f",
+      "sourceNumber": null,
+      "word": "結果が出る",
+      "reading": "けっかがでる",
+      "meanings": [
+        "for results to become known"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s9d7ac6211c7e",
+      "sourceNumber": null,
+      "word": "新商品が出る",
+      "reading": "しんしょうひんがでる",
+      "meanings": [
+        "for a new product to be released"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s57499bb5141f",
+      "sourceNumber": null,
+      "word": "新商品を出す",
+      "reading": "しんしょうひんをだす",
+      "meanings": [
+        "to release a new product"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "scd4270d5cce1",
+      "sourceNumber": null,
+      "word": "元気が出る",
+      "reading": "げんきがでる",
+      "meanings": [
+        "to feel energetic",
+        "to be cheered up"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "scdf82a879b92",
+      "sourceNumber": null,
+      "word": "元気を出す",
+      "reading": "げんきをだす",
+      "meanings": [
+        "to cheer up",
+        "to summon one's energy"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s00395cf12bed",
+      "sourceNumber": null,
+      "word": "大声が出る",
+      "reading": "おおごえがでる",
+      "meanings": [
+        "for a loud voice to come out"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "sbb6062a0b6ad",
+      "sourceNumber": null,
+      "word": "大声を出す",
+      "reading": "おおごえをだす",
+      "meanings": [
+        "to speak in a loud voice"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s96b850781ee1",
+      "sourceNumber": null,
+      "word": "テレビに出る",
+      "reading": "テレビにでる",
+      "meanings": [
+        "to appear on television"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "seac5a07a563c",
+      "sourceNumber": null,
+      "word": "宿題を出す",
+      "reading": "しゅくだいをだす",
+      "meanings": [
+        "to assign homework"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s8a00ad1f47f9",
+      "sourceNumber": null,
+      "word": "本が出る",
+      "reading": "ほんがでる",
+      "meanings": [
+        "for a book to be published"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s960219854391",
+      "sourceNumber": null,
+      "word": "本を出す",
+      "reading": "ほんをだす",
+      "meanings": [
+        "to publish a book"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s5346999840ad",
+      "sourceNumber": null,
+      "word": "実力を出す",
+      "reading": "じつりょくをだす",
+      "meanings": [
+        "to demonstrate one's ability"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        279
+      ]
+    },
+    {
+      "id": "s2f0fe1c48642",
+      "sourceNumber": null,
+      "word": "痛みが取れる",
+      "reading": "いたみがとれる",
+      "meanings": [
+        "for pain to go away"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "sd31eeab3aebc",
+      "sourceNumber": null,
+      "word": "お金を取る",
+      "reading": "おかねをとる",
+      "meanings": [
+        "to steal money"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "sfa2a6824a408",
+      "sourceNumber": null,
+      "word": "汚れが取れる",
+      "reading": "よごれがとれる",
+      "meanings": [
+        "for dirt to come off"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "sda91e4b7c2e6",
+      "sourceNumber": null,
+      "word": "汚れを取る",
+      "reading": "よごれをとる",
+      "meanings": [
+        "to remove dirt"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "s75741b350fc3",
+      "sourceNumber": null,
+      "word": "資格を取る",
+      "reading": "しかくをとる",
+      "meanings": [
+        "to obtain a qualification"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "sd8622f7eb3f7",
+      "sourceNumber": null,
+      "word": "バランスを取る",
+      "reading": "バランスをとる",
+      "meanings": [
+        "to keep one's balance"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "s17a39391b38b",
+      "sourceNumber": null,
+      "word": "睡眠を取る",
+      "reading": "すいみんをとる",
+      "meanings": [
+        "to get sleep"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "s5ebf39408110",
+      "sourceNumber": null,
+      "word": "責任を取る",
+      "reading": "せきにんをとる",
+      "meanings": [
+        "to take responsibility"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "s20293c6cfc8b",
+      "sourceNumber": null,
+      "word": "連絡を取る",
+      "reading": "れんらくをとる",
+      "meanings": [
+        "to contact someone"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "sc644e0cc0c84",
+      "sourceNumber": null,
+      "word": "メモを取る",
+      "reading": "メモをとる",
+      "meanings": [
+        "to take notes"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "scfd15774967a",
+      "sourceNumber": null,
+      "word": "休暇を取る",
+      "reading": "きゅうかをとる",
+      "meanings": [
+        "to take a vacation"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "sc947bce131f0",
+      "sourceNumber": null,
+      "word": "新聞を取る",
+      "reading": "しんぶんをとる",
+      "meanings": [
+        "to subscribe to a newspaper"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
+      ]
+    },
+    {
+      "id": "sf5e63bcee54b",
+      "sourceNumber": null,
+      "word": "社員を採る",
+      "reading": "しゃいんをとる",
+      "meanings": [
+        "to hire employees"
+      ],
+      "meaningOrigin": "original-gloss",
+      "chapter": "間違えやすい表現",
+      "pdfPages": [
+        280
       ]
     }
+  ],
+  "coverage": {
+    "primary": 1546,
+    "supplementary": 984
+  },
+  "compatibleProgressSignatures": [
+    "v1:1546:db20400f:7c908b43"
   ]
 };

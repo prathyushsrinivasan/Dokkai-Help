@@ -75,11 +75,25 @@
       }
       indexes[field] = index;
     }
+    indexes.related = new Map();
+    for (const record of records) {
+      if (record.entry.relatedIds === undefined) continue;
+      if (!Array.isArray(record.entry.relatedIds) || record.entry.relatedIds.some(id => !byId.has(id))) {
+        throw new TypeError("relatedIds must reference entries in the supplied bank.");
+      }
+      for (const id of record.entry.relatedIds) {
+        if (!indexes.related.has(record.entry.id)) indexes.related.set(record.entry.id, new Set());
+        if (!indexes.related.has(id)) indexes.related.set(id, new Set());
+        indexes.related.get(record.entry.id).add(byId.get(id));
+        indexes.related.get(id).add(record);
+      }
+    }
     return { records, byId, indexes };
   }
 
   function ambiguous(a, b) {
-    return overlaps(a.words, b.words) || overlaps(a.meanings, b.meanings) ||
+    return a.entry.relatedIds?.includes(b.entry.id) || b.entry.relatedIds?.includes(a.entry.id) ||
+      overlaps(a.words, b.words) || overlaps(a.meanings, b.meanings) ||
       overlaps(a.kanaWords, b.readings) || overlaps(b.kanaWords, a.readings);
   }
 
@@ -106,6 +120,7 @@
 
   function conflicts(target, indexes) {
     const blocked = new Set([target]);
+    for (const record of indexes.related.get(target.entry.id) || []) blocked.add(record);
     for (const [field, indexField] of [["words", "words"], ["meanings", "meanings"],
       ["kanaWords", "readings"], ["readings", "kanaWords"]]) {
       for (const key of target[field]) {

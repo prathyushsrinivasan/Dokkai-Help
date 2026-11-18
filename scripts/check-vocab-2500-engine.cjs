@@ -305,4 +305,22 @@ test("2,500-entry synthetic bank retains every prompt in both directions", () =>
   }
 });
 
+test("source-related entries cannot compete even with differently worded meanings", () => {
+  const related = bank.map(record => ({...record}));
+  related[0].relatedIds = [related[1].id, related[2].id];
+  for (const direction of ["ja-en", "en-ja"]) {
+    const round = engine.createRound(related, {direction, size: "all"}, seeded(82));
+    for (const question of round.questions) {
+      if (question.entryId === related[0].id) {
+        assert.ok(question.options.every(option => ![related[1].id, related[2].id].includes(option.entryId)));
+      } else if ([related[1].id, related[2].id].includes(question.entryId)) {
+        assert.ok(question.options.every(option => option.entryId !== related[0].id));
+      }
+    }
+    assert.ok(engine.validateRound(round, related));
+  }
+  related[0].relatedIds = ["missing"];
+  assert.throws(() => engine.createRound(related), /relatedIds/);
+});
+
 console.log("\n" + checks + " deterministic engine checks passed (synthetic data only).");
