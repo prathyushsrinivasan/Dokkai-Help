@@ -325,6 +325,7 @@ const LanguagePractice = (() => {
   }
   function open(test, subject, number, focus = false) {
     closeGloss();
+    KanjiQuiz.hide();
     Vocab2500Quiz.hide();
     Flashcards.hide();
     const questions = questionsFor(test, subject);
@@ -337,7 +338,7 @@ const LanguagePractice = (() => {
     page().hidden = false;
     markSubject(subject);
     document.querySelectorAll(".study-navigation a[data-subject]:not([data-subject=reading])").forEach(link => {
-      link.href = address(test, link.dataset.subject, lastQuestion.get(test + link.dataset.subject));
+      link.href = link.dataset.subject === "kanji" ? "#kanji-quiz" : address(test, link.dataset.subject, lastQuestion.get(test + link.dataset.subject));
     });
     document.querySelector("#reading-link").href = location.hash;
     render();
@@ -357,6 +358,7 @@ const LanguagePractice = (() => {
     document.querySelector(".study-navigation").addEventListener("click", event => {
       const link = event.target.closest("a[data-subject]");
       if (!link || link.dataset.subject === "reading" || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      if (link.dataset.subject === "kanji") return;
       event.preventDefault();
       open(selectedTest, link.dataset.subject);
     });

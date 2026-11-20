@@ -8,7 +8,9 @@
 <title>N2 Study Room | 漢字・語彙・文法・読解</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23ad472f'/%3E%3Ctext x='24' y='30' text-anchor='middle' font-size='18' fill='white' font-family='sans-serif'%3EN2%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reading-tour.css">
 <link rel="stylesheet" href="vocab-2500.css">
+<link rel="stylesheet" href="kanji-quiz.css">
 <script src="passages.js" defer></script>
 <script src="july-tests.js" defer></script>
 <script src="practice.js" defer></script>
@@ -20,6 +22,10 @@
 <script src="language-vocabulary.js" defer></script>
 <script src="flashcards.js" defer></script>
 <script src="question-references.js" defer></script>
+<script src="answer-evidence.js" defer></script>
+<script src="reading-tour-planner.js" defer></script>
+<script src="reading-tour-data.js" defer></script>
+<script src="reading-tour.js" defer></script>
 <script src="language-tests.js" defer></script>
 <script src="test-1-study-notes.js" defer></script>
 <script src="test-2-study-notes.js" defer></script>
@@ -28,12 +34,15 @@
 <script src="vocab-2500-data.js" defer></script>
 <script src="vocab-2500-engine.js" defer></script>
 <script src="vocab-2500-quiz.js" defer></script>
+<script src="kanji-data.js" defer></script>
+<script src="kanji-engine.js" defer></script>
+<script src="kanji-quiz.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="frame top">
   <a class="brand" href="#" aria-label="N2 Study Room home"><span class="brand-mark">N2</span><span>Study Room</span></a>
-  <nav class="page-nav" aria-label="Main navigation"><a id="reading-link" href="#" aria-current="page">Practice</a><a id="vocab-2500-link" href="#vocab-2500">2500 Word Quiz</a><a id="flashcards-link" href="#flashcards">Flashcards <span id="flashcard-count">0</span></a></nav>
+  <nav class="page-nav" aria-label="Main navigation"><a id="reading-link" href="#" aria-current="page">Practice</a><a id="kanji-quiz-link" href="#kanji-quiz">Kanji Quiz</a><a id="vocab-2500-link" href="#vocab-2500">2500 Word Quiz</a><a id="flashcards-link" href="#flashcards">Flashcards <span id="flashcard-count">0</span></a></nav>
 </div></header>
 <main class="frame">
   <section class="intro" aria-labelledby="hero-title">
@@ -47,7 +56,7 @@
     </div>
   </section>
   <nav class="study-navigation" aria-label="Study areas">
-    <a href="#test-1-kanji" data-subject="kanji"><span lang="ja">漢字</span><span>Kanji</span></a>
+    <a href="#kanji-quiz" data-subject="kanji"><span lang="ja">漢字</span><span>Kanji Quiz</span></a>
     <a href="#test-1-vocabulary" data-subject="vocabulary"><span lang="ja">語彙</span><span>Vocabulary</span></a>
     <a href="#test-1-grammar" data-subject="grammar"><span lang="ja">文法</span><span>Grammar</span></a>
     <a href="#" data-subject="reading" aria-current="page"><span lang="ja">読解</span><span>Reading</span></a>
@@ -64,7 +73,8 @@
     <section id="reader" class="reader" aria-label="Selected passage"></section>
   </div>
   <section id="language-practice" class="language-practice" aria-label="Mock test practice" hidden></section>
-  <footer class="site-footer"><span>Sources: 日本語能力試験 ベスト模試 N2 · 新完全マスター読解 N2 · 2026-07 / 2026-07Real documents</span><span>Vocabulary data: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a> / EDRDG · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></footer>
+  <section id="kanji-quiz" class="kanji-panel" aria-labelledby="kanji-title" hidden></section>
+  <footer class="site-footer"><span>Sources: 日本語能力試験 ベスト模試 N2 · 新完全マスター読解 N2 · 日本語総まとめ N2 漢字 · 2026-07 / 2026-07Real documents</span><span>Vocabulary data: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a> / EDRDG · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></footer>
 </main>
 <div id="gloss" class="gloss" role="tooltip" hidden></div>
 <div id="save-notice" class="save-notice" hidden><span role="status" aria-live="polite"></span><a href="#flashcards">View flashcards →</a></div>

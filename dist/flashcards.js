@@ -359,6 +359,8 @@ const Flashcards = (() => {
   }
   function show() {
     closeGloss();
+    const kanjiActive = document.querySelector("#kanji-quiz")?.hidden === false;
+    KanjiQuiz.hide();
     const quizActive = document.querySelector("#vocab-2500")?.hidden === false;
     Vocab2500Quiz.hide();
     const practiceHash = LanguagePractice.activeHash();
@@ -366,7 +368,7 @@ const Flashcards = (() => {
     document.querySelector(".workspace").hidden = true;
     document.querySelector(".intro").hidden = true;
     document.querySelector(".study-navigation").hidden = true;
-    document.querySelector("#reading-link").href = quizActive ? "#vocab-2500" : practiceHash || "#" + currentPassage().id;
+    document.querySelector("#reading-link").href = kanjiActive ? "#kanji-quiz" : quizActive ? "#vocab-2500" : practiceHash || "#" + currentPassage().id;
     document.querySelector("#reading-link").removeAttribute("aria-current");
     document.querySelector("#flashcards-link").setAttribute("aria-current", "page");
     page.hidden = false;

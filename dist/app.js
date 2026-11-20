@@ -145,6 +145,7 @@ function visible() {
 
 function select(item, scroll = true, keepFocus = false) {
   closeGloss();
+  KanjiQuiz.hide();
   Vocab2500Quiz.hide();
   Flashcards.hide();
   LanguagePractice.hide();
@@ -267,7 +268,7 @@ function workbookLabel(passage) {
   return (passage.exerciseKind || "練習") + " " + passage.exercise;
 }
 
-function passageQuestions(passage, references) {
+function passageQuestions(passage, references, evidence) {
   const questions = STUDY_QUESTIONS[passage.id] || passage.examQuestions || [];
   const section = el("section", "practice-question exam-questions");
   section.setAttribute("aria-label", "Questions, answers, and explanations");
@@ -318,6 +319,7 @@ function passageQuestions(passage, references) {
     const solution = el("details", "answer-solution");
     const summary = el("summary", "", "Show answer & reasoning / 答えと解説");
     solution.append(summary);
+    if (evidence) solution.addEventListener("toggle", () => evidence.setRevealed(index, solution.open));
     const solutionBody = el("div", "solution-body");
     if (question.answer) {
       solutionBody.append(el("strong", "correct-answer", "Answer: " + question.answer));
@@ -328,6 +330,16 @@ function passageQuestions(passage, references) {
     solutionBody.append(el("h4", "", question.answer ? "Why this answer fits" : "Why the answer is unavailable"), el("p", "", question.explanation));
     if (question.evidence) {
       solutionBody.append(el("h4", "", "Supporting text"));
+      const target = evidence?.targets.get(index);
+      if (target) {
+        const link = button("answer-evidence-link", "View supporting text in passage ↑", () => {
+          evidence.setRevealed(index, true);
+          target.focus({preventScroll: true});
+          target.scrollIntoView({block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"});
+        });
+        link.setAttribute("aria-controls", target.id);
+        solutionBody.append(link);
+      }
       const quotes = Array.isArray(question.evidence) ? question.evidence : [question.evidence];
       for (const text of quotes) {
         const quote = el("blockquote", "", text);
@@ -363,6 +375,7 @@ function passageQuestions(passage, references) {
       feedback.textContent = question.answer ? (correct ? "Correct — option " : "The answer is option ") + question.answer + ". Read the explanation below." : "The source is incomplete, so this answer cannot be verified. See the explanation below.";
       feedback.dataset.result = question.answer ? (correct ? "correct" : "incorrect") : "unavailable";
       solution.open = true;
+      evidence?.setRevealed(index, true);
       choices.querySelectorAll("label").forEach((label, i) => {
         label.classList.toggle("is-correct", i + 1 === question.answer);
         label.classList.toggle("is-incorrect", label.contains(selected) && !correct && !!question.answer);
@@ -381,6 +394,7 @@ function passageQuestions(passage, references) {
 }
 
 function renderPassage() {
+  ReadingTours.dispose();
   closeGloss();
   const practiceMode = collection !== "mock";
   const category = readingCollections[collection].groups.find(([id]) => id === current.group);
@@ -397,7 +411,7 @@ function renderPassage() {
   const body = el("article", "reading" + (large ? " large" : "") + (showWords ? "" : " plain"));
   body.lang = "ja";
   let table;
-  for (const [kind, segments] of current.blocks) {
+  for (const [blockIndex, [kind, segments]] of current.blocks.entries()) {
     if (kind === "table") {
       const first = !table;
       if (first) {
@@ -407,6 +421,7 @@ function renderPassage() {
         body.append(wrapper);
       }
       const row = table.insertRow();
+      row.dataset.readingBlock = blockIndex;
       for (const segment of segments) {
         const cell = el(first ? "th" : "td");
         if (first) cell.scope = "col";
@@ -417,11 +432,13 @@ function renderPassage() {
     }
     table = undefined;
     const paragraph = el(kind === "heading" || kind === "split" ? "h3" : "p", kind);
+    paragraph.dataset.readingBlock = blockIndex;
     tokensInto(paragraph, segments);
     body.append(paragraph);
   }
 
   const references = QuestionReferences.annotate(body, current);
+  const evidence = AnswerEvidence.annotate(body, STUDY_QUESTIONS[current.id] || current.examQuestions || []);
   const scan = el("section", "scan-panel");
   scan.id = "passage-scan";
   scan.hidden = true;
@@ -478,6 +495,7 @@ function renderPassage() {
   else if (!current.question) tools.append(source);
   head.append(tools);
   if (references.size) head.append(el("p", "question-reference-guide", "Highlighted phrases are referenced in the questions below. Repeated matches are numbered."));
+  if (evidence) head.append(el("p", "answer-evidence-guide", "Reveal an answer below to highlight its supporting text in green. Close the answer to hide its highlights."));
 
   const nav = el("nav", "reader-nav");
   nav.setAttribute("aria-label", "Adjacent passages");
@@ -489,7 +507,10 @@ function renderPassage() {
   next.disabled = i === items.length - 1;
   nav.append(previous, next);
   reader.replaceChildren(head, body, scan, nav);
-  body.after(passageQuestions(current, references));
+  const questionSection = passageQuestions(current, references, evidence);
+  body.after(questionSection);
+  ReadingTours.attach({reader, body, section: questionSection, tools, passage: current,
+    questions: STUDY_QUESTIONS[current.id] || current.examQuestions || [], evidence});
 }
 
 function openGloss(word, pin = false) {
@@ -588,8 +609,10 @@ document.addEventListener("keydown", event => {
 window.addEventListener("resize", positionGloss);
 window.addEventListener("scroll", positionGloss, {passive:true});
 let vocab2500ReturnHash = "#" + current.id;
+let kanjiReturnHash = "#" + current.id;
 function showVocab2500() {
   closeGloss();
+  KanjiQuiz.hide();
   const practiceLink = document.querySelector("#reading-link");
   const previousDestination = practiceLink.getAttribute("href");
   if (previousDestination && previousDestination !== "#vocab-2500") vocab2500ReturnHash = previousDestination;
@@ -603,6 +626,10 @@ function showVocab2500() {
   practiceLink.setAttribute("href", vocab2500ReturnHash);
 }
 window.addEventListener("hashchange", () => {
+  if (location.hash === "#kanji-quiz") {
+    showKanjiQuiz();
+    return;
+  }
   if (location.hash === "#vocab-2500") {
     showVocab2500();
     return;
@@ -613,6 +640,7 @@ window.addEventListener("hashchange", () => {
     return;
   }
   Vocab2500Quiz.hide();
+  KanjiQuiz.hide();
   if (LanguagePractice.route()) return;
   test = 0;
   select(fromHash() || PASSAGES[0], false);
@@ -623,6 +651,20 @@ renderPassage();
 Flashcards.init(() => current, Object.values(readingCollections).flatMap(value => value.items));
 document.querySelector('.study-navigation [data-subject="reading"]').href = "#" + current.id;
 Vocab2500Quiz.init();
+KanjiQuiz.init();
 LanguagePractice.init();
 if (location.hash === "#flashcards") Flashcards.show();
 else if (location.hash === "#vocab-2500") showVocab2500();
+else if (location.hash === "#kanji-quiz") showKanjiQuiz();
+
+function showKanjiQuiz() {
+  closeGloss();
+  const practiceLink = document.querySelector("#reading-link");
+  const previousDestination = practiceLink.getAttribute("href");
+  if (previousDestination && previousDestination !== "#kanji-quiz") kanjiReturnHash = previousDestination;
+  Flashcards.hide();
+  LanguagePractice.hide();
+  Vocab2500Quiz.hide();
+  KanjiQuiz.show();
+  practiceLink.setAttribute("href", kanjiReturnHash);
+}
