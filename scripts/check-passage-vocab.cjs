@@ -78,6 +78,10 @@ async function browserChecks() {
         const words = new Set([...document.querySelectorAll(".reading .word")].map(word => word.textContent + "\t" + word.dataset.kana));
         if (words.size !== PassageVocabEngine.extract(passage).length || !document.querySelector(".passage-vocab").hidden ||
             !document.querySelector(".passage-vocab-launch").textContent.includes(words.size + " words")) throw new Error(passage.id + ": integration mismatch");
+        const tools = document.querySelector(".reader-header .tools");
+        if (!tools.lastElementChild.matches(".passage-vocab-launch") || !tools.lastElementChild.previousElementSibling.matches(".reading-tour-start")) {
+          throw new Error(passage.id + ": vocabulary quiz must be the last toolbar button, after the reading simulation");
+        }
         count++;
       }
       select(PASSAGES[0], false);
