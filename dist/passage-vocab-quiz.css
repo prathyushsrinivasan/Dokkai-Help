@@ -1,0 +1,23 @@
+.passage-vocab{padding:24px clamp(23px,5vw,59px) 30px;border-bottom:1px solid var(--line);background:#f3f5ed;scroll-margin-block:16px;font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+.passage-vocab-header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.passage-vocab-header h3{margin:0;color:var(--green);font-family:var(--serif);font-size:30px;font-weight:400;line-height:1.3}
+.passage-vocab .tool,.passage-vocab-launch{font-size:14px;min-height:40px}
+.passage-vocab-mode{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px;font-size:14px;font-weight:650}
+.passage-vocab-mode select{max-width:100%;min-width:0;padding:8px 12px;border:1px solid #b8ac95;border-radius:6px;background:var(--sheet);color:var(--ink);font:inherit}
+.passage-vocab select:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.passage-vocab-guide,.passage-vocab-progress{color:var(--sub);font-size:14px;margin:12px 0}
+.passage-vocab-progress{border-top:1px solid var(--line);padding-top:18px}
+.passage-vocab-question{max-width:780px}
+.passage-vocab-question fieldset{padding:0;margin:0;border:0;min-width:0}
+.passage-vocab-prompt{font-family:var(--jp);font-size:clamp(28px,5vw,38px);font-weight:700;padding:0;margin:4px 0}
+.passage-vocab-instruction{font-size:14px;margin:6px 0 16px;color:var(--sub)}
+.passage-vocab .answer-option{font-size:16px;background:var(--sheet);min-height:48px;align-items:center}
+.passage-vocab .answer-option.is-correct{background:#e1eddd}
+.passage-vocab .answer-option.is-incorrect{background:#fbeae3}
+.passage-vocab .answer-feedback{font-size:16px}
+.passage-vocab .check-answer{min-height:44px;font-size:14px}
+.passage-vocab-explanation{padding:14px 16px;border-left:3px solid var(--green);background:var(--sheet);font-size:16px}
+.passage-vocab-summary{font-family:var(--serif);font-size:36px;color:var(--green);margin:22px 0 8px}
+.passage-vocab-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:20px}
+@media(min-width:800px){.passage-vocab .answer-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.passage-vocab-mode select{width:100%;font-size:13px}.passage-vocab-header h3{font-size:26px}}

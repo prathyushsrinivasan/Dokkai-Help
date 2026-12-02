@@ -2,6 +2,7 @@
 
 const ReadingTours = (() => {
   let cleanup;
+  let pausePlayback;
   const clock = milliseconds => {
     const seconds = Math.floor(milliseconds / 1000);
     return String(Math.floor(seconds / 60)).padStart(2, "0") + ":" + String(seconds % 60).padStart(2, "0");
@@ -65,7 +66,7 @@ const ReadingTours = (() => {
     }
     return fragments;
   }
-  function dispose() { cleanup?.(); cleanup = null; }
+  function dispose() { cleanup?.(); cleanup = null; pausePlayback = null; }
 
   function attach({reader, body, section, tools, passage, questions, evidence}) {
     const tour = READING_TOURS[passage.id];
@@ -454,7 +455,8 @@ const ReadingTours = (() => {
       play();
       interval = setInterval(tick, 100);
     }
+    pausePlayback = pause;
     cleanup = () => end(false);
   }
-  return {attach, dispose};
+  return {attach, dispose, pause: () => pausePlayback?.()};
 })();

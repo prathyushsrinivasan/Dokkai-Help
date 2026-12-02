@@ -509,6 +509,9 @@ function renderPassage() {
   reader.replaceChildren(head, body, scan, nav);
   const questionSection = passageQuestions(current, references, evidence);
   body.after(questionSection);
+  PassageVocabQuiz.attach({passage: current, body, tools,
+    passages: Object.values(readingCollections).flatMap(({items}) => items),
+    onOpen: () => { closeGloss(); ReadingTours.pause(); }});
   ReadingTours.attach({reader, body, section: questionSection, tools, passage: current,
     questions: STUDY_QUESTIONS[current.id] || current.examQuestions || [], evidence});
 }
