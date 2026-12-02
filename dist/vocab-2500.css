@@ -32,6 +32,7 @@
 .vocab-2500-option:has(.vocab-2500-radio:disabled){cursor:default}
 .vocab-2500-radio{margin:0;width:18px;height:18px;flex:0 0 18px;accent-color:var(--green,#263e35)}
 .vocab-2500-option-text{min-width:0;flex:1 1 130px}
+.vocab-2500-option-number{flex:0 0 1ch;font-weight:700;color:var(--sub,#666a60)}
 .vocab-2500-option-correct{background:#e6eedf;border-color:#6b805d}
 .vocab-2500-option-incorrect{background:#f9e6dc;border-color:#b46850}
 .vocab-2500-option-mark{font-size:11px;font-weight:700}

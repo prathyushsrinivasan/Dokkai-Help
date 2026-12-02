@@ -387,6 +387,7 @@ function passageQuestions(passage, references, evidence) {
       choices.querySelectorAll("label").forEach(label => label.classList.remove("is-correct", "is-incorrect"));
     });
     card.append(fieldset, check, feedback, solution);
+    QuizKeyboard.attach(card);
     section.append(card);
   }
   section.append(el("p", "question-note", "Worked solutions explain the supplied text. They are study notes rather than a publisher's answer key."));

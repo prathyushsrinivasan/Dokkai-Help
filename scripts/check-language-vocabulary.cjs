@@ -96,6 +96,7 @@ const key = "n2-reading-room.flashcards.v1";
     await page.locator('.study-navigation [data-subject="reading"]').click();
     await page.getByRole("button", {name: "Vocabulary hints", exact: true}).click();
     await page.locator('.study-navigation [data-subject="kanji"]').click();
+    await page.getByRole("link", {name: "Practice mock-test kanji", exact: true}).click();
     await page.locator(".exam-target .word").hover();
     assert.equal(await page.locator("#gloss").isVisible(), true);
     assert.deepEqual(errors, []);

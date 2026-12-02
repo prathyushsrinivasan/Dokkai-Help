@@ -178,6 +178,7 @@ h2:focus{outline:none}
 @media(max-width:720px){.answer-option{padding:9px;gap:8px}.solution-body{padding:13px}.question-prompt{font-size:15px}}
 
 [hidden]{display:none!important}
+.quiz-keyboard-help{margin:0 0 14px;color:var(--sub);font:14px/1.7 var(--sans);letter-spacing:normal}
 .page-nav{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700}
 .page-nav a{padding:9px 11px;border-radius:6px;text-decoration:none;color:var(--sub)}
 .page-nav a:hover,.page-nav a[aria-current=page]{background:#ebe6da;color:var(--green)}

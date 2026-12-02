@@ -235,7 +235,7 @@ globalThis.Vocab2500Quiz = (() => {
       input.checked = state.selected === index;
       const text = node("span", "option-text", option.text);
       text.lang = state.round.direction === "ja-en" ? "en" : "ja";
-      label.append(input, text);
+      label.append(input, node("span", "option-number", String(index + 1)), text);
       if (checked && index === question.correctIndex) {
         label.classList.add("vocab-2500-option-correct");
         label.append(node("span", "option-mark", "Correct answer"));
@@ -264,6 +264,7 @@ globalThis.Vocab2500Quiz = (() => {
       persist();
       render("feedback");
     });
+    QuizKeyboard.attach(form, {scope: section});
     section.append(meta, progress, form);
     if (checked) {
       const feedback = node("div", "feedback");
@@ -277,6 +278,7 @@ globalThis.Vocab2500Quiz = (() => {
         persist();
         render(state.position === state.round.questions.length ? "results" : "question");
       });
+      next.dataset.quizNext = "";
       section.append(feedback, next);
     }
     return section;

@@ -242,6 +242,7 @@ globalThis.KanjiQuiz = (() => {
       actions.append(submit, button("Skip & reveal", () => check(true), true));
       form.append(actions);
     }
+    if (round.settings.format === "choice") QuizKeyboard.attach(form, {scope: view});
     view.append(form);
     if (answer) {
       const feedback = node("div", "feedback");
@@ -252,12 +253,14 @@ globalThis.KanjiQuiz = (() => {
       feedback.append(title, node("p", "solution", entry.word + " · " + entry.readings.join(" / ")),
         node("p", "", entry.meanings.join("; ")));
       if (!answer.correct && !answer.skipped) feedback.append(node("p", "", "Your answer: " + answer.value));
-      feedback.append(sourceLinks(entry), button(round.position === round.questions.length - 1 ? "See results" : "Next question", () => {
+      const next = button(round.position === round.questions.length - 1 ? "See results" : "Next question", () => {
         round.position++;
         round.draft = "";
         persist();
         render(round.position === round.questions.length ? "results" : "prompt");
-      }));
+      });
+      next.dataset.quizNext = "";
+      feedback.append(sourceLinks(entry), next);
       view.append(feedback);
     }
     return view;

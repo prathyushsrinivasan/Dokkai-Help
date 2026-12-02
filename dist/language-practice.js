@@ -246,6 +246,7 @@ const LanguagePractice = (() => {
     solution.open = response.checked;
     showResult();
     form.append(fieldset, check, feedback, solution);
+    QuizKeyboard.attach(form, {scope: container});
     container.append(form, sourceDisclosure(question));
     const questions = questionsFor(active.test, active.subject);
     const index = questions.indexOf(question);

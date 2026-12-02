@@ -124,6 +124,7 @@ const PassageVocabQuiz = (() => {
         panel.querySelector(index === round.length ? ".passage-vocab-summary" : "legend").focus({preventScroll: true});
       }, "check-answer");
       next.hidden = true;
+      next.dataset.quizNext = "";
       form.addEventListener("submit", event => {
         event.preventDefault();
         if (results.length > index) return;
@@ -150,6 +151,7 @@ const PassageVocabQuiz = (() => {
         next.focus({preventScroll: true});
       });
       form.append(fieldset, check, feedback, explanation, next);
+      QuizKeyboard.attach(form, {scope: panel, priority: 1});
       panel.append(form);
     }
     panel.addEventListener("keydown", event => {

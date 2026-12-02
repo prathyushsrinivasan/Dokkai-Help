@@ -22,6 +22,12 @@ Open [http://localhost:8000](http://localhost:8000). You can also open `dist/ind
 
 Open a language section directly with a URL such as `#test-2-vocabulary` or `#test-3-grammar-q50`. Each exercise retains its original question number. Correct-answer progress and selected answers persist across reloads using browser-local storage; storage failures leave practice available in the current tab. Returning from flashcards restores the selected practice section.
 
+## Keyboard quiz controls
+
+In every multiple-choice quiz, press **1**, **2**, **3**, or **4** to select the corresponding option, then **Enter** to check it. The shortcuts work in reading questions, mock-test kanji/vocabulary/grammar practice, Kanji Quiz, 2500 Word Quiz, and passage vocabulary quizzes. Reading questions use the focused question, or the question nearest the visible reading area when none has focus. In the Kanji Quiz, 2500 Word Quiz, and passage vocabulary quizzes, press **Enter** again after checking to continue. Text fields, dropdowns, Japanese IME composition, and vocabulary-hint controls keep their normal keyboard behavior.
+
+Run `node scripts/check-quiz-keyboard.cjs` with the browser-check setup below to verify shortcuts, question targeting, saved selections, text entry, and IME behavior over HTTP and direct file access.
+
 ## Passage vocabulary quizzes
 
 Each passage has a **Vocabulary quiz** button in its toolbar. The quiz stays hidden until clicked and includes every distinct highlighted word in that passage, including tables and notes. Choose **Kanji → kana · Kana → English** for reading practice or **Japanese → English** for meanings. Every question has four options. Kana distractors use close sound variations and preserve printed kana endings; English distractors come from the passage glossary, favoring the same grammatical type and related topics while excluding overlapping meanings. Check an answer to reveal its reading and meaning, then continue to the score or retry missed words. Closing and reopening keeps the current quiz; changing passages starts with the quiz hidden. Vocabulary scores do not change passage-completion progress.
