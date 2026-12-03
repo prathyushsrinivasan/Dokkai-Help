@@ -326,6 +326,7 @@ const LanguagePractice = (() => {
   }
   function open(test, subject, number, focus = false) {
     closeGloss();
+    PassageVocabQuiz.hide();
     KanjiQuiz.hide();
     Vocab2500Quiz.hide();
     Flashcards.hide();

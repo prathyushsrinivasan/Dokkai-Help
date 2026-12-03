@@ -145,6 +145,7 @@ function visible() {
 
 function select(item, scroll = true, keepFocus = false) {
   closeGloss();
+  PassageVocabQuiz.hide();
   KanjiQuiz.hide();
   Vocab2500Quiz.hide();
   Flashcards.hide();
@@ -614,8 +615,23 @@ window.addEventListener("resize", positionGloss);
 window.addEventListener("scroll", positionGloss, {passive:true});
 let vocab2500ReturnHash = "#" + current.id;
 let kanjiReturnHash = "#" + current.id;
+let passageVocabReturnHash = "#" + current.id;
+function showAllPassageVocab() {
+  closeGloss();
+  ReadingTours.pause();
+  const practiceLink = document.querySelector("#reading-link");
+  const previousDestination = practiceLink.getAttribute("href");
+  if (previousDestination && previousDestination !== "#all-passage-vocab-quiz") passageVocabReturnHash = previousDestination;
+  Flashcards.hide();
+  LanguagePractice.hide();
+  KanjiQuiz.hide();
+  Vocab2500Quiz.hide();
+  PassageVocabQuiz.show();
+  practiceLink.setAttribute("href", passageVocabReturnHash);
+}
 function showVocab2500() {
   closeGloss();
+  PassageVocabQuiz.hide();
   KanjiQuiz.hide();
   const practiceLink = document.querySelector("#reading-link");
   const previousDestination = practiceLink.getAttribute("href");
@@ -630,6 +646,10 @@ function showVocab2500() {
   practiceLink.setAttribute("href", vocab2500ReturnHash);
 }
 window.addEventListener("hashchange", () => {
+  if (location.hash === "#all-passage-vocab-quiz") {
+    showAllPassageVocab();
+    return;
+  }
   if (location.hash === "#kanji-quiz") {
     showKanjiQuiz();
     return;
@@ -645,12 +665,14 @@ window.addEventListener("hashchange", () => {
   }
   Vocab2500Quiz.hide();
   KanjiQuiz.hide();
+  PassageVocabQuiz.hide();
   if (LanguagePractice.route()) return;
   test = 0;
   select(fromHash() || PASSAGES[0], false);
 });
 
 renderCatalog();
+PassageVocabQuiz.init(Object.values(readingCollections).flatMap(({items}) => items));
 renderPassage();
 Flashcards.init(() => current, Object.values(readingCollections).flatMap(value => value.items));
 document.querySelector('.study-navigation [data-subject="reading"]').href = "#" + current.id;
@@ -658,11 +680,13 @@ Vocab2500Quiz.init();
 KanjiQuiz.init();
 LanguagePractice.init();
 if (location.hash === "#flashcards") Flashcards.show();
+else if (location.hash === "#all-passage-vocab-quiz") showAllPassageVocab();
 else if (location.hash === "#vocab-2500") showVocab2500();
 else if (location.hash === "#kanji-quiz") showKanjiQuiz();
 
 function showKanjiQuiz() {
   closeGloss();
+  PassageVocabQuiz.hide();
   const practiceLink = document.querySelector("#reading-link");
   const previousDestination = practiceLink.getAttribute("href");
   if (previousDestination && previousDestination !== "#kanji-quiz") kanjiReturnHash = previousDestination;

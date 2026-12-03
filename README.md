@@ -32,7 +32,11 @@ Run `node scripts/check-quiz-keyboard.cjs` with the browser-check setup below to
 
 Each passage has a **Vocabulary quiz** button in its toolbar. The quiz stays hidden until clicked and includes every distinct highlighted word in that passage, including tables and notes. Choose **Kanji → kana · Kana → English** for reading practice or **Japanese → English** for meanings. Every question has four options. Kana distractors use close sound variations and preserve printed kana endings; English distractors come from the passage glossary, favoring the same grammatical type and related topics while excluding overlapping meanings. Check an answer to reveal its reading and meaning, then continue to the score or retry missed words. Closing and reopening keeps the current quiz; changing passages starts with the quiz hidden. Vocabulary scores do not change passage-completion progress.
 
-Run `node scripts/check-passage-vocab.cjs` to validate both modes across every passage, or add `--browser` with the browser-check setup below to check the interface and mobile layouts. `dist/passage-vocab-engine.js`, `dist/passage-vocab-quiz.js`, and `dist/passage-vocab-quiz.css` contain this feature.
+Each quiz word has a **star** and **trash** icon. Star a word to add it once to the separate **All passage vocab quiz** section in the header (`#all-passage-vocab-quiz`). That section supports both quiz modes, scoring, missed-word retry, and a saved-word list with the same controls. Unstarring removes a word from the saved collection while keeping it in its passage quizzes. Trash permanently excludes that word and reading from every passage vocab quiz, removes it from the saved collection and current rounds, and updates the word counts. The passage text and vocabulary hints remain available.
+
+Stars and removals persist across reloads in the same browser and origin using `n2-reading-room.passage-vocab.v1`; they do not sync across devices or between hosted and local copies. Storage failures display a notice and keep changes available in the current tab.
+
+Run `node scripts/check-passage-vocab.cjs` to validate both modes across every passage, or add `--browser` with the browser-check setup below to check the interface and mobile layouts. Run `node scripts/check-passage-vocab-library.cjs` for saved-word quizzes, permanent removals, reloads, navigation, and storage failures over HTTP and direct file access. `dist/passage-vocab-engine.js`, `dist/passage-vocab-quiz.js`, and `dist/passage-vocab-quiz.css` contain this feature.
 
 ## Personal flashcards
 
