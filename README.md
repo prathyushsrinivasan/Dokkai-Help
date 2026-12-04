@@ -62,6 +62,8 @@ The original six batches and their IDs remain unchanged. Supplementary words, ka
 
 The interface supports Japanese → English and English → Japanese, 100-entry rounds by default (with 10/25/50/all also available), shuffled questions and choices, checking with readings and source pages, scores, missed-word review/retry, and cumulative local progress. It preserves a round when leaving or reloading and keeps practice usable if saving fails. Quiz storage uses `n2-reading-room.vocab2500.session.v1` and `n2-reading-room.vocab2500.progress.v1`.
 
+Use **難 · Mark difficult** on a question or in the missed-word review to carry that word into every new round until you unmark it. Difficult words are extra: three marked words make a normal 100-word round contain 103 distinct questions, capped at the full bank. All questions are shuffled together, so difficult words can appear anywhere. Correct answers keep the mark. Expand **難 words** to see and unmark saved words at any time. Changing a mark preserves the current round; the change applies when starting another round. **Retry missed** includes all missed words from the completed round, including rounds larger than 100. Marks persist in the same browser and origin using `n2-reading-room.vocab2500.difficult.v1`; storage failures leave marks usable in the current tab.
+
 From the repository root:
 
 ```sh
@@ -74,6 +76,7 @@ node scripts/check-vocab-2500.cjs --tooling-only
 node scripts/check-vocab-2500.cjs --synthetic-browser
 node scripts/check-vocab-2500.cjs --data-only
 node scripts/check-vocab-2500.cjs          # production data plus HTTP/file browser checks
+node scripts/check-vocab-2500-difficult.cjs # difficult-word carry-over and saved marks over HTTP/file
 ```
 
 Browser commands use the same `READING_ROOM_URL`, `BROWSER_PATH`, and `NODE_PATH` settings as the existing checks. `--synthetic-browser` injects fabricated records into isolated browser contexts only; it does not create a production bank. The default and `--data-only` checks validate the production bank and its loading order. `dist/index.html` loads data → engine → quiz UI → app with deferred scripts, as described in [the integration handoff](docs/vocab-2500/INTEGRATION.md). There is no runtime JSON fetch or application build step; regenerate the data script after changing source batches.

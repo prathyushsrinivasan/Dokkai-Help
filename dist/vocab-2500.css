@@ -12,7 +12,7 @@
 .vocab-2500-label{font-size:12px;font-weight:700}
 .vocab-2500-select{width:100%;min-width:0;min-height:44px;border:1px solid var(--line,#e2dbcc);border-radius:6px;background:var(--paper,#f6f3eb);color:inherit;padding:10px;font:inherit}
 .vocab-2500-settings{margin-bottom:26px}
-.vocab-2500-settings-summary{width:fit-content;cursor:pointer;font-weight:700;color:var(--rust-dark,#8b3423);min-height:44px;padding-block:12px}
+.vocab-2500-settings-summary,.vocab-2500-difficult-summary{width:fit-content;cursor:pointer;font-weight:700;color:var(--rust-dark,#8b3423);min-height:44px;padding-block:12px}
 .vocab-2500-hint,.vocab-2500-welcome{font-size:13px;color:var(--sub,#666a60);line-height:1.8}
 .vocab-2500-hint{margin:12px 0 0}
 .vocab-2500-button,.vocab-2500-button-secondary{min-height:44px;max-width:100%;border:1px solid var(--green,#263e35);border-radius:6px;background:var(--green,#263e35);color:#fff8e8;padding:11px 18px;font:700 13px/1.5 var(--sans,system-ui,sans-serif);cursor:pointer;white-space:normal}
@@ -20,7 +20,7 @@
 .vocab-2500-button-secondary{background:var(--paper,#f6f3eb);color:var(--green,#263e35);border-color:#afb5a8}
 .vocab-2500-button-secondary:hover{background:#e9ecdf}
 .vocab-2500-button:disabled{opacity:.55;cursor:default}
-.vocab-2500-button:focus-visible,.vocab-2500-button-secondary:focus-visible,.vocab-2500-select:focus-visible,.vocab-2500-settings-summary:focus-visible,.vocab-2500-radio:focus-visible{outline:3px solid var(--rust,#a3412d);outline-offset:4px}
+.vocab-2500-button:focus-visible,.vocab-2500-button-secondary:focus-visible,.vocab-2500-select:focus-visible,.vocab-2500-settings-summary:focus-visible,.vocab-2500-difficult-summary:focus-visible,.vocab-2500-radio:focus-visible{outline:3px solid var(--rust,#a3412d);outline-offset:4px}
 .vocab-2500-question,.vocab-2500-results{border-top:1px solid var(--line,#e2dbcc);padding-top:24px}
 .vocab-2500-round-progress{display:block;width:100%;height:6px;margin-bottom:25px;accent-color:var(--green,#263e35)}
 .vocab-2500-choices{min-width:0;border:0;padding:0;margin:0 0 20px;display:grid;gap:10px}
@@ -49,5 +49,11 @@
 .vocab-2500-review{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .vocab-2500-review-item{border:1px solid var(--line,#e2dbcc);border-radius:7px;padding:18px;min-width:0}
 .vocab-2500-perfect{color:var(--green,#263e35);line-height:1.7}
+.vocab-2500-difficult-toggle{margin:0 0 18px}
+.vocab-2500-difficult-toggle[aria-pressed=true]{background:#f9e6dc;border-color:var(--rust,#a3412d);color:#71301f}
+.vocab-2500-difficult-library{margin-top:28px;border-top:1px solid var(--line,#e2dbcc);padding-top:12px}
+.vocab-2500-difficult-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.vocab-2500-difficult-item{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px;border:1px solid var(--line,#e2dbcc);border-radius:6px}
+.vocab-2500-difficult-word{flex:1 1 150px;min-width:0;font-family:var(--jp,serif);line-height:1.7}
 .vocab-2500-error{border-left:3px solid var(--rust,#a3412d);padding:12px 16px;background:#f9e6dc;color:#71301f;line-height:1.8}
 @media(max-width:600px){.vocab-2500-panel{margin-block:18px}.vocab-2500-review{grid-template-columns:1fr}.vocab-2500-setup{align-items:stretch}.vocab-2500-field{flex-basis:100%}.vocab-2500-actions{flex-direction:column}.vocab-2500-option{padding:12px;gap:10px}.vocab-2500-feedback{padding:15px}.vocab-2500-option-mark{flex-basis:100%;padding-left:28px}}

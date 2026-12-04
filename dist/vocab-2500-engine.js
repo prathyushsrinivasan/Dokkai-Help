@@ -5,6 +5,8 @@
  * safe choices, it throws an Error with code INSUFFICIENT_SAFE_DISTRACTORS,
  * direction, and entryIds (all affected eligible IDs). No prompts are silently
  * dropped. ids restricts prompts only; the full bank supplies distractors.
+ * carryIds adds eligible words on top of size, without duplicates. The complete
+ * question list is shuffled so carried words are mixed into the round.
  *
  * Ambiguity checks use the supplied written forms, kana variants, and English
  * senses (including delimited/parenthesized alternatives). They cannot infer
@@ -136,7 +138,7 @@
     if (!options || typeof options !== "object" || Array.isArray(options)) {
       throw new TypeError("Round options must be an object.");
     }
-    const { direction = "ja-en", size = 100, ids } = options;
+    const { direction = "ja-en", size = 100, ids, carryIds = [] } = options;
     if (!DIRECTIONS.has(direction)) throw new TypeError("Unknown quiz direction.");
     if (size !== "all" && (!Number.isSafeInteger(size) || size <= 0)) {
       throw new RangeError("size must be a positive integer or 'all'.");
@@ -145,7 +147,11 @@
     if (ids !== undefined && (!Array.isArray(ids) || Array.from(ids).some(id => !byId.has(id)))) {
       throw new TypeError("ids must be an array of IDs from the supplied entries.");
     }
+    if (!Array.isArray(carryIds) || Array.from(carryIds).some(id => !byId.has(id))) {
+      throw new TypeError("carryIds must be an array of IDs from the supplied entries.");
+    }
     const requested = ids === undefined ? null : new Set(ids);
+    const carriedIds = new Set(carryIds);
     const eligible = records.filter(record => !requested || requested.has(record.entry.id));
     const answerKey = direction === "ja-en" ? "englishKey" : "wordKey";
     const insufficient = [];
@@ -167,7 +173,10 @@
       error.entryIds = insufficient;
       throw error;
     }
-    const targets = shuffle(eligible, rng).slice(0, size === "all" ? eligible.length : size);
+    const carried = eligible.filter(record => carriedIds.has(record.entry.id));
+    let targets = shuffle(eligible.filter(record => !carriedIds.has(record.entry.id)), rng)
+      .slice(0, size === "all" ? eligible.length : size);
+    if (carried.length) targets = shuffle([...targets, ...carried], rng);
     const questions = targets.map(target => {
       const blocked = conflicts(target, indexes);
       const pool = records.filter(record => !blocked.has(record) && record[answerKey] !== target[answerKey]);

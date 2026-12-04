@@ -6,11 +6,14 @@
 globalThis.Vocab2500Quiz = (() => {
   const SESSION_KEY = "n2-reading-room.vocab2500.session.v1";
   const PROGRESS_KEY = "n2-reading-room.vocab2500.progress.v1";
+  const DIFFICULT_KEY = "n2-reading-room.vocab2500.difficult.v1";
   const sizes = [10, 25, 50, 100, "all"];
   let page, content, notice, summary, engine, entries, byId, signature;
   let compatibleSignatures = [];
   let state = {settings: {direction: "ja-en", size: 100}, round: null};
   let correctIds = new Set();
+  let difficultIds = new Set();
+  let difficultList, difficultSummary;
   let initialized = false;
   let ready = false;
   let storageFailed = false;
@@ -89,6 +92,14 @@ globalThis.Vocab2500Quiz = (() => {
     return value === signature || compatibleSignatures.includes(value);
   }
   function restore() {
+    const difficult = read(DIFFICULT_KEY);
+    if (difficult !== null) {
+      if (difficult && difficult.schemaVersion === 1 && compatibleSignature(difficult.datasetSignature) &&
+          Array.isArray(difficult.difficultIds) && difficult.difficultIds.length <= entries.length &&
+          difficult.difficultIds.every(id => typeof id === "string" && byId.has(id)) &&
+          new Set(difficult.difficultIds).size === difficult.difficultIds.length) difficultIds = new Set(difficult.difficultIds);
+      else restoreNotice = "Saved difficult words do not match this word bank and were reset.";
+    }
     const progress = read(PROGRESS_KEY);
     if (progress !== null) {
       if (progress && progress.schemaVersion === 1 && compatibleSignature(progress.datasetSignature) &&
@@ -121,21 +132,72 @@ globalThis.Vocab2500Quiz = (() => {
     notice.hidden = !messages.length;
   }
   function persist() {
-    // Attempt each key separately so one failed write cannot prevent the other.
+    // Attempt each key separately so one failed write cannot prevent the others.
     for (const [key, value] of [[SESSION_KEY, {...state, schemaVersion: 1, datasetSignature: signature}],
-      [PROGRESS_KEY, {schemaVersion: 1, datasetSignature: signature, correctIds: [...correctIds]}]]) {
+      [PROGRESS_KEY, {schemaVersion: 1, datasetSignature: signature, correctIds: [...correctIds]}],
+      [DIFFICULT_KEY, {schemaVersion: 1, datasetSignature: signature, difficultIds: [...difficultIds]}]]) {
       try { localStorage.setItem(key, JSON.stringify(value)); }
       catch { storageFailed = true; }
     }
     updateNotice();
   }
   function updateSummary() {
-    summary.textContent = entries.length.toLocaleString() + " book entries · " + correctIds.size.toLocaleString() + " answered correctly across rounds";
+    summary.textContent = entries.length.toLocaleString() + " book entries · " + correctIds.size.toLocaleString() +
+      " answered correctly across rounds · " + difficultIds.size.toLocaleString() + " marked 難";
+  }
+  function toggleDifficult(id) {
+    const active = document.activeElement;
+    if (difficultIds.has(id)) difficultIds.delete(id);
+    else difficultIds.add(id);
+    persist();
+    updateSummary();
+    updateDifficultWords();
+    content.querySelectorAll(".vocab-2500-difficult-toggle").forEach(control => {
+      const marked = difficultIds.has(control.dataset.entryId);
+      control.textContent = marked ? "難 · Marked difficult" : "難 · Mark difficult";
+      control.setAttribute("aria-pressed", String(marked));
+    });
+    if (active && !active.isConnected) focus(difficultSummary);
+  }
+  function difficultToggle(id) {
+    const marked = difficultIds.has(id);
+    const control = button(marked ? "難 · Marked difficult" : "難 · Mark difficult", () => toggleDifficult(id), true);
+    control.classList.add("vocab-2500-difficult-toggle");
+    control.dataset.entryId = id;
+    control.setAttribute("aria-pressed", String(marked));
+    control.title = "Keep this word in every new round until you unmark it";
+    return control;
+  }
+  function updateDifficultWords() {
+    if (!difficultList) return;
+    difficultSummary.textContent = "難 words (" + difficultIds.size + ")";
+    difficultList.replaceChildren();
+    for (const id of difficultIds) {
+      const entry = byId.get(id);
+      const item = node("li", "difficult-item");
+      const word = node("span", "difficult-word", entry.word + " · " + entry.reading);
+      word.lang = "ja";
+      const remove = button("Unmark 難", () => toggleDifficult(id), true);
+      remove.setAttribute("aria-label", "Unmark 難: " + entry.word);
+      remove.dataset.entryId = id;
+      item.append(word, remove);
+      difficultList.append(item);
+    }
+    if (!difficultIds.size) difficultList.append(node("li", "hint", "No difficult words marked yet."));
+  }
+  function difficultWordsView() {
+    const details = node("details", "difficult-library");
+    difficultSummary = node("summary", "difficult-summary");
+    difficultList = node("ul", "difficult-list");
+    details.append(difficultSummary, node("p", "hint", "These words stay in every new round, even after a correct answer. Unmark a word when you no longer want to carry it over."), difficultList);
+    updateDifficultWords();
+    return details;
   }
   function startRound(ids) {
     roundError = "";
     try {
-      const round = engine.createRound(entries, {...state.settings, ...(ids ? {ids} : {})});
+      const round = engine.createRound(entries, {...state.settings,
+        ...(ids ? {ids, size: "all"} : {carryIds: [...difficultIds]})});
       if (!round || !Array.isArray(round.questions) || !round.questions.length || !engine.validateRound(round, entries)) {
         throw new Error("The engine did not return a valid round.");
       }
@@ -192,7 +254,7 @@ globalThis.Vocab2500Quiz = (() => {
     });
     const wrapper = node(state.round ? "details" : "div", "settings");
     if (state.round) wrapper.append(node("summary", "settings-summary", "Set up a different round"));
-    wrapper.append(form, node("p", "hint", "Each entry appears once per round. Choices are shuffled. Your total progress carries over to new rounds."));
+    wrapper.append(form, node("p", "hint", "Mark a word 難 to carry it into every new round until you unmark it. Difficult words are added on top of your round size, up to the full bank. All questions and choices are shuffled, with no duplicate entries."));
     return wrapper;
   }
   function entryDetails(entry) {
@@ -265,7 +327,7 @@ globalThis.Vocab2500Quiz = (() => {
       render("feedback");
     });
     QuizKeyboard.attach(form, {scope: section});
-    section.append(meta, progress, form);
+    section.append(meta, progress, difficultToggle(question.entryId), form);
     if (checked) {
       const feedback = node("div", "feedback");
       const correct = state.selected === question.correctIndex;
@@ -301,7 +363,7 @@ globalThis.Vocab2500Quiz = (() => {
         const item = node("li", "review-item");
         const questionIndex = state.round.questions.findIndex(question => question.entryId === id);
         const question = state.round.questions[questionIndex];
-        item.append(entryDetails(byId.get(id)), node("p", "chosen", "Your answer: " + question.options[state.answers[questionIndex]].text));
+        item.append(entryDetails(byId.get(id)), node("p", "chosen", "Your answer: " + question.options[state.answers[questionIndex]].text), difficultToggle(id));
         review.append(item);
       }
       result.append(review);
@@ -320,6 +382,7 @@ globalThis.Vocab2500Quiz = (() => {
     }
     if (state.round) content.append(state.position === state.round.questions.length ? resultsView() : questionView());
     else content.append(node("p", "welcome", "Choose a direction and round size to begin. Readings, meanings, and source pages appear after you check an answer."));
+    content.append(difficultWordsView());
     const selectors = {question: "#vocab-2500-prompt", feedback: "#vocab-2500-feedback-title", results: "#vocab-2500-results-title", error: "#vocab-2500-error"};
     if (target && !page.hidden) {
       const element = content.querySelector(selectors[target]);

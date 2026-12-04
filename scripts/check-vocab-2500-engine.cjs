@@ -97,6 +97,44 @@ test("retry IDs restrict prompts only, deduplicate, and cap to eligible prompts"
   assert.equal(engine.createRound(bank, { ids: [], size: "all" }).questions.length, 0);
 });
 
+test("carried words are additional, unique and shuffled among regular questions", () => {
+  const large = Array.from({length: 140}, (_, i) =>
+    entry("carry-" + i, "架空復習語" + i, ["synthetic carry sense " + i]));
+  const carryIds = freeze([large[0].id, large[1].id, large[2].id, large[0].id]);
+  for (const direction of ["ja-en", "en-ja"]) {
+    const orders = new Set();
+    for (let seed = 0; seed < 5; seed++) {
+      const round = engine.createRound(large, {direction, size: 100, carryIds}, seeded(seed));
+      const ids = plain(round.questions.map(question => question.entryId));
+      assert.equal(ids.length, 103, "100 regular words plus three distinct carried words");
+      assert.equal(ids.filter(id => !carryIds.includes(id)).length, 100);
+      for (const id of carryIds) assert.equal(ids.filter(value => value === id).length, 1);
+      assert.ok(ids.slice(0, 100).some(id => carryIds.includes(id)), "Carried words are not appended as a block");
+      assert.ok(ids.slice(100).some(id => !carryIds.includes(id)));
+      orders.add(ids.join(","));
+      assertMembership(round, large);
+      assert.deepEqual(plain(round), plain(engine.createRound(large, {direction, size: 100, carryIds}, seeded(seed))));
+    }
+    assert.equal(orders.size, 5, "Different seeds shuffle the combined round");
+  }
+});
+
+test("carry-over caps at the bank and respects prompt restrictions", () => {
+  const carryIds = bank.slice(0, 5).map(record => record.id);
+  for (const size of [10, 100, "all"]) {
+    const round = engine.createRound(bank, {size, carryIds}, seeded(18));
+    assert.equal(round.questions.length, size === 10 ? 15 : bank.length);
+    assertMembership(round, bank);
+  }
+  const allCarried = engine.createRound(bank, {size: 10, carryIds: bank.map(record => record.id)}, seeded(19));
+  assert.equal(allCarried.questions.length, bank.length);
+  assertMembership(allCarried, bank);
+  const ids = [bank[0].id, bank[10].id];
+  const retry = engine.createRound(bank, {size: "all", ids, carryIds}, seeded(20));
+  assert.deepEqual(plain(retry.questions.map(question => question.entryId).sort()), ids.slice().sort());
+  assertMembership(retry, bank);
+});
+
 const aliases = [
   entry("target", "架空標的／架空別形", ["to gather; assemble", "collect (bring together)"], "かくうひょうてき"),
   entry("same-word", "架空標的", ["separate synthetic sense"]),
@@ -276,7 +314,9 @@ test("invalid banks/options/RNG fail explicitly and frozen inputs remain untouch
   }
   for (const options of [null, [], { direction: "wrong" }, { size: 0 }, { size: -1 },
     { size: 1.5 }, { size: NaN }, { size: "10" }, { size: Infinity },
-    { ids: "synthetic-1" }, { ids: ["missing"] }, { ids: [null] }, { ids: Array(1) }]) {
+    { ids: "synthetic-1" }, { ids: ["missing"] }, { ids: [null] }, { ids: Array(1) },
+    { carryIds: null }, { carryIds: "synthetic-1" }, { carryIds: ["missing"] },
+    { carryIds: [null] }, { carryIds: Array(1) }]) {
     assert.throws(() => engine.createRound(bank, options));
   }
   for (const value of [-0.1, 1, Infinity, NaN, "0", undefined]) {
