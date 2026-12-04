@@ -60,7 +60,9 @@ The header's **2500 Word Quiz** link opens `#vocab-2500`, separate from personal
 
 The original six batches and their IDs remain unchanged. Supplementary words, kana readings, original English glosses, and source references are maintained in `docs/vocab-2500/supplementary.tsv`, with source provenance and review details in [SUPPLEMENTARY.md](docs/vocab-2500/SUPPLEMENTARY.md). Source-related synonyms are excluded as competing choices even when their English glosses differ. The expansion preserves saved correct-entry progress from the original bank and restores an old active round if it remains valid under the expanded choice safeguards.
 
-Click **NEW** to open the quiz setup, choose **Quiz direction** and **Questions per round**, then click **Start quiz**. **Cancel** or Escape closes setup and keeps the current round. The interface supports Japanese → English and English → Japanese, 100-entry rounds by default (with 10/25/50/all also available), shuffled questions and choices, checking with readings and source pages, scores, missed-word review/retry, and cumulative local progress. It preserves a round when leaving or reloading and keeps practice usable if saving fails. Quiz storage uses `n2-reading-room.vocab2500.session.v1` and `n2-reading-room.vocab2500.progress.v1`.
+Click **NEW** to open the quiz setup, choose **Quiz direction** and **Questions per round**, then click **Start quiz**. **Cancel** or Escape closes setup and keeps the current round. The interface supports Japanese → English, English → Japanese, and Japanese → Kana, 100-entry rounds by default (with 10/25/50/all also available), shuffled questions and choices, checking with readings and source pages, scores, missed-word review/retry, and cumulative local progress. It preserves a round when leaving or reloading and keeps practice usable if saving fails. Quiz storage uses `n2-reading-room.vocab2500.session.v1` and `n2-reading-room.vocab2500.progress.v1`.
+
+Japanese → Kana uses close reading distractors: alternative on’yomi, voicing/handakuten, long vowels, small kana, and similar consonants. Written kana endings and grammatical suffixes stay fixed across choices. Known source and dictionary alternatives are excluded from wrong answers. [Kana quiz details](docs/vocab-2500/KANA.md) describe the reading guards and rebuild process.
 
 Use **難** on a question or in the missed-word review to carry that word into every new round until you unmark it. Difficult words are extra: three marked words make a normal 100-word round contain 103 distinct questions, capped at the full bank. All questions are shuffled together, so difficult words can appear anywhere. Correct answers keep the mark. Expand **難 words** to see and unmark saved words at any time. Changing a mark preserves the current round; the change applies when starting another round. **Retry missed** includes all missed words from the completed round, including rounds larger than 100. Marks persist in the same browser and origin using `n2-reading-room.vocab2500.difficult.v1`; storage failures leave marks usable in the current tab.
 
@@ -70,6 +72,8 @@ From the repository root:
 node scripts/build-vocab-2500.cjs          # validate all source inputs and generate the bank
 node scripts/build-vocab-2500.cjs --check  # check inputs and detect a stale generated bank
 node scripts/check-vocab-2500-engine.cjs   # deterministic engine checks with synthetic data
+node scripts/check-vocab-2500-kana.cjs     # kana distractors and all 2,530 prompts
+node scripts/check-vocab-2500-kana.cjs --browser # kana setup, keyboard, reload and retry over HTTP/file
 node scripts/check-vocab-2500-supplementary.cjs # source inventory, stable IDs and original-bank preservation
 node scripts/check-vocab-2500-supplementary.cjs --browser # original-bank progress/round migration over HTTP and file://
 node scripts/check-vocab-2500.cjs --tooling-only

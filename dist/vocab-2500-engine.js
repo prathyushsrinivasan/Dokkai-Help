@@ -7,6 +7,9 @@
  * dropped. ids restricts prompts only; the full bank supplies distractors.
  * carryIds adds eligible words on top of size, without duplicates. The complete
  * question list is shuffled so carried words are mixed into the round.
+ * ja-kana generates close readings, preserving written kana and verb endings.
+ * Its synthetic wrong options have entryId: null; the correct option retains
+ * the prompt ID. Optional entry.readingVariants guards dictionary alternatives.
  *
  * Ambiguity checks use the supplied written forms, kana variants, and English
  * senses (including delimited/parenthesized alternatives). They cannot infer
@@ -17,7 +20,7 @@
 (function (root) {
   "use strict";
 
-  const DIRECTIONS = new Set(["ja-en", "en-ja"]);
+  const DIRECTIONS = new Set(["ja-en", "en-ja", "ja-kana"]);
   const nonempty = value => typeof value === "string" && value.trim().length > 0;
   const normalize = value => value.normalize("NFKC").toLowerCase()
     .replace(/[‘’]/gu, "'").replace(/[“”]/gu, '"')
@@ -25,6 +28,140 @@
   const kana = value => normalize(value).replace(/[ァ-ヶ]/gu,
     character => String.fromCharCode(character.charCodeAt(0) - 0x60));
   const overlaps = (left, right) => [...left].some(value => right.has(value));
+
+  // Common alternative on'yomi (Agency for Cultural Affairs' 常用漢字表).
+  // Only replace an anchored reading at the edge of its written kanji run.
+  const ON_READINGS = {
+    生: ["せい", "しょう"], 人: ["じん", "にん"], 日: ["にち", "じつ"],
+    月: ["げつ", "がつ"], 大: ["だい", "たい"], 行: ["こう", "ぎょう"],
+    上: ["じょう", "しょう"], 下: ["か", "げ"], 重: ["じゅう", "ちょう"],
+    正: ["せい", "しょう"], 性: ["せい", "しょう"], 成: ["せい", "じょう"],
+    明: ["めい", "みょう"], 神: ["しん", "じん"], 力: ["りょく", "りき"],
+    工: ["こう", "く"], 業: ["ぎょう", "ごう"], 楽: ["がく", "らく"],
+    悪: ["あく", "お"], 金: ["きん", "こん"], 文: ["ぶん", "もん"],
+    外: ["がい", "げ"], 物: ["ぶつ", "もつ"], 心: ["しん"],
+    読: ["どく", "とく"], 納: ["のう", "なっ"], 目: ["もく", "ぼく"]
+  };
+  const VOICING = ["かが", "きぎ", "くぐ", "けげ", "こご", "さざ", "しじ", "すず", "せぜ", "そぞ",
+    "ただ", "ちぢ", "つづ", "てで", "とど", "はばぱ", "ひびぴ", "ふぶぷ", "へべぺ", "ほぼぽ"];
+  const VOWEL_ROWS = ["あかさたなはまやらわがざだばぱ", "いきしちにひみりぎじぢびぴ",
+    "うくすつぬふむゆるぐずづぶぷ", "えけせてねへめれげぜでべぺ", "おこそとのほもよろをごぞどぼぽ"];
+
+  function readingForm(value) {
+    return kana(value).replace(/〈([^〉]*)〉/gu, (_, suffix) => suffix.split(/[／/]/u)[0])
+      .replace(/[\[\]]/gu, "").split(/[／/、,;|\n]/u)[0].trim()
+      .replace(/^(.+)\(\1\)$/u, "$1");
+  }
+
+  function readingVariants(value) {
+    // Expand optional kana/grammar before splitting complete alternatives.
+    const expanded = kana(value).replace(/〈([^〉]*)〉/gu, (_, suffix) => "{" + suffix + "}");
+    let forms = [expanded];
+    for (let step = 0; step < 8 && forms.some(form => /[\[{]/u.test(form)); step++) {
+      forms = forms.flatMap(form => {
+        const match = /\[([^\]]*)\]|\{([^}]*)\}/u.exec(form);
+        if (!match) return [form];
+        return ["", ...(match[1] ?? match[2]).split(/[／/]/u)].map(part =>
+          form.slice(0, match.index) + part + form.slice(match.index + match[0].length));
+      });
+    }
+    return new Set(forms.flatMap(form => [...alternatives(form, false), readingForm(form)]));
+  }
+
+  function readingSpans(record) {
+    const text = readingForm(record.entry.reading);
+    const word = readingForm(record.entry.word);
+    const tokens = word.match(/[\p{Script=Han}々]+|[^\p{Script=Han}々]+/gu) || [];
+    const escape = value => value.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
+    if (/\p{Script=Han}/u.test(word)) {
+      const pattern = tokens.map(token => /\p{Script=Han}/u.test(token) ? "([ぁ-ゖー]+)" : "(" + escape(token) + ")").join("");
+      const match = new RegExp("^" + pattern + "$", "u").exec(text);
+      if (match) {
+        let offset = 0;
+        const spans = [];
+        tokens.forEach((token, index) => {
+          const end = offset + match[index + 1].length;
+          if (/\p{Script=Han}/u.test(token)) spans.push({start: offset, end, word: token});
+          offset = end;
+        });
+        return {text, spans};
+      }
+    }
+    // Kana-only words and exceptional spellings still keep their grammatical
+    // suffix and dictionary-form verb ending; punctuation is never mutated.
+    const grammar = /〈([^〉]*)〉/u.exec(record.entry.word);
+    const writtenSuffix = /\p{Script=Han}/u.test(word) ? /[ぁ-ゖー]+$/u.exec(word)?.[0] : "";
+    const suffix = grammar ? readingForm(grammar[1]) : writtenSuffix || /[うくぐすつぬぶむる]$/u.exec(word)?.[0] || "";
+    const end = suffix && text.endsWith(suffix) ? text.length - suffix.length : text.length;
+    return {text, spans: [...text.slice(0, end).matchAll(/[ぁ-ゖー]+/gu)]
+      .map(match => ({start: match.index, end: match.index + match[0].length, word: ""}))};
+  }
+
+  function kanaPool(target, indexes) {
+    const {text, spans} = readingSpans(target);
+    const accepted = new Set(readingVariants(target.entry.reading));
+    const sameWords = new Set([target]);
+    for (const word of target.words) for (const record of indexes.words.get(word) || []) sameWords.add(record);
+    for (const record of sameWords) {
+      for (const reading of [record.entry.reading, ...(record.entry.readingVariants || [])]) {
+        for (const variant of readingVariants(reading)) accepted.add(variant);
+      }
+    }
+    const seen = new Set([text]);
+    const pools = {on: [], sound: [], fallback: []};
+    function add(start, end, replacement, kind) {
+      const candidate = text.slice(0, start) + replacement + text.slice(end);
+      if (seen.has(candidate) || accepted.has(candidate) || /^[ゃゅょっー]/u.test(candidate)) return;
+      seen.add(candidate);
+      pools[kind].push(candidate);
+    }
+    for (const span of spans) {
+      const stem = text.slice(span.start, span.end);
+      for (const [character, atStart] of [[span.word[0], true], [span.word.at(-1), false]]) {
+        const readings = ON_READINGS[character] || [];
+        for (const from of readings) {
+          if (!(atStart ? stem.startsWith(from) : stem.endsWith(from))) continue;
+          const start = atStart ? span.start : span.end - from.length;
+          for (const to of readings) if (to !== from) add(start, start + from.length, to, "on");
+        }
+      }
+      for (let index = span.start; index < span.end; index++) {
+        const character = text[index];
+        for (const group of VOICING) if (group.includes(character)) {
+          for (const to of group) if (to !== character) add(index, index + 1, to, "sound");
+        }
+        if (/[ゃゅょ]/u.test(character)) {
+          for (const to of "ゃゅょ") if (to !== character) add(index, index + 1, to, "sound");
+        }
+        const previous = text[index - 1];
+        const oVowel = /[おこそとのほもよろごぞどぼぽょ]/u.test(previous);
+        const eVowel = /[えけせてねへめれげぜでべぺ]/u.test(previous);
+        if (index > span.start && ((character === "う" && (oVowel || /[うくすつぬふむゆるぐずづぶぷゅ]/u.test(previous))) ||
+            (character === "い" && (eVowel || /[いきしちにひみりぎじぢびぴ]/u.test(previous))) || character === "ー")) {
+          add(index, index + 1, "", "sound");
+          if (character === "う" && oVowel) add(index, index + 1, "お", "sound");
+          if (character === "い" && eVowel) add(index, index + 1, "え", "sound");
+        }
+        if (character === "っ" && index > span.start) add(index, index + 1, "つ", "sound");
+        if (character === "つ" && index > span.start && /[かきくけこさしすせそたちつてとはひふへほぱぴぷぺぽ]/u.test(text[index + 1] || "")) {
+          add(index, index + 1, "っ", "sound");
+        }
+      }
+    }
+    // Sparse stems (e.g. 見る) need additional close consonant confusions.
+    // Change a whole mora's leading kana, keeping small ゃ/ゅ/ょ attached.
+    if (pools.on.length + pools.sound.length < 6) for (const span of spans) {
+      for (let index = span.start; index < span.end; index++) {
+        const row = VOWEL_ROWS.find(row => row.includes(text[index]));
+        if (!row) continue;
+        for (const to of row) {
+          if (/[ゃゅょ]/u.test(text[index + 1] || "") && !/[きしちにひみりぎじびぴ]/u.test(to)) continue;
+          if (to !== text[index]) add(index, index + 1, to, "fallback");
+        }
+      }
+    }
+    return {text, ...pools};
+  }
 
   function alternatives(value, english) {
     const result = new Set();
@@ -57,6 +194,10 @@
         throw new TypeError("Each entry needs an id, word, reading, and nonempty meanings.");
       }
       if (byId.has(entry.id)) throw new TypeError("Duplicate entry ID: " + entry.id);
+      if (entry.readingVariants !== undefined && (!Array.isArray(entry.readingVariants) ||
+          !Array.from(entry.readingVariants).every(nonempty))) {
+        throw new TypeError("readingVariants must be an array of nonempty readings.");
+      }
       const words = alternatives(entry.word, false);
       const readings = alternatives(entry.reading, false);
       const meanings = new Set(entry.meanings.flatMap(meaning => [...alternatives(meaning, true)]));
@@ -100,6 +241,7 @@
   }
 
   function display(record, direction, prompt) {
+    if (direction === "ja-kana") return prompt ? record.entry.word : readingForm(record.entry.reading);
     return (direction === "ja-en") === prompt ? record.entry.word : record.english;
   }
 
@@ -154,9 +296,16 @@
     const carriedIds = new Set(carryIds);
     const eligible = records.filter(record => !requested || requested.has(record.entry.id));
     const answerKey = direction === "ja-en" ? "englishKey" : "wordKey";
+    const kanaPools = new Map();
     const insufficient = [];
     // Check EVERY eligible prompt, even for a small round, to expose coverage gaps.
     for (const target of eligible) {
+      if (direction === "ja-kana") {
+        const pool = kanaPool(target, indexes);
+        kanaPools.set(target, pool);
+        if (pool.on.length + pool.sound.length + pool.fallback.length < 3) insufficient.push(target.entry.id);
+        continue;
+      }
       const blocked = conflicts(target, indexes);
       const distinct = new Set([target[answerKey]]);
       for (const record of records) {
@@ -178,6 +327,18 @@
       .slice(0, size === "all" ? eligible.length : size);
     if (carried.length) targets = shuffle([...targets, ...carried], rng);
     const questions = targets.map(target => {
+      if (direction === "ja-kana") {
+        const pool = kanaPools.get(target);
+        // Include an alternative on'yomi when available, then prioritize close
+        // sound changes. Generated distractors have no source-entry identity.
+        const on = shuffle(pool.on, rng);
+        const sound = shuffle(pool.sound, rng);
+        const choices = [...on.slice(0, 1), ...sound, ...on.slice(1), ...shuffle(pool.fallback, rng)].slice(0, 3);
+        const options = shuffle([{entryId: target.entry.id, text: pool.text},
+          ...choices.map(text => ({entryId: null, text}))], rng);
+        return {entryId: target.entry.id, prompt: target.entry.word, options,
+          correctIndex: options.findIndex(option => option.entryId === target.entry.id)};
+      }
       const blocked = conflicts(target, indexes);
       const pool = records.filter(record => !blocked.has(record) && record[answerKey] !== target[answerKey]);
       const choices = [target];
@@ -216,8 +377,9 @@
       const optionIds = new Set();
       const texts = new Set();
       for (const option of question.options) {
-        if (!option || typeof option !== "object" || Array.isArray(option) || !nonempty(option.entryId) ||
-            !nonempty(option.text) || optionIds.has(option.entryId) ||
+        if (!option || typeof option !== "object" || Array.isArray(option) ||
+            (round.direction === "ja-kana" ? option.entryId !== null && option.entryId !== question.entryId : !nonempty(option.entryId)) ||
+            !nonempty(option.text) || (option.entryId !== null && optionIds.has(option.entryId)) ||
             texts.has(normalize(option.text))) return false;
         optionIds.add(option.entryId);
         texts.add(normalize(option.text));
@@ -252,10 +414,18 @@
   function validateRound(round, entries) {
     try {
       if (!wellFormed(round)) return false;
-      const { byId } = prepare(entries);
+      const { byId, indexes } = prepare(entries);
       for (const question of round.questions) {
         const target = byId.get(question.entryId);
         if (!target || question.prompt !== display(target, round.direction, true)) return false;
+        if (round.direction === "ja-kana") {
+          if (question.options[question.correctIndex].text !== display(target, round.direction, false)) return false;
+          const pool = kanaPool(target, indexes);
+          const allowed = new Set([...pool.on, ...pool.sound, ...pool.fallback]);
+          if (question.options.some((option, index) => index !== question.correctIndex &&
+              (option.entryId !== null || !allowed.has(option.text)))) return false;
+          continue;
+        }
         for (const option of question.options) {
           const record = byId.get(option.entryId);
           if (!record || option.text !== display(record, round.direction, false) ||

@@ -159,6 +159,20 @@ function readInputs(root = ROOT) {
 function build({root = ROOT, check = false} = {}) {
   const {index, batches, audits, supplementary} = readInputs(root);
   const result = assemble(index, batches, audits, supplementary);
+  const variantsFile = path.join(root, "docs", "vocab-2500", "reading-variants.json");
+  if (root === ROOT || fs.existsSync(variantsFile)) {
+    const source = JSON.parse(fs.readFileSync(variantsFile, "utf8"));
+    requireThat(source.schemaVersion === 1 && source.variants && typeof source.variants === "object" &&
+      !Array.isArray(source.variants), "Invalid accepted-reading source");
+    const words = new Set(result.dataset.entries.map(entry => entry.word));
+    for (const [word, readings] of Object.entries(source.variants)) {
+      requireThat(words.has(word) && Array.isArray(readings) && readings.length &&
+        readings.every(reading => typeof reading === "string" && /^[\p{Script=Hiragana}ー]+$/u.test(reading)),
+      "Invalid accepted readings for " + word);
+    }
+    result.dataset.entries = result.dataset.entries.map(entry => Object.hasOwn(source.variants, entry.word) ?
+      {...entry, readingVariants: source.variants[entry.word]} : entry);
+  }
   const script = serialize(result.dataset);
   const output = path.join(root, "dist", "vocab-2500-data.js");
   if (check) {

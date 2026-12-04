@@ -19,6 +19,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s5d58e02b76cf",
         "s5fe46a8ec4c0"
+      ],
+      "readingVariants": [
+        "いっけ"
       ]
     },
     {
@@ -293,6 +296,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         13
+      ],
+      "readingVariants": [
+        "ほおっておく",
+        "ほっておく"
       ]
     },
     {
@@ -443,6 +450,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         15
+      ],
+      "readingVariants": [
+        "すあい"
       ]
     },
     {
@@ -457,6 +467,16 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         15
+      ],
+      "readingVariants": [
+        "え",
+        "えに",
+        "えにし",
+        "ふち",
+        "へり",
+        "ゆかり",
+        "よし",
+        "よすが"
       ]
     },
     {
@@ -566,6 +586,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         16
+      ],
+      "readingVariants": [
+        "ぶちあける"
       ]
     },
     {
@@ -772,6 +795,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         18
+      ],
+      "readingVariants": [
+        "はつたいめん"
       ]
     },
     {
@@ -834,6 +860,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         18
+      ],
+      "readingVariants": [
+        "たいか",
+        "たいけ"
       ]
     },
     {
@@ -1015,6 +1045,12 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         20
+      ],
+      "readingVariants": [
+        "こみにけーしょん",
+        "こみにゅけーしょん",
+        "こみゅにけいしょん",
+        "こみゅにーけーしょん"
       ]
     },
     {
@@ -1132,6 +1168,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         21
+      ],
+      "readingVariants": [
+        "ごと"
       ]
     },
     {
@@ -1181,6 +1220,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s0b4491a4db33",
         "sc8f824d913b9"
+      ],
+      "readingVariants": [
+        "まな"
       ]
     },
     {
@@ -1199,6 +1241,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s9c4fa106497d",
         "sd5bdaa787c64"
+      ],
+      "readingVariants": [
+        "どし"
       ]
     },
     {
@@ -1242,6 +1287,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         22
+      ],
+      "readingVariants": [
+        "えん"
       ]
     },
     {
@@ -1319,6 +1367,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "saf3dc2948eb1"
+      ],
+      "readingVariants": [
+        "ちらと"
       ]
     },
     {
@@ -1500,6 +1551,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         25
+      ],
+      "readingVariants": [
+        "さだめ"
       ]
     },
     {
@@ -1590,6 +1644,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         27,
         28
+      ],
+      "readingVariants": [
+        "よける"
       ]
     },
     {
@@ -1782,6 +1839,12 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "saf2da827e261"
+      ],
+      "readingVariants": [
+        "しょう",
+        "せえ",
+        "そう",
+        "まつりごと"
       ]
     },
     {
@@ -1989,6 +2052,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         31
+      ],
+      "readingVariants": [
+        "あだびと",
+        "ひと"
       ]
     },
     {
@@ -2134,6 +2201,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s3fccf7d49fb6",
         "sfa1301e737b5"
+      ],
+      "readingVariants": [
+        "わがいえ"
       ]
     },
     {
@@ -2218,6 +2288,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         35
+      ],
+      "readingVariants": [
+        "あきま"
       ]
     },
     {
@@ -2249,6 +2322,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         36,
         37
+      ],
+      "readingVariants": [
+        "てめえ"
       ]
     },
     {
@@ -2333,6 +2409,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         36,
         37
+      ],
+      "readingVariants": [
+        "ちょうじする"
       ]
     },
     {
@@ -2447,6 +2526,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         39
+      ],
+      "readingVariants": [
+        "ひとや"
       ]
     },
     {
@@ -2508,6 +2590,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         39
+      ],
+      "readingVariants": [
+        "おおがね"
       ]
     },
     {
@@ -2556,6 +2641,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s5e39d3630157"
+      ],
+      "readingVariants": [
+        "くくむ"
       ]
     },
     {
@@ -2856,6 +2944,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         43
+      ],
+      "readingVariants": [
+        "ぼりうむ",
+        "ゔぉりゅーむ"
       ]
     },
     {
@@ -2899,6 +2991,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         44
+      ],
+      "readingVariants": [
+        "いちど"
       ]
     },
     {
@@ -2914,6 +3009,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         44
+      ],
+      "readingVariants": [
+        "うぶ"
       ]
     },
     {
@@ -3004,6 +3102,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         45
+      ],
+      "readingVariants": [
+        "おーだする"
       ]
     },
     {
@@ -3052,6 +3153,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s2ef05ba2c5c2"
+      ],
+      "readingVariants": [
+        "ゔぁいきんぐ"
       ]
     },
     {
@@ -3066,6 +3170,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         46
+      ],
+      "readingVariants": [
+        "とれー"
       ]
     },
     {
@@ -3080,6 +3187,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         46
+      ],
+      "readingVariants": [
+        "き"
       ]
     },
     {
@@ -3144,6 +3254,15 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s32e3be150c70",
         "s8a671c1fee8f"
+      ],
+      "readingVariants": [
+        "いく",
+        "うぶ",
+        "き",
+        "しょう",
+        "せい",
+        "なまり",
+        "ふ"
       ]
     },
     {
@@ -3646,6 +3765,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         52
+      ],
+      "readingVariants": [
+        "みもの"
       ]
     },
     {
@@ -3662,6 +3784,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         52
+      ],
+      "readingVariants": [
+        "つび",
+        "つぼ",
+        "りゅう"
       ]
     },
     {
@@ -3718,6 +3845,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         53
+      ],
+      "readingVariants": [
+        "としつき"
       ]
     },
     {
@@ -3732,6 +3862,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         53
+      ],
+      "readingVariants": [
+        "がっぴ"
       ]
     },
     {
@@ -3763,6 +3896,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         53
+      ],
+      "readingVariants": [
+        "きょう",
+        "こんじつ",
+        "こんち"
       ]
     },
     {
@@ -3807,6 +3945,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         54
+      ],
+      "readingVariants": [
+        "としなか",
+        "ねんちゅう",
+        "ねんぢゅう"
       ]
     },
     {
@@ -3835,6 +3978,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         54
+      ],
+      "readingVariants": [
+        "ひなか"
       ]
     },
     {
@@ -3895,6 +4041,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         54
+      ],
+      "readingVariants": [
+        "きんきん"
       ]
     },
     {
@@ -3909,6 +4058,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         55
+      ],
+      "readingVariants": [
+        "ごにち"
       ]
     },
     {
@@ -3938,6 +4090,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "暮らし",
       "pdfPages": [
         55
+      ],
+      "readingVariants": [
+        "いづれ"
       ]
     },
     {
@@ -4034,6 +4189,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s9e68b42c20c0"
+      ],
+      "readingVariants": [
+        "いっとき",
+        "ひととき"
       ]
     },
     {
@@ -4160,6 +4319,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         59
+      ],
+      "readingVariants": [
+        "あらいもん"
       ]
     },
     {
@@ -4191,6 +4353,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s1b59812f0a0d"
+      ],
+      "readingVariants": [
+        "はいだつする"
       ]
     },
     {
@@ -4265,6 +4430,14 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         60
+      ],
+      "readingVariants": [
+        "あいだ",
+        "あわい",
+        "かん",
+        "けん",
+        "はさま",
+        "はざま"
       ]
     },
     {
@@ -4463,6 +4636,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         62
+      ],
+      "readingVariants": [
+        "くいもの"
       ]
     },
     {
@@ -4554,6 +4730,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         63
+      ],
+      "readingVariants": [
+        "はつる"
       ]
     },
     {
@@ -4718,6 +4897,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         64
+      ],
+      "readingVariants": [
+        "めせーじ"
       ]
     },
     {
@@ -4876,6 +5058,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         66
+      ],
+      "readingVariants": [
+        "こうふする"
       ]
     },
     {
@@ -4905,6 +5090,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         66
+      ],
+      "readingVariants": [
+        "さしはさむ"
       ]
     },
     {
@@ -4970,6 +5158,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         67
+      ],
+      "readingVariants": [
+        "くせー",
+        "くっせー",
+        "におい"
       ]
     },
     {
@@ -5097,6 +5290,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         68
+      ],
+      "readingVariants": [
+        "ごちゃくちゃな",
+        "ごちゃな",
+        "ごっちゃな"
       ]
     },
     {
@@ -5115,6 +5313,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s12f59715b12b"
+      ],
+      "readingVariants": [
+        "げん",
+        "ゆあん"
       ]
     },
     {
@@ -5234,6 +5436,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         69
+      ],
+      "readingVariants": [
+        "そそぐ",
+        "ゆすぐ"
       ]
     },
     {
@@ -5380,6 +5586,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         71
+      ],
+      "readingVariants": [
+        "ふんべつする"
       ]
     },
     {
@@ -5467,6 +5676,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         71
+      ],
+      "readingVariants": [
+        "そうし"
       ]
     },
     {
@@ -5557,6 +5769,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         73,
         74
+      ],
+      "readingVariants": [
+        "へがす"
       ]
     },
     {
@@ -5576,6 +5791,10 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s69fe87715a05",
         "s7f97ce67230e"
+      ],
+      "readingVariants": [
+        "そく",
+        "つか"
       ]
     },
     {
@@ -5746,6 +5965,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "家で",
       "pdfPages": [
         76
+      ],
+      "readingVariants": [
+        "あてみ"
       ]
     },
     {
@@ -5872,6 +6094,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         81
+      ],
+      "readingVariants": [
+        "がい"
       ]
     },
     {
@@ -5919,6 +6144,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         81
+      ],
+      "readingVariants": [
+        "どおじ",
+        "どじ",
+        "どち"
       ]
     },
     {
@@ -5989,6 +6219,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         82
+      ],
+      "readingVariants": [
+        "ほとり",
+        "わたり"
       ]
     },
     {
@@ -6053,6 +6287,10 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s3382870bc4ad",
         "s3d25cd963e03"
+      ],
+      "readingVariants": [
+        "えありあ",
+        "えりや"
       ]
     },
     {
@@ -6068,6 +6306,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         82
+      ],
+      "readingVariants": [
+        "ちゅうげん"
       ]
     },
     {
@@ -6082,6 +6323,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         82
+      ],
+      "readingVariants": [
+        "きょう"
       ]
     },
     {
@@ -6100,6 +6344,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s3e92823953b0"
+      ],
+      "readingVariants": [
+        "なのめな"
       ]
     },
     {
@@ -6426,6 +6673,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         86
+      ],
+      "readingVariants": [
+        "りにゅあるする"
       ]
     },
     {
@@ -6457,6 +6707,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         87
+      ],
+      "readingVariants": [
+        "ふくち"
       ]
     },
     {
@@ -6488,6 +6741,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         87
+      ],
+      "readingVariants": [
+        "こうだいする"
       ]
     },
     {
@@ -6592,6 +6848,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         89
+      ],
+      "readingVariants": [
+        "くに",
+        "ふるさと"
       ]
     },
     {
@@ -6820,6 +7080,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         91
+      ],
+      "readingVariants": [
+        "かく"
       ]
     },
     {
@@ -6834,6 +7097,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         91
+      ],
+      "readingVariants": [
+        "わかもん"
       ]
     },
     {
@@ -6864,7 +7130,11 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         92
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "readingVariants": [
+        "いききする",
+        "ゆききする"
+      ]
     },
     {
       "id": "v0451",
@@ -6895,6 +7165,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s372c251e3b24"
+      ],
+      "readingVariants": [
+        "ゆきさき"
       ]
     },
     {
@@ -6926,6 +7199,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s1c677a5eedbd"
+      ],
+      "readingVariants": [
+        "ゆきかえり"
       ]
     },
     {
@@ -7166,6 +7442,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         95
+      ],
+      "readingVariants": [
+        "そう",
+        "とかく",
+        "とにかく"
       ]
     },
     {
@@ -7226,6 +7507,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "sc72792f80e3e"
+      ],
+      "readingVariants": [
+        "すむーすな"
       ]
     },
     {
@@ -7328,6 +7612,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         97
+      ],
+      "readingVariants": [
+        "せいざんする"
       ]
     },
     {
@@ -7384,6 +7671,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         97
+      ],
+      "readingVariants": [
+        "さくぶつ"
       ]
     },
     {
@@ -7417,6 +7707,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         97
+      ],
+      "readingVariants": [
+        "はえる"
       ]
     },
     {
@@ -7466,6 +7759,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s180288da00cc"
+      ],
+      "readingVariants": [
+        "じょうしょ"
       ]
     },
     {
@@ -7593,6 +7889,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "町",
       "pdfPages": [
         99
+      ],
+      "readingVariants": [
+        "いちぢるしい"
       ]
     },
     {
@@ -8481,6 +8780,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s45665db3c28b"
+      ],
+      "readingVariants": [
+        "ぱたん"
       ]
     },
     {
@@ -8591,6 +8893,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s351d1ae5eb3a"
+      ],
+      "readingVariants": [
+        "せんだくする"
       ]
     },
     {
@@ -8744,6 +9049,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         111
+      ],
+      "readingVariants": [
+        "せる"
       ]
     },
     {
@@ -8860,6 +9168,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         113
+      ],
+      "readingVariants": [
+        "かきとどめる"
       ]
     },
     {
@@ -8875,6 +9186,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         113
+      ],
+      "readingVariants": [
+        "めじるし"
       ]
     },
     {
@@ -9264,6 +9578,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         116
+      ],
+      "readingVariants": [
+        "てかき"
       ]
     },
     {
@@ -9351,6 +9668,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         117
+      ],
+      "readingVariants": [
+        "でぃすぷれー"
       ]
     },
     {
@@ -9407,6 +9727,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         117
+      ],
+      "readingVariants": [
+        "ぶんじょ",
+        "もんじょ"
       ]
     },
     {
@@ -9612,6 +9936,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "学校で",
       "pdfPages": [
         119
+      ],
+      "readingVariants": [
+        "ぷりんた"
       ]
     },
     {
@@ -9678,6 +10005,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "se6f5609e6c3c"
+      ],
+      "readingVariants": [
+        "えんとりする"
       ]
     },
     {
@@ -9737,6 +10067,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         122
+      ],
+      "readingVariants": [
+        "おなか"
       ]
     },
     {
@@ -9900,6 +10233,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "se917d5521706"
+      ],
+      "readingVariants": [
+        "あっぴーるする"
       ]
     },
     {
@@ -9980,6 +10316,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s076aaa271639",
         "sc42008a148a6"
+      ],
+      "readingVariants": [
+        "きんぴらな"
       ]
     },
     {
@@ -10168,6 +10507,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         126,
         127
+      ],
+      "readingVariants": [
+        "おおで"
       ]
     },
     {
@@ -10213,6 +10555,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         126,
         127
+      ],
+      "readingVariants": [
+        "そしょく"
       ]
     },
     {
@@ -10280,6 +10625,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         128
+      ],
+      "readingVariants": [
+        "おーな"
       ]
     },
     {
@@ -10297,6 +10645,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s46027dcb885e"
+      ],
+      "readingVariants": [
+        "おもやく"
       ]
     },
     {
@@ -10311,6 +10662,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         128
+      ],
+      "readingVariants": [
+        "おふいす"
       ]
     },
     {
@@ -10356,6 +10710,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         128
+      ],
+      "readingVariants": [
+        "しょうじんする"
       ]
     },
     {
@@ -10418,6 +10775,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         129
+      ],
+      "readingVariants": [
+        "ひとごと"
       ]
     },
     {
@@ -10463,6 +10823,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         129
+      ],
+      "readingVariants": [
+        "もにた"
       ]
     },
     {
@@ -10609,6 +10972,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         131
+      ],
+      "readingVariants": [
+        "うる"
       ]
     },
     {
@@ -10624,6 +10990,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         131
+      ],
+      "readingVariants": [
+        "したためる"
       ]
     },
     {
@@ -10697,6 +11066,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         132
+      ],
+      "readingVariants": [
+        "うだく",
+        "だく"
       ]
     },
     {
@@ -10765,6 +11138,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         133
+      ],
+      "readingVariants": [
+        "つてことする"
       ]
     },
     {
@@ -11017,6 +11393,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s31823180e797"
+      ],
+      "readingVariants": [
+        "くだり",
+        "くだん"
       ]
     },
     {
@@ -11181,6 +11561,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         136
+      ],
+      "readingVariants": [
+        "てっかくな"
       ]
     },
     {
@@ -11226,6 +11609,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         137
+      ],
+      "readingVariants": [
+        "えばる"
       ]
     },
     {
@@ -11312,6 +11698,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         137
+      ],
+      "readingVariants": [
+        "うなづく"
       ]
     },
     {
@@ -11437,6 +11826,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s31bd10447fca"
+      ],
+      "readingVariants": [
+        "ぶにん"
       ]
     },
     {
@@ -11451,6 +11843,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         138
+      ],
+      "readingVariants": [
+        "ゔぇてらん"
       ]
     },
     {
@@ -11786,6 +12181,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         142
+      ],
+      "readingVariants": [
+        "おもなる"
       ]
     },
     {
@@ -11955,7 +12353,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "defeat"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "わる"
+      ]
     },
     {
       "id": "v0785",
@@ -12094,7 +12495,10 @@ globalThis.N2_VOCAB_2500 = {
         "force",
         "energy"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "いきよい"
+      ]
     },
     {
       "id": "v0794",
@@ -12122,7 +12526,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "audience"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "かんかく"
+      ]
     },
     {
       "id": "v0796",
@@ -12139,6 +12546,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "scca39644759c"
+      ],
+      "readingVariants": [
+        "かたき"
       ]
     },
     {
@@ -12153,7 +12563,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "ground"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "ぐらんど"
+      ]
     },
     {
       "id": "v0798",
@@ -12185,7 +12598,10 @@ globalThis.N2_VOCAB_2500 = {
         "trainer",
         "sweat shirt"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "とれいなー"
+      ]
     },
     {
       "id": "v0800",
@@ -12266,6 +12682,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "sa602c2d1cb4c"
+      ],
+      "readingVariants": [
+        "ぎ"
       ]
     },
     {
@@ -12299,6 +12718,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s41f958545b8e",
         "s6b18fa9442b8"
+      ],
+      "readingVariants": [
+        "かっこ"
       ]
     },
     {
@@ -12417,7 +12839,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "waist"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "うぇいすと",
+        "うぇすと"
+      ]
     },
     {
       "id": "v0815",
@@ -12449,7 +12875,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "public eye"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "じんもく"
+      ]
     },
     {
       "id": "v0817",
@@ -12554,7 +12983,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "material"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "しょうち",
+        "せいち"
+      ]
     },
     {
       "id": "v0824",
@@ -12571,6 +13004,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s828277f00405"
+      ],
+      "readingVariants": [
+        "わた"
       ]
     },
     {
@@ -12585,7 +13021,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "made-to-order"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "おーだーめーど"
+      ]
     },
     {
       "id": "v0826",
@@ -12628,7 +13067,10 @@ globalThis.N2_VOCAB_2500 = {
         "yukata",
         "informal cotton kimono"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "よくい"
+      ]
     },
     {
       "id": "v0829",
@@ -12642,7 +13084,11 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "event"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "いゔぇんと",
+        "えべんと"
+      ]
     },
     {
       "id": "v0830",
@@ -12691,7 +13137,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "excitement"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "こーふんする"
+      ]
     },
     {
       "id": "v0833",
@@ -12779,7 +13228,10 @@ globalThis.N2_VOCAB_2500 = {
         "line",
         "words"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "だいし"
+      ]
     },
     {
       "id": "v0839",
@@ -12826,7 +13278,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "rhythm"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "るずむ"
+      ]
     },
     {
       "id": "v0842",
@@ -13190,6 +13645,10 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s2f81d2601069",
         "s99645078cba5"
+      ],
+      "readingVariants": [
+        "ろうまん",
+        "ろーまん"
       ]
     },
     {
@@ -13280,7 +13739,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "faithful"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "まめな"
+      ]
     },
     {
       "id": "v0871",
@@ -13531,6 +13993,10 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s2525d11ba500"
+      ],
+      "readingVariants": [
+        "こごる",
+        "しこる"
       ]
     },
     {
@@ -13593,6 +14059,10 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "se7cefb462531"
+      ],
+      "readingVariants": [
+        "しらびと",
+        "しろと"
       ]
     },
     {
@@ -13687,6 +14157,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s37b77ad882f7",
         "saccc0035961f"
+      ],
+      "readingVariants": [
+        "あうとどあー"
       ]
     },
     {
@@ -13786,7 +14259,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "manners"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "さくほう"
+      ]
     },
     {
       "id": "v0904",
@@ -13999,6 +14475,9 @@ globalThis.N2_VOCAB_2500 = {
         "s3cb7039c5b8c",
         "s4e9d3ac5ea49",
         "s553bdd1dcb1b"
+      ],
+      "readingVariants": [
+        "ばいう"
       ]
     },
     {
@@ -14013,7 +14492,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "early summer"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "はつなつ"
+      ]
     },
     {
       "id": "v0918",
@@ -14044,7 +14526,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "belong to"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "しょくする"
+      ]
     },
     {
       "id": "v0920",
@@ -14120,6 +14605,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s9aedd2c3767a"
+      ],
+      "readingVariants": [
+        "びちょびちょな"
       ]
     },
     {
@@ -14212,6 +14700,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "sfff9ae264823"
+      ],
+      "readingVariants": [
+        "びより"
       ]
     },
     {
@@ -14342,7 +14833,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "difference"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "さし"
+      ]
     },
     {
       "id": "v0940",
@@ -14399,7 +14893,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "sand"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "いさご"
+      ]
     },
     {
       "id": "v0944",
@@ -14494,7 +14991,11 @@ globalThis.N2_VOCAB_2500 = {
         "tilt",
         "decline"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "かたぶく",
+        "かぶく"
+      ]
     },
     {
       "id": "v0950",
@@ -14550,7 +15051,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "cause"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "もらたす"
+      ]
     },
     {
       "id": "v0954",
@@ -14656,7 +15160,12 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "in case"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "ばんいち",
+        "ばんいつ",
+        "まんいつ"
+      ]
     },
     {
       "id": "v0961",
@@ -14802,6 +15311,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s3706620375d1"
+      ],
+      "readingVariants": [
+        "かいへん"
       ]
     },
     {
@@ -14834,6 +15346,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s8c0f8088c6a7"
+      ],
+      "readingVariants": [
+        "てい"
       ]
     },
     {
@@ -14863,7 +15378,10 @@ globalThis.N2_VOCAB_2500 = {
         "organism",
         "creature"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "なまもの"
+      ]
     },
     {
       "id": "v0975",
@@ -14908,6 +15426,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s2a8420d0480d"
+      ],
+      "readingVariants": [
+        "じんかん"
       ]
     },
     {
@@ -15079,7 +15600,10 @@ globalThis.N2_VOCAB_2500 = {
       "meanings": [
         "idly"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "ごろんごろんする"
+      ]
     },
     {
       "id": "v0989",
@@ -15198,6 +15722,10 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s05505cb87187"
+      ],
+      "readingVariants": [
+        "かれこれ",
+        "ひし"
       ]
     },
     {
@@ -15304,7 +15832,11 @@ globalThis.N2_VOCAB_2500 = {
         "run into",
         "fall flat"
       ],
-      "meaningOrigin": "source"
+      "meaningOrigin": "source",
+      "readingVariants": [
+        "ばたり",
+        "ばったん"
+      ]
     },
     {
       "id": "v1004",
@@ -15427,6 +15959,9 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s3d67c2427d8a"
+      ],
+      "readingVariants": [
+        "おぶ"
       ]
     },
     {
@@ -15474,6 +16009,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s4de0d77d97de",
         "s93f69f826e87"
+      ],
+      "readingVariants": [
+        "りょ"
       ]
     },
     {
@@ -15660,6 +16198,10 @@ globalThis.N2_VOCAB_2500 = {
       "meaningOrigin": "source",
       "relatedIds": [
         "s6fe0ccc865f4"
+      ],
+      "readingVariants": [
+        "べん",
+        "よすが"
       ]
     },
     {
@@ -15827,6 +16369,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s32bd534b19b7"
+      ],
+      "readingVariants": [
+        "などころ"
       ]
     },
     {
@@ -15841,6 +16386,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "自然・レジャー",
       "pdfPages": [
         188
+      ],
+      "readingVariants": [
+        "しじょう"
       ]
     },
     {
@@ -15906,6 +16454,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "sa730ae68d4e4"
+      ],
+      "readingVariants": [
+        "むぐる"
       ]
     },
     {
@@ -15925,6 +16476,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s04b9ef2c2cb0",
         "sf2eb16e7d52f"
+      ],
+      "readingVariants": [
+        "せき"
       ]
     },
     {
@@ -15968,6 +16522,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "自然・レジャー",
       "pdfPages": [
         189
+      ],
+      "readingVariants": [
+        "しぱしぱ"
       ]
     },
     {
@@ -16067,6 +16624,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         192,
         193
+      ],
+      "readingVariants": [
+        "しんじん"
       ]
     },
     {
@@ -16114,6 +16674,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "sb0c49c21d959"
+      ],
+      "readingVariants": [
+        "こづかな",
+        "しょうへいな"
       ]
     },
     {
@@ -16177,6 +16741,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         194
+      ],
+      "readingVariants": [
+        "あくと",
+        "きびす",
+        "くびす"
       ]
     },
     {
@@ -16237,6 +16806,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s59a286495b98"
+      ],
+      "readingVariants": [
+        "すじにく"
       ]
     },
     {
@@ -16393,6 +16965,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         196
+      ],
+      "readingVariants": [
+        "いやや",
+        "ややこ"
       ]
     },
     {
@@ -16641,6 +17217,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         198
+      ],
+      "readingVariants": [
+        "くすし"
       ]
     },
     {
@@ -16704,6 +17283,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s55bd630b22fe"
+      ],
+      "readingVariants": [
+        "ぼおっとする",
+        "ぼーっとする"
       ]
     },
     {
@@ -16874,6 +17457,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "sd8141697629b"
+      ],
+      "readingVariants": [
+        "かんき"
       ]
     },
     {
@@ -17014,6 +17600,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         203
+      ],
+      "readingVariants": [
+        "はんおうする"
       ]
     },
     {
@@ -17109,6 +17698,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         204
+      ],
+      "readingVariants": [
+        "つまづく"
       ]
     },
     {
@@ -17429,6 +18021,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "sa6c47c4511c0"
+      ],
+      "readingVariants": [
+        "れはびり"
       ]
     },
     {
@@ -17446,6 +18041,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "see1ab492b091"
+      ],
+      "readingVariants": [
+        "はだえ"
       ]
     },
     {
@@ -17598,6 +18196,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         209
+      ],
+      "readingVariants": [
+        "あまよ",
+        "つうや"
       ]
     },
     {
@@ -17732,6 +18334,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s9e145dc9fd26"
+      ],
+      "readingVariants": [
+        "いそんする"
       ]
     },
     {
@@ -17807,6 +18412,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         213
+      ],
+      "readingVariants": [
+        "ひとかた"
       ]
     },
     {
@@ -18140,6 +18748,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         216
+      ],
+      "readingVariants": [
+        "おのずから"
       ]
     },
     {
@@ -18198,6 +18809,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         217
+      ],
+      "readingVariants": [
+        "げに",
+        "まことに"
       ]
     },
     {
@@ -18411,6 +19026,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         219
+      ],
+      "readingVariants": [
+        "ゆうむ"
       ]
     },
     {
@@ -18473,6 +19091,12 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         220
+      ],
+      "readingVariants": [
+        "いきかた",
+        "いきがた",
+        "ゆきかた",
+        "ゆきがた"
       ]
     },
     {
@@ -18852,6 +19476,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s20880b87d9df",
         "sd2f417fe45d1"
+      ],
+      "readingVariants": [
+        "おとど"
       ]
     },
     {
@@ -19341,6 +19968,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         229
+      ],
+      "readingVariants": [
+        "うわまる"
       ]
     },
     {
@@ -19517,6 +20147,12 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         230
+      ],
+      "readingVariants": [
+        "ぷらいばし",
+        "ぷらいばしぃ",
+        "ぷらいばしい",
+        "ぷらいゔぁしー"
       ]
     },
     {
@@ -19574,6 +20210,11 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         231
+      ],
+      "readingVariants": [
+        "けぶ",
+        "けぶり",
+        "けむ"
       ]
     },
     {
@@ -19591,6 +20232,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s077127275913"
+      ],
+      "readingVariants": [
+        "きみ",
+        "こう"
       ]
     },
     {
@@ -19673,6 +20318,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s84ced153416d",
         "sbdb08441c92b"
+      ],
+      "readingVariants": [
+        "なかつぎする"
       ]
     },
     {
@@ -19743,6 +20391,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         233
+      ],
+      "readingVariants": [
+        "さまさまな"
       ]
     },
     {
@@ -19907,6 +20558,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         234
+      ],
+      "readingVariants": [
+        "かつえる"
       ]
     },
     {
@@ -19935,6 +20589,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         234
+      ],
+      "readingVariants": [
+        "かって"
       ]
     },
     {
@@ -20125,6 +20782,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "ニュース",
       "pdfPages": [
         236
+      ],
+      "readingVariants": [
+        "かいほつする"
       ]
     },
     {
@@ -20156,6 +20816,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "sd6902567c402"
+      ],
+      "readingVariants": [
+        "えねるぎ"
       ]
     },
     {
@@ -20441,6 +21104,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         242
+      ],
+      "readingVariants": [
+        "むこうな"
       ]
     },
     {
@@ -20788,6 +21454,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         246
+      ],
+      "readingVariants": [
+        "りふれしゅする"
       ]
     },
     {
@@ -20884,6 +21553,9 @@ globalThis.N2_VOCAB_2500 = {
         "s18f10d70d9bc",
         "s359222c34124",
         "s6936b4080905"
+      ],
+      "readingVariants": [
+        "らっきぃな"
       ]
     },
     {
@@ -20930,6 +21602,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         247
+      ],
+      "readingVariants": [
+        "わっくわくする"
       ]
     },
     {
@@ -20972,6 +21647,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         248
+      ],
+      "readingVariants": [
+        "すうっとする",
+        "すーっとする"
       ]
     },
     {
@@ -21276,6 +21955,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         251
+      ],
+      "readingVariants": [
+        "なっさけない"
       ]
     },
     {
@@ -21366,6 +22048,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s0e855d2e8840"
+      ],
+      "readingVariants": [
+        "かっかんてきな"
       ]
     },
     {
@@ -21397,6 +22082,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1540"
+      ],
+      "readingVariants": [
+        "もともな"
       ]
     },
     {
@@ -21439,6 +22127,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         252
+      ],
+      "readingVariants": [
+        "ゆにくな",
+        "ゆーにーくな"
       ]
     },
     {
@@ -21453,6 +22145,10 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         252
+      ],
+      "readingVariants": [
+        "ゆいつ",
+        "ゆういつ"
       ]
     },
     {
@@ -21486,6 +22182,10 @@ globalThis.N2_VOCAB_2500 = {
         "s4c68a1e25bf9",
         "s85438bf00183",
         "sace49171b3d9"
+      ],
+      "readingVariants": [
+        "しな",
+        "ほん"
       ]
     },
     {
@@ -21653,6 +22353,9 @@ globalThis.N2_VOCAB_2500 = {
       "pdfPages": [
         255,
         256
+      ],
+      "readingVariants": [
+        "うっとおしい"
       ]
     },
     {
@@ -21800,6 +22503,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         257
+      ],
+      "readingVariants": [
+        "あはれな"
       ]
     },
     {
@@ -21817,6 +22523,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s5063cdcca631"
+      ],
+      "readingVariants": [
+        "ともしい"
       ]
     },
     {
@@ -22244,6 +22953,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         264
+      ],
+      "readingVariants": [
+        "あったまくる"
       ]
     },
     {
@@ -22643,6 +23355,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         268
+      ],
+      "readingVariants": [
+        "てがすく"
       ]
     },
     {
@@ -22943,6 +23658,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "間違えやすい表現",
       "pdfPages": [
         271
+      ],
+      "readingVariants": [
+        "なんだかだ"
       ]
     },
     {
@@ -23276,6 +23994,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s4f42101368b5"
+      ],
+      "readingVariants": [
+        "そのかみ"
       ]
     },
     {
@@ -23339,6 +24060,10 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s1ed7463894c4",
         "saec2d5b924ef"
+      ],
+      "readingVariants": [
+        "しっかし",
+        "しわし"
       ]
     },
     {
@@ -23429,6 +24154,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "s2389e307453a"
+      ],
+      "readingVariants": [
+        "ひとかた"
       ]
     },
     {
@@ -23681,6 +24409,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s04b9ef2c2cb0",
         "v1043"
+      ],
+      "readingVariants": [
+        "そくせき"
       ]
     },
     {
@@ -23811,6 +24542,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0734"
+      ],
+      "readingVariants": [
+        "あどゔぁいすする"
       ]
     },
     {
@@ -23954,6 +24688,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1199"
+      ],
+      "readingVariants": [
+        "ありえる"
       ]
     },
     {
@@ -24024,6 +24761,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1160"
+      ],
+      "readingVariants": [
+        "あるこーるいそんしょう"
       ]
     },
     {
@@ -24219,6 +24959,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0489"
+      ],
+      "readingVariants": [
+        "いこくじょうしょ"
       ]
     },
     {
@@ -24325,6 +25068,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0265"
+      ],
+      "readingVariants": [
+        "ひととき"
       ]
     },
     {
@@ -24431,6 +25177,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s37b77ad882f7",
         "v0897"
+      ],
+      "readingVariants": [
+        "いんどあー"
       ]
     },
     {
@@ -24466,6 +25215,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1118"
+      ],
+      "readingVariants": [
+        "うぃるす"
       ]
     },
     {
@@ -24502,6 +25254,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1384"
+      ],
+      "readingVariants": [
+        "うぜえ"
       ]
     },
     {
@@ -24704,6 +25459,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "sa806c8ad957d",
         "v1322"
+      ],
+      "readingVariants": [
+        "えこばっく"
       ]
     },
     {
@@ -24722,6 +25480,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "sd2139a9ec26e",
         "v1322"
+      ],
+      "readingVariants": [
+        "えころじ"
       ]
     },
     {
@@ -24757,6 +25518,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0473"
+      ],
+      "readingVariants": [
+        "えんこつな"
       ]
     },
     {
@@ -24880,6 +25644,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1055"
+      ],
+      "readingVariants": [
+        "おおへいな"
       ]
     },
     {
@@ -24897,6 +25664,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1028"
+      ],
+      "readingVariants": [
+        "おーばする"
       ]
     },
     {
@@ -25179,6 +25949,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "se5592fd0cdef",
         "v0815"
+      ],
+      "readingVariants": [
+        "そとみ"
       ]
     },
     {
@@ -25267,6 +26040,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0972"
+      ],
+      "readingVariants": [
+        "うなぞこ"
       ]
     },
     {
@@ -25526,6 +26302,11 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s41f958545b8e",
         "v0806"
+      ],
+      "readingVariants": [
+        "かっこういい",
+        "かっこええ",
+        "かっこよい"
       ]
     },
     {
@@ -25800,6 +26581,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s6f89f77d6284",
         "v1144"
+      ],
+      "readingVariants": [
+        "きっぷする"
       ]
     },
     {
@@ -26374,6 +27158,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0119"
+      ],
+      "readingVariants": [
+        "くちけんかする"
       ]
     },
     {
@@ -26461,6 +27248,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s04306227bd3a",
         "v0712"
+      ],
+      "readingVariants": [
+        "くらいえんと"
       ]
     },
     {
@@ -26498,6 +27288,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0891"
+      ],
+      "readingVariants": [
+        "くろと"
       ]
     },
     {
@@ -26640,6 +27433,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s4fde66af6144",
         "v0157"
+      ],
+      "readingVariants": [
+        "けいびかいしゃ"
       ]
     },
     {
@@ -26790,6 +27586,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "saec2d5b924ef",
         "v1532"
+      ],
+      "readingVariants": [
+        "けれど"
       ]
     },
     {
@@ -27400,6 +28199,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1101"
+      ],
+      "readingVariants": [
+        "こたえる"
       ]
     },
     {
@@ -27452,6 +28254,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0889"
+      ],
+      "readingVariants": [
+        "これくた"
       ]
     },
     {
@@ -27594,6 +28399,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0966"
+      ],
+      "readingVariants": [
+        "しゃきゅう"
       ]
     },
     {
@@ -27736,6 +28544,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "sdaf1c3731805",
         "v0022"
+      ],
+      "readingVariants": [
+        "ぜねれーしょん"
       ]
     },
     {
@@ -28296,6 +29107,12 @@ globalThis.N2_VOCAB_2500 = {
         "s39e28859c378",
         "s4b8e0d7e4393",
         "v1546"
+      ],
+      "readingVariants": [
+        "くちなわ",
+        "じゃあ",
+        "へび",
+        "へみ"
       ]
     },
     {
@@ -28402,6 +29219,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s3c417fd77de4",
         "v1116"
+      ],
+      "readingVariants": [
+        "おもで"
       ]
     },
     {
@@ -28614,6 +29434,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1389"
+      ],
+      "readingVariants": [
+        "しょーがない",
+        "しようがない"
       ]
     },
     {
@@ -28669,6 +29493,9 @@ globalThis.N2_VOCAB_2500 = {
         "s2f2f7e4fb0da",
         "seb14c2b0e42c",
         "v1201"
+      ],
+      "readingVariants": [
+        "おとめ"
       ]
     },
     {
@@ -28724,6 +29551,9 @@ globalThis.N2_VOCAB_2500 = {
         "s4c68a1e25bf9",
         "s85438bf00183",
         "v1406"
+      ],
+      "readingVariants": [
+        "じょうぼんな"
       ]
     },
     {
@@ -28759,6 +29589,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0857"
+      ],
+      "readingVariants": [
+        "しょじゃく"
       ]
     },
     {
@@ -28815,6 +29648,10 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "sf2eb16e7d52f",
         "v1043"
+      ],
+      "readingVariants": [
+        "じょうし",
+        "じょうせき"
       ]
     },
     {
@@ -29071,6 +29908,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1342"
+      ],
+      "readingVariants": [
+        "ずーずーしい"
       ]
     },
     {
@@ -29126,6 +29966,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s8975114e0f31",
         "v1526"
+      ],
+      "readingVariants": [
+        "つなわち"
       ]
     },
     {
@@ -29533,6 +30376,12 @@ globalThis.N2_VOCAB_2500 = {
         "s39e28859c378",
         "s4b8e0d7e4393",
         "v1546"
+      ],
+      "readingVariants": [
+        "そいじゃ",
+        "それじゃあ",
+        "そんじゃ",
+        "そんじゃあ"
       ]
     },
     {
@@ -29807,6 +30656,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1042"
+      ],
+      "readingVariants": [
+        "だいゔぃんぐ"
       ]
     },
     {
@@ -29937,6 +30789,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s365a4ef5d762",
         "v1144"
+      ],
+      "readingVariants": [
+        "もつ"
       ]
     },
     {
@@ -30135,6 +30990,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s7b6176497a8e",
         "v1181"
+      ],
+      "readingVariants": [
+        "ちじむ"
       ]
     },
     {
@@ -30370,6 +31228,9 @@ globalThis.N2_VOCAB_2500 = {
         "s18f10d70d9bc",
         "s359222c34124",
         "v1366"
+      ],
+      "readingVariants": [
+        "ついている"
       ]
     },
     {
@@ -30516,6 +31377,9 @@ globalThis.N2_VOCAB_2500 = {
         "s3cb7039c5b8c",
         "s553bdd1dcb1b",
         "v0916"
+      ],
+      "readingVariants": [
+        "ついり"
       ]
     },
     {
@@ -30534,6 +31398,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1378"
+      ],
+      "readingVariants": [
+        "ごうきな",
+        "ごうぎな"
       ]
     },
     {
@@ -31936,6 +32804,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0672"
+      ],
+      "readingVariants": [
+        "はけんかいしゃ"
       ]
     },
     {
@@ -32465,6 +33336,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0200"
+      ],
+      "readingVariants": [
+        "びゅふぇ",
+        "ぶっふぇ"
       ]
     },
     {
@@ -32576,6 +33451,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s5fe46a8ec4c0",
         "v0001"
+      ],
+      "readingVariants": [
+        "ふぁみり"
       ]
     },
     {
@@ -32935,6 +33813,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0759"
+      ],
+      "readingVariants": [
+        "ふりーだいある"
       ]
     },
     {
@@ -33005,6 +33886,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s1df95c69d3f0",
         "v1341"
+      ],
+      "readingVariants": [
+        "ふれんどりな"
       ]
     },
     {
@@ -33073,6 +33957,10 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0076"
+      ],
+      "readingVariants": [
+        "ぺあー",
+        "ぺや"
       ]
     },
     {
@@ -33346,6 +34234,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "seddea2703a43",
         "v1364"
+      ],
+      "readingVariants": [
+        "ぽじてぃゔな"
       ]
     },
     {
@@ -33364,6 +34255,9 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "sa5191aca11c0",
         "v1005"
+      ],
+      "readingVariants": [
+        "はかち"
       ]
     },
     {
@@ -33400,6 +34294,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0862"
+      ],
+      "readingVariants": [
+        "ほんめい"
       ]
     },
     {
@@ -33544,6 +34441,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v1133"
+      ],
+      "readingVariants": [
+        "まさーじゅする"
       ]
     },
     {
@@ -33867,6 +34767,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0730"
+      ],
+      "readingVariants": [
+        "もっか"
       ]
     },
     {
@@ -34227,6 +35130,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0130"
+      ],
+      "readingVariants": [
+        "やっつ"
       ]
     },
     {
@@ -34694,6 +35600,11 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s2f81d2601069",
         "v0864"
+      ],
+      "readingVariants": [
+        "ろまんちしすと",
+        "ろまんちすと",
+        "ろまんてぃしすと"
       ]
     },
     {
@@ -34712,6 +35623,10 @@ globalThis.N2_VOCAB_2500 = {
       "relatedIds": [
         "s99645078cba5",
         "v0864"
+      ],
+      "readingVariants": [
+        "ろまんちっくな",
+        "ろまんちつくな"
       ]
     },
     {
@@ -34766,6 +35681,9 @@ globalThis.N2_VOCAB_2500 = {
       ],
       "relatedIds": [
         "v0555"
+      ],
+      "readingVariants": [
+        "わんぱたん"
       ]
     },
     {
@@ -35079,6 +35997,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "人と人との関係",
       "pdfPages": [
         26
+      ],
+      "readingVariants": [
+        "わるじえ"
       ]
     },
     {
@@ -36717,6 +37638,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "会社で",
       "pdfPages": [
         144
+      ],
+      "readingVariants": [
+        "はかせ"
       ]
     },
     {
@@ -36745,6 +37669,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "お気に入り",
       "pdfPages": [
         154
+      ],
+      "readingVariants": [
+        "だいじしん"
       ]
     },
     {
@@ -36900,6 +37827,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "お気に入り",
       "pdfPages": [
         154
+      ],
+      "readingVariants": [
+        "おとなげ"
       ]
     },
     {
@@ -37888,6 +38818,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         199
+      ],
+      "readingVariants": [
+        "ぎゃっこうか"
       ]
     },
     {
@@ -37916,6 +38849,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         199
+      ],
+      "readingVariants": [
+        "ぎゃっこーす"
       ]
     },
     {
@@ -37930,6 +38866,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         211
+      ],
+      "readingVariants": [
+        "かくこく"
       ]
     },
     {
@@ -37987,6 +38926,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "健康のために",
       "pdfPages": [
         211
+      ],
+      "readingVariants": [
+        "かくかい"
       ]
     },
     {
@@ -38689,6 +39631,9 @@ globalThis.N2_VOCAB_2500 = {
       "chapter": "様子・イメージ",
       "pdfPages": [
         245
+      ],
+      "readingVariants": [
+        "ぶあいそ"
       ]
     },
     {

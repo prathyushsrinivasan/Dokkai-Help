@@ -8,6 +8,7 @@ globalThis.Vocab2500Quiz = (() => {
   const PROGRESS_KEY = "n2-reading-room.vocab2500.progress.v1";
   const DIFFICULT_KEY = "n2-reading-room.vocab2500.difficult.v1";
   const sizes = [10, 25, 50, 100, "all"];
+  const directions = {"ja-en": "Japanese → English", "en-ja": "English → Japanese", "ja-kana": "Japanese → Kana"};
   let page, content, notice, summary, engine, entries, byId, signature;
   let compatibleSignatures = [];
   let state = {settings: {direction: "ja-en", size: 100}, round: null};
@@ -37,7 +38,7 @@ globalThis.Vocab2500Quiz = (() => {
     element.focus({preventScroll: true});
   }
   function validSettings(settings) {
-    return settings && ["ja-en", "en-ja"].includes(settings.direction) && sizes.includes(settings.size);
+    return settings && Object.hasOwn(directions, settings.direction) && sizes.includes(settings.size);
   }
   function validDataset(data) {
     if (!data || data.schemaVersion !== 1 || typeof data.sourceTitle !== "string" || !Array.isArray(data.entries) || !data.entries.length) return false;
@@ -233,7 +234,7 @@ globalThis.Vocab2500Quiz = (() => {
     direction.id = "vocab-2500-direction";
     direction.autofocus = true;
     directionLabel.htmlFor = direction.id;
-    for (const [value, text] of [["ja-en", "Japanese → English"], ["en-ja", "English → Japanese"]]) {
+    for (const [value, text] of Object.entries(directions)) {
       const option = node("option", "", text);
       option.value = value;
       direction.append(option);
@@ -293,7 +294,7 @@ globalThis.Vocab2500Quiz = (() => {
     const checked = state.answers[state.position] !== null;
     const section = node("div", "question");
     const meta = node("p", "eyebrow", "Question " + (state.position + 1) + " of " + state.round.questions.length + " · " +
-      (state.round.direction === "ja-en" ? "Japanese → English" : "English → Japanese"));
+      directions[state.round.direction]);
     const progress = node("progress", "round-progress");
     progress.max = state.round.questions.length;
     progress.value = state.position + Number(checked);
@@ -302,7 +303,7 @@ globalThis.Vocab2500Quiz = (() => {
     const fieldset = node("fieldset", "choices");
     const legend = node("legend", "prompt", question.prompt);
     legend.id = "vocab-2500-prompt";
-    legend.lang = state.round.direction === "ja-en" ? "ja" : "en";
+    legend.lang = state.round.direction === "en-ja" ? "en" : "ja";
     fieldset.append(legend);
     fieldset.disabled = checked;
     question.options.forEach((option, index) => {
