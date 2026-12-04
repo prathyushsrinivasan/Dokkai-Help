@@ -54,8 +54,9 @@ globalThis.Vocab2500Quiz = (() => {
     });
   }
   function datasetSignature(data) {
-    // Include every displayed field and entry order, not just IDs/count. Two
-    // independent 32-bit hashes keep this synchronous for direct file:// use.
+    // Book identity and source fields preserve existing progress and 難 marks.
+    // validateRound separately checks current editorial answers and choices.
+    // Two independent 32-bit hashes keep this synchronous for file:// use.
     const text = JSON.stringify([data.schemaVersion, data.sourceTitle, data.entries.map(entry =>
       [entry.id, entry.sourceNumber, entry.word, entry.reading, entry.meanings, entry.meaningOrigin, entry.chapter, entry.pdfPages])]);
     let first = 2166136261, second = 5381;
@@ -281,12 +282,12 @@ globalThis.Vocab2500Quiz = (() => {
     word.lang = "ja";
     const reading = node("p", "reading", entry.reading);
     reading.lang = "ja";
-    const meaning = node("p", "meanings", entry.meanings.join("; "));
+    const meaning = node("p", "meanings", entry.englishAnswer || entry.meanings.join("; "));
     meaning.lang = "en";
     const source = node("p", "source", "PDF page" + (entry.pdfPages.length > 1 ? "s " : " ") + entry.pdfPages.join(", ") +
       (entry.chapter ? " · " + entry.chapter : ""));
     details.append(word, reading, meaning, source);
-    if (entry.meaningOrigin === "original-gloss") details.append(node("p", "hint", "English: original gloss based on the source."));
+    if (entry.englishAnswer || entry.meaningOrigin === "original-gloss") details.append(node("p", "hint", "English: study gloss based on the source."));
     return details;
   }
   function questionView() {
@@ -305,6 +306,14 @@ globalThis.Vocab2500Quiz = (() => {
     legend.id = "vocab-2500-prompt";
     legend.lang = state.round.direction === "en-ja" ? "en" : "ja";
     fieldset.append(legend);
+    const context = state.round.direction === "ja-en" && byId.get(question.entryId).englishContext;
+    if (context) {
+      const example = node("p", "context", context);
+      example.id = "vocab-2500-context";
+      example.lang = "ja";
+      fieldset.append(node("p", "hint", "Choose the meaning in this sentence."), example);
+      fieldset.setAttribute("aria-describedby", example.id);
+    }
     fieldset.disabled = checked;
     question.options.forEach((option, index) => {
       const label = node("label", "option");

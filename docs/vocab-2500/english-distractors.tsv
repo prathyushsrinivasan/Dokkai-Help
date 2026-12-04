@@ -1,0 +1,2531 @@
+# id|word|distractor1|distractor2|distractor3
+v0001|一家|a family business|a household budget|the head of a household
+v0002|ありがたい|generous|apologetic|worthy of respect
+v0003|向き合う|suit one's taste|fit together|be headed for
+v0004|つくづく［と］|repeatedly|reluctantly|without thinking
+v0005|養う|bring up a subject|recover from illness|employ someone
+v0006|役目|an appointment|a useful effect|a stage role
+v0007|甘える|to sweeten|to indulge someone|to become conceited
+v0008|世間知らず|indifferent to society|unaware of one's identity|excluded from the community
+v0009|しつけ|punishment|etiquette|instruction manual
+v0010|言いつける|attach a label|say repeatedly|begin to speak
+v0011|自立〈する〉|self-confidence|self-control|self-sufficiency in food
+v0012|言い出す|reveal a secret|finish speaking|put into words
+v0013|意思|consciousness|an opinion|a decision
+v0014|尊重〈する〉|dignity|obedience|priority
+v0015|説得〈する〉|explain|recommend|negotiate
+v0016|納得〈する〉|consent from an authority|payment received|delivery completed
+v0017|逆らう|to reverse the order|to contradict oneself|to turn back
+v0018|反省〈する〉|an opposing view|self-denial|a change of mind
+v0019|放っておく|to neglect a responsibility|to abandon a plan|to set a prisoner free
+v0020|介護〈する〉|medical diagnosis|childcare|health insurance
+v0021|ホームヘルパー|housekeeper|visiting doctor|family guardian
+v0022|世代|society|a replacement|a lifetime
+v0023|継ぐ|to continue|to sew together|to take turns
+v0024|妊娠〈する〉|fertility|childbirth|parenthood
+v0025|出産〈する〉|industrial production|maternity leave|conception
+v0026|産む|to raise a child|to lay something down|to make a living
+v0027|友人|a benefactor|a relative|a colleague
+v0028|仲|mediation|a companion|a group
+v0029|縁|a coincidence|a family tree|a lucky charm
+v0030|ニックネーム|full name|stage appearance|personal signature
+v0031|大半|exactly half|a large sum|the latter half
+v0032|恵まれる|to bestow a favor|to feel grateful|to expect good luck
+v0033|頼る|to request|to trust oneself|to leave in someone's care
+v0034|頼もしい|overconfident|affectionate|obedient
+v0035|見習う|to supervise|to observe|to practice
+v0036|打ち明ける|to strike a light|to clarify a statement|to break a promise
+v0037|励ます|to admire|to urge on impatiently|to praise an achievement
+v0038|あえて|accidentally|hesitantly|inevitably
+v0039|なぐさめる|to sympathize|to reconcile|to flatter
+v0040|察する|to inspect|to detect|to empathize
+v0041|思いやり|wishful thinking|foresight|consideration of a proposal
+v0042|何気ない|absent-minded|carefree|unimportant
+v0043|からかう|to criticize|to tempt|to scold
+v0044|幹事|an executive|a secretary|a participant
+v0045|呼び出す|to read aloud|to call off|to speak out
+v0046|盛り上がる|to pile something up|to become proud|to flourish economically
+v0047|あきれる|to grow tired of|to feel embarrassed|to be impressed
+v0048|ふざける|to mock|to pretend ignorance|to lose one's temper
+v0049|久しい|old-fashioned|a distant future|a brief interval
+v0050|初対面|first impression|face-to-face interview|first performance
+v0051|自己紹介|self-promotion|a personal reference|an introduction to a subject
+v0052|おじぎ〈する〉|an apology|a greeting|a gesture of gratitude
+v0053|近所付き合い|moving into a neighborhood|a neighborhood association|introducing one's neighbors
+v0054|大家|large household|real estate agent|tenant
+v0055|飼い主|pet sitter|breeder|head of household
+v0056|交わす|to cross over|to avoid each other|to negotiate
+v0057|呼び止める|to call off|to talk someone out of something|to stop breathing
+v0058|振り返る|to wave back|to turn something over|to change one's attitude
+v0059|再会〈する〉|resumption|reopening|reconstruction
+v0060|覚え|memorization|a reminder|an impression
+v0061|心当たり|an emotional wound|good intuition|a lucky guess
+v0062|結びつく|to conclude|to tie a knot|to unite people deliberately
+v0063|とっさ［に］|a sudden impulse|an urgent situation|a moment ago
+v0064|てっきり|clearly|unexpectedly|perhaps
+v0065|思い込む|to think through|to remember|to contemplate
+v0066|コミュニケーション|negotiation|mutual understanding|social interaction
+v0067|ネットワーク|broadcasting system|chain of stores|communication device
+v0068|直接|frankly spoken|nearby|immediately afterward
+v0069|接する|interviewing someone|assembling parts|serving a customer
+v0070|招く|send off|visit|accept an invitation
+v0071|気配り〈する〉|worry about others|emotional sensitivity|foresight
+v0072|込める|confine|mix together|concentrate on
+v0073|同期|the same deadline|simultaneous departure|the same season
+v0074|ぐち|gossip|an excuse|a criticism
+v0075|大いに|mostly|boldly|generously
+v0076|カップル|a matching set|a marriage|a partnership
+v0077|愛|compassion|friendliness|devotion to duty
+v0078|同士|the same person|a shared ambition|a unified purpose
+v0079|［お］互い［に］|alternately|equally|together
+v0080|つり合う|coincide|get along|agree on a plan
+v0081|むしろ|on the contrary|nevertheless|especially
+v0082|いわば|in other words|for instance|as expected
+v0083|視線|a viewpoint|eyesight|a field of vision
+v0084|見つめる|recognize|look down upon|keep watch
+v0085|そらす|turn around|lose sight of|look down
+v0086|ちらっと|glitter|look around|stare briefly in surprise
+v0087|もしかすると|surely|apparently|by chance
+v0088|探る|ask openly|test a product|patrol
+v0089|示す|instruct|suggest|exhibit goods
+v0090|口実|a verbal promise|a true motive|a spoken account
+v0091|うつむく|look down on someone|lie face down|turn one's back
+v0092|こそこそ〈する〉|restlessly|timidly|in scattered groups
+v0093|ささやく|mumble|sigh|gossip
+v0094|禁物|contraband|a forbidden place|an embargo
+v0095|許す|overlook a detail accidentally|approve a proposal|excuse oneself
+v0096|合コン|joint training|group marriage|university reunion
+v0097|アプローチ〈する〉|arrival|negotiation|proposal of marriage
+v0098|運命|life span|a command|a turning point
+v0099|決意〈する〉|decision-making authority|a resolution of a dispute|a vote
+v0100|プロポーズ〈する〉|engagement ceremony|public announcement|romantic relationship
+v0101|誓う|curse|predict|guarantee a product
+v0102|花嫁|flower girl|newlywed couple|daughter-in-law
+v0103|ささいな|delicate|scarce|modest
+v0104|避ける|flee|postpone|decline an invitation
+v0105|誤解〈する〉|incorrect translation|lack of information|a false accusation
+v0106|勘違い〈する〉|intuition|a change of heart|a difference of opinion
+v0107|言い訳〈する〉|an explanation of procedure|a verbal distinction|an apology
+v0108|きっぱり［と］|bluntly|completely|calmly
+v0109|ばかにする|act foolishly|become confused|make a mistake
+v0110|いやみ〈な〉|malice|disgusting|a complaint
+v0111|責める|attack physically|take responsibility|criticize a theory
+v0112|けなす|complain|despise|reproach oneself
+v0113|だまる|keep a secret|hold one's breath|become calm
+v0114|にらむ|squint|look sideways|watch out
+v0115|裏切る|cut the back of something|turn something inside out|reconsider
+v0116|だます|conceal|persuade|betray a trust
+v0117|せい|responsibility accepted|a cause for celebration|human nature
+v0118|行為|behavioral habit|an achievement|a ceremony
+v0119|口論〈する〉|an oral examination|a debate on policy|an excuse
+v0120|怒鳴る|scold quietly|roar with laughter|cry out in pain
+v0121|殴る|beat in a competition|knock at a door|strike a chord emotionally
+v0122|貸し借り〈する〉|debt repayment|renting property|borrowing without permission
+v0123|ばらす|scatter|expose to sunlight|cancel a reservation
+v0124|気まずい|ill-tempered|ashamed|indifferent
+v0125|今さら|right now|from now on|just now
+v0126|台無し|a ruined platform|complete absence|a dramatic reversal
+v0127|うらむ|envy|seek revenge|complain
+v0128|追い出す|chase after|follow out|send off
+v0129|仲間外れ|an outsider|a change of partners|separation from a group by choice
+v0130|あいつ|that object over there|your companion|the person speaking
+v0131|他人|another family member|a passerby|an opponent
+v0132|一人住まい|solitary confinement|a single room|temporary lodging
+v0133|賃貸|a loan|a mortgage|subletting
+v0134|敷金|key money|rent paid in advance|a security charge
+v0135|更新〈する〉|renovation costs|exchange|extension
+v0136|ローン|mortgage payment|interest|installment plan
+v0137|決まり|a standard|an appointment|a verdict
+v0138|一戸建て|one-story building|apartment block|newly built house
+v0139|マイホーム|home town|private room|family possessions
+v0140|我が家|my relatives|my birthplace|our domestic affairs
+v0141|家屋|household|roof|residential land
+v0142|屋根|attic|ceiling|eaves
+v0143|洗面所|laundry room|bathhouse|public toilet
+v0144|物置|an abandoned object|a storage fee|a closet shelf
+v0145|間取り|room allocation|room dimensions|space between rooms
+v0146|空間|free time|a vacant room|distance
+v0147|奥|depth of feeling|the far side|interior decoration
+v0148|手前|the far side|palm of the hand|one's own affairs
+v0149|南向き|a southern region|suitable for the south|a southbound journey
+v0150|温もり|kindheartedness|nostalgia|body temperature
+v0151|頑丈な|healthy|stubborn|strict
+v0152|点検〈する〉|an inspection fee|a regular appointment|a critical examination
+v0153|停止〈する〉|suspension from school|a power failure|a resting point
+v0154|物音|a voice|a noise complaint|an echo
+v0155|防犯|disaster prevention|crime investigation|self-defense
+v0156|ぞっと〈する〉|feel cold|be astonished|feel excited
+v0157|警備〈する〉|alarm system|a police patrol|precaution
+v0158|新築〈する〉|reconstruction|new residence|extension
+v0159|収入|net profit|sales revenue|admission
+v0160|ごく|merely|slightly|extremely rarely
+v0161|せいぜい|at least|more or less|as usual
+v0162|出費〈する〉|financial loss|a living allowance|a donation
+v0163|赤字|red ink correction|a budget surplus|an outstanding debt
+v0164|大金|cash payment|a high price|large investment
+v0165|税金|public funds|customs fee|income
+v0166|納める|govern|settle a dispute|repair
+v0167|含む|swallow|mix|consist entirely of
+v0168|公共料金|public transport fares|municipal taxes|service charges at a restaurant
+v0169|払い込む|pay back|pay in installments|transfer an account
+v0170|引き落とし|cash deposit|automatic renewal|money transfer
+v0171|手数料|commission-based salary|a gratuity|a cancellation penalty
+v0172|出し入れ〈する〉|receipts and spending|lending and borrowing|loading and unloading
+v0173|高くつく|be highly valued|rise in price|set a high price
+v0174|残高|remaining height|account statement|total earnings
+v0175|せっせと|steadily|relentlessly|hurriedly
+v0176|大まかな|carelessly|approximately equal|ambiguous
+v0177|差し引く|withdraw|mark down|balance an account
+v0178|努める|serve in office|study a subject|take on a role
+v0179|立て替える|rebuild|change a position|lend money
+v0180|援助〈する〉|financial dependence|a subsidy application|volunteer service
+v0181|返済〈する〉|compensation|interest|collection of debt
+v0182|安定〈する〉|peace of mind|fixed price|safety
+v0183|好き嫌い|food allergies|personal habits|strengths and weaknesses
+v0184|好物|luxury item|special product|good taste
+v0185|飽きる|become satisfied|lose patience|get accustomed to
+v0186|物足りない|lonely|unfulfilled in ambition|incomplete in form
+v0187|ボリューム|a magazine issue|a portion's price|a loudspeaker
+v0188|一口|one serving|the first words|a shared opinion
+v0189|かじる|chew|nibble with a spoon|lick
+v0190|ひとたび|for a while|one time after another|at the same time
+v0191|うまい|sweet|clever-looking|favorable
+v0192|いける|be permitted|become intoxicated|go well together
+v0193|渋い|sour-tasting|gloomy|plain-looking
+v0194|くどい|salty|stubborn|persistent in effort
+v0195|ファミレス|restaurant chain|family-run restaurant|cafeteria
+v0196|フルコース|set lunch|all-you-can-eat meal|formal table setting
+v0197|オーダー〈する〉|ranking|purchase request|a reservation
+v0198|催促〈する〉|an invitation|a warning|a reminder's deadline
+v0199|会計〈する〉|accounting department|a receipt|a financial statement
+v0200|バイキング|buffet table|banquet|self-service counter
+v0201|トレイ|plate|serving cart|counter
+v0202|器|utensil|cooking pot|measuring cup
+v0203|重ねる|overlap without touching|pile up by itself|lay flat
+v0204|ずらり［と］|in a heap|in alternating rows|one after another in time
+v0205|主食|side dish|a main ingredient|a set meal
+v0206|生|undercooked|freshly picked|untreated
+v0207|なま物|fresh produce|perishable goods|preserved food
+v0208|特製|handmade|limited edition|high quality
+v0209|粗末な|wasteful|coarse-grained|inexpensive
+v0210|購入〈する〉|procurement plan|sales contract|payment
+v0211|［お］買い得|a discount voucher|good purchasing judgment|wholesale price
+v0212|手頃な|low quality|discounted|handy to carry
+v0213|値引き〈する〉|bargaining|clearance sale|price revision
+v0214|おまけ〈する〉|a free sample|a bonus payment|a discount voucher
+v0215|返品〈する〉|exchange of goods|shipment returned to sender|purchase cancellation
+v0216|返金〈する〉|debt collection|price reduction|compensation
+v0217|価格|market value|cost of production|sales amount
+v0218|高価な|overpriced|luxurious|high-ranking
+v0219|金額|cash|a debt|financial value
+v0220|価値|worthwhile effort|a price tag|a moral standard
+v0221|品質|character|brand reputation|a quality grade
+v0222|消費税|sales revenue|customs duty|service tax
+v0223|オークション|competitive bidding|clearance sale|appraisal
+v0224|名物|famous person|a souvenir|local industry
+v0225|取り寄せる|place on hold|collect in person|order in bulk
+v0226|扱う|carry|respond politely|receive
+v0227|買い換（替）える|exchange a defective purchase|buy an additional item|change a payment method
+v0228|売り出す|put on display|advertise|clear out inventory
+v0229|チラシ|brochure|poster|price list
+v0230|切り取る|cut into pieces|clip together|remove by tearing
+v0231|パック〈する〉|a set menu|a skin lotion|a face cream
+v0232|包装〈する〉|packing materials|outer decoration|gift box
+v0233|試食〈する〉|food testing for safety|a sample product|food inspection
+v0234|試着〈する〉|trial purchase|clothing alteration|fitting room
+v0235|わりあい［に］|in a fixed proportion|equally|partly
+v0236|ダブる|double in size|make a copy|repeat a grade's lessons
+v0237|よす|leave temporarily|decline an invitation|rest
+v0238|わりと|roughly|especially|almost
+v0239|実物|real person|physical evidence|authenticity
+v0240|粒|powder|a kernel's skin|a tiny fragment
+v0241|スペース|blank page|a pause|vacancy
+v0242|現在|existence|current conditions|the present location
+v0243|過去|an error|a previous generation|a record of events
+v0244|年月|calendar year|monthly schedule|age
+v0245|月日|calendar|daily schedule|a lunar month
+v0246|日時|date of a deadline|scheduled duration|daily schedule
+v0247|今日|these days' events|the current era|this evening
+v0248|年代|generation|chronology|lifetime
+v0249|年間|year-end|a calendar year|every year
+v0250|年中|the middle of a year|once a year|year after year
+v0251|本年|last year|the main subject|a fiscal period
+v0252|日中|midday break|noon|daily average
+v0253|夜間|night duty|a night shift|late evening
+v0254|ただ今|immediately after|for a while|at the usual time
+v0255|先ほど|previously|the other day|just before a deadline
+v0256|近々|nearby in distance|in recent days|one day
+v0257|後日|the following day|the day before|a late arrival
+v0258|やがて|gradually|after a long delay|for a while
+v0259|いずれ|occasionally|for example|every other one
+v0260|今後|after that occasion|the recent past|an immediate consequence
+v0261|すでに|no longer|just now|as early as possible
+v0262|あらかじめ|prematurely|hastily|for the time being
+v0263|従来|obediently|following arrival|from now on
+v0264|あくる～|the coming year|every other|the previous
+v0265|一時|one occasion|one period|a temporary job
+v0266|一生|a single life form|once in a lifetime|one generation
+v0267|永遠に|continuously|indefinitely postponed|unchangingly
+v0268|夜明け|early morning|sunrise viewed directly|a new beginning
+v0269|起床〈する〉|standing up|get out of a chair|a rising trend
+v0270|もたれる|rely emotionally|feel exhausted|feel heavy-hearted
+v0271|フレッシュな|newly hired|energetic|unsalted
+v0272|乳製品|breast milk|infant formula|fermented foods
+v0273|洗い物|washing machine|detergent|clean clothes
+v0274|欠かす|be lacking|miss an appointment|be absent
+v0275|配達〈する〉|distribution|postal collection|home visit
+v0276|見出し|a discovery|a heading style|a table of contents
+v0277|一切（～ない）|one portion|one cut|a single occasion
+v0278|合間|an opening in a wall|a short distance|a chance encounter
+v0279|てきぱき[と]〈する〉|hurriedly|restlessly|methodically
+v0280|間|an occasion|an intermediary|a halfway point
+v0281|周辺|a perimeter line|a border|a peripheral device
+v0282|周囲|the central area|a nearby district|the diameter
+v0283|あと|a footprint|what remains|a predecessor
+v0284|すれ違う|miss an appointment|cross paths deliberately|overtake
+v0285|はう|sneak up on|slide|bend down
+v0286|替える|move house|take turns|exchange currency
+v0287|整える|shuffle|change the quantity|agree on a date
+v0288|ろくに（～ない）|not at all|rarely|halfway
+v0289|めりはり|a melody|a rhythm|a steady tempo
+v0290|何度も|frequently|at regular intervals|a few times
+v0291|ほぼ|just barely|roughly half|precisely
+v0292|寄り道〈する〉|visiting someone for a purpose|making a detour to avoid danger|returning by another road
+v0293|食物|an edible ingredient|a diet|a meal
+v0294|換気〈する〉|change of mood|air conditioning|gas exchange in the lungs
+v0295|いったん|once and for all|all at once|in the meantime
+v0296|物干し|air drying|dry goods|clothesline pole
+v0297|食卓|table manners|dining room|a prepared meal
+v0298|後回し|rotation backward|a later edition|passing something on
+v0299|削る|erase ink|cut into pieces|trim hedges
+v0300|かなえる|make a wish|suit one's preferences|allow a request to be made
+v0301|調節〈する〉|a regulation document|an arrangement|moderation
+v0302|ゆったり[と]〈する〉|careless|sluggish|unsteady
+v0303|売り買い〈する〉|business negotiation|purchasing power|barter
+v0304|思い浮かべる|come to mind|make up|remind someone
+v0305|独り言|an inner voice|a private opinion|a whispered conversation
+v0306|風呂場|public bath|bathtub|changing room
+v0307|かぐ|give off an odor|sniffle|inhale deeply
+v0308|寝つき|sleeping posture|time spent asleep|waking time
+v0309|用心〈する〉|carefulness in work|preparation|suspicion
+v0310|メッセージ|an announcement|a messenger|an interpretation
+v0311|炊事〈する〉|meal planning|dishwashing|food preparation time
+v0312|献立|food offering|a list of ingredients|meal expenses
+v0313|リクエスト〈する〉|recommendation|invitation|demand
+v0314|流し|running water|a drainpipe|drifting current
+v0315|ちぎる|cut with scissors|break in half|shred completely
+v0316|冷ます|become cold naturally|chill in a refrigerator|lose enthusiasm
+v0317|煮える|steam|boil something|become cooked by frying
+v0318|味付け〈する〉|flavoring ingredient|taste preference|food presentation
+v0319|薄める|fade|spread thinly|make simpler
+v0320|甘み|sweet food|kindness|sugar content
+v0321|工夫〈する〉|a craftsman|manual labor|a new invention
+v0322|添える|serve separately|season|provide the main dish
+v0323|挟む|pinch off|put beside|cut into
+v0324|加減〈する〉|addition|physical condition|an adjustment knob
+v0325|固まる|stiffen something|settle a dispute|become stubborn
+v0326|なめる|sip|chew|swallow
+v0327|臭い|fragrance|bad reputation|smell perception
+v0328|冷める|cool deliberately|freeze|lose one's temper
+v0329|余分な|remaining|ample|insufficient
+v0330|容器|a serving utensil|an appliance|capacity
+v0331|賞味期限|sell-by date|manufacturing date|safe storage temperature
+v0332|手作り|handwritten|handicraft|made to order
+v0333|もてなす|serve someone at work|show off|amuse oneself
+v0334|もれる|spill deliberately|overflow|drip
+v0335|ごちゃごちゃ〈な／する〉|noisy and crowded|complicated|disorganized people
+v0336|元|a former employee|capital funds|an original document
+v0337|自動的な|self-sufficient|spontaneous|mechanical in manner
+v0338|さっと|quietly|gently|carelessly
+v0339|清掃〈する〉|purification|sweeping tool|sanitation worker
+v0340|取り除く|take apart|wipe off|set aside
+v0341|素材|manufacturing process|quality|a completed product
+v0342|表示〈する〉|a display device|an instruction|an explanation
+v0343|分類〈する〉|classification standard|a type of object|sorting fee
+v0344|すすぐ|wash with soap|soak|wring out
+v0345|ネット|online service|web page|network of people
+v0346|吸収〈する〉|inhalation|collection|extraction
+v0347|泥|soil|dust|clay
+v0348|知恵|knowledge|intelligence test|practical experience
+v0349|可燃ごみ|burnt rubbish|industrial waste|nonflammable waste
+v0350|資源ごみ|natural resources|waste of resources|organic waste
+v0351|粗大ごみ|bulky furniture|construction debris|illegal dumping
+v0352|古新聞|newspaper archive|outdated news|used paper
+v0353|分別〈する〉|divide equally|distinguish right from wrong|distribute
+v0354|ごみ袋|trash can|shopping bag|garbage collection
+v0355|生臭い|smell burnt|smell musty|taste raw
+v0356|大小|size difference|large quantity|relative importance
+v0357|しゃぶる|chew|swallow|sip
+v0358|おむつ|baby blanket|underwear|sanitary pad
+v0359|双子|siblings|a pair of children|second child
+v0360|衣類|fabric|dress code|clothing industry
+v0361|入れ替える|take turns|switch partners|rearrange furniture
+v0362|狂う|become angry|lose concentration|become disoriented
+v0363|処分〈する〉|distribute|treat medically|settle a payment
+v0364|不用品|defective products|unpaid goods|daily necessities
+v0365|はがす|scrape|tear apart|wipe off
+v0366|束|a cluster|a handful|a row
+v0367|しばる|squeeze|restrict movement|tie oneself to an obligation
+v0368|段ボール|wooden crate|paper carton contents|packing paper
+v0369|ガムテープ|adhesive bandage|masking paper|rubber band
+v0370|押し込む|press down|force someone to leave|push aside
+v0371|リスト|ranking|register of attendance|inventory count
+v0372|引っ掛かる|hang from|be suspended|get caught doing wrong
+v0373|持ち上げる|carry away|pick out|support from below
+v0374|担ぐ|bear responsibility for|put on a hat|drag along
+v0375|くたびれる|feel sleepy|feel discouraged|get fed up
+v0376|すき間|spare time|a hollow|a recess
+v0377|中身|the middle part|personal identity|the main body
+v0378|さっさと〈する〉|in a fluster|abruptly|sluggishly
+v0379|つるす|suspend operations|string together|hook onto
+v0380|まさに|certainly someday|sincerely|unexpectedly
+v0381|居心地|one's location|one's mental state|a place to stay
+v0382|一変〈する〉|a single change|an unusual incident|a turning point
+v0383|アンテナ|broadcast signal|radio receiver|awareness of danger
+v0384|いっそ|even more|just in case|in any event
+v0385|街|a main road|a marketplace|a suburb
+v0386|都市|municipal government|capital city|urbanization
+v0387|下町|city center|underground shopping area|castle town
+v0388|土地|geography|territory of a nation|local customs
+v0389|活気|energy source|vigorous health|economic growth
+v0390|人通り|public transport|a pedestrian crossing|a crowded street
+v0391|絶える|cut off deliberately|extinguish|become obsolete
+v0392|坂|a ridge|a mountain pass|a steep cliff
+v0393|辺り|a boundary|the other side|an approximate amount
+v0394|付近|recently|the neighborhood association|the immediate future
+v0395|住宅|residential district|accommodation fee|housing construction
+v0396|地区|a geographical division line|an administrative office|a zone number
+v0397|エリア|distance|a route|a boundary
+v0398|中間|intermediation|an interval in time|an average
+v0399|境|a junction|a division of labor|a frontier settlement
+v0400|斜め〈な〉|horizontal|crooked|vertical
+v0401|抽選〈する〉|selection by examination|an election|a deduction
+v0402|避難〈する〉|criticism|refugee status|disaster prevention
+v0403|訓練〈する〉|instruction|a military exercise plan|practice examination
+v0404|見回る|look around|look after|inspect equipment
+v0405|築く|accumulate|repair|design
+v0406|見当|a viewpoint|a target|a discovery
+v0407|落書き〈する〉|a signature|an omitted character|a rough draft
+v0408|強化〈する〉|compulsion|reinforcement material|intensified competition
+v0409|自治体|self-government|community center|local assembly
+v0410|知事|knowledgeable person|municipal mayor|government official
+v0411|応える|promise|offer|submit
+v0412|住民|citizenship|residential area|households
+v0413|身分証明書|proof of income|a residence permit|a certificate of employment
+v0414|生年月日|age|birthplace|a birth certificate
+v0415|署名〈する〉|famous name|printed name|seal impression
+v0416|修正〈する〉|restoration|renewal|repair costs
+v0417|年金|annual income|retirement age|insurance premium
+v0418|施設|institutional system|equipment installation|public service
+v0419|ロッカー|safety deposit box|changing room|luggage storage service
+v0420|建築〈する〉|architecture style|building site|civil engineering
+v0421|リニューアル〈する〉|contract extension|reopening ceremony|product launch
+v0422|近づける|draw near|make shorter|reduce a difference
+v0423|福祉|good fortune|public health|happiness
+v0424|年度|calendar year|annual budget|anniversary
+v0425|交替〈する〉|exchange of goods|substitution in a recipe|traffic intersection
+v0426|収集〈する〉|harvest|storage|acquisition
+v0427|配布〈する〉|distribution schedule|allocation of staff|delivery fee
+v0428|処理〈する〉|settle an argument|dispose of a person|arrange furniture
+v0429|需要|requirement|necessity|public request
+v0430|提供〈する〉|sponsorship agreement|submission|service fee
+v0431|用途|practicality|a necessary expense|an intended recipient
+v0432|故郷|one's ancestors|birth certificate|old residence
+v0433|地元|local government|landowner|home advantage
+v0434|離れる|depart deliberately|separate something|lose contact permanently
+v0435|つかむ|observe|hold out|reach for
+v0436|帰省〈する〉|repatriation|homecoming celebration|provincial government
+v0437|アクセス〈する〉|a transport interchange|internet subscription|a route map
+v0438|改善〈する〉|reform of a system|repair of damage|a good deed
+v0439|行事|schedule|a ceremony venue|routine work
+v0440|はるか〈な〉|vague|ancient|remote in possibility
+v0441|誇り|honor bestowed|vanity|self-confidence
+v0442|載る|board a vehicle|publish|appear on stage
+v0443|宣伝〈する〉|propaganda department|public relations officer|sales promotion budget
+v0444|作成〈する〉|manufacturing|composition of members|preparation of materials
+v0445|見慣れる|become skilled at|recognize immediately|overlook
+v0446|近郊|urban outskirts|nearby countryside|city center
+v0447|描く|copy out|photograph|print
+v0448|若者|juvenile behavior|the younger brother|new recruits
+v0449|Uターン〈する〉|a round trip|a detour|a return ticket
+v0450|行き来〈する〉|daily commute|a round-trip fare|a crossing
+v0451|担う|carry by hand|take over a business|be responsible to someone
+v0452|行き先|a future plan|a starting point|an itinerary
+v0453|方面|one side|a method|a viewpoint
+v0454|行き帰り|coming and going freely|a return ticket|commuting allowance
+v0455|横断〈する〉|a horizontal line|a cross section|a pedestrian walkway
+v0456|通行〈する〉|a commute|a traffic rule|a passageway
+v0457|歩行者|a traveler|a passerby on a bicycle|a road worker
+v0458|絶えず|without hesitation|regularly|occasionally
+v0459|手段|a procedure|a trick|a course of action decided
+v0460|公共|shared ownership|public announcement|common knowledge
+v0461|運賃|shipping cost|transport allowance|fuel expenses
+v0462|つかまる|become attached|take captive|get hold of an idea
+v0463|アナウンス〈する〉|broadcast program|publicity|spoken guidance fee
+v0464|見合わせる|compare visually|face each other|overlook
+v0465|乱れる|confuse someone|quarrel|become scattered
+v0466|再開〈する〉|reconstruction|reunion|repeated occurrence
+v0467|ICカード|credit card|employee ID card|magnetic ticket
+v0468|免許|qualification|authorization fee|an exemption
+v0469|左右|balance|a horizon|crossroads
+v0470|直線|direct route|upright posture|a right angle
+v0471|なだらかな|flat|polished|steady
+v0472|間隔|distance traveled|a pause in work|a sense of distance
+v0473|スムーズな|slippery|fluent in a language|flexible
+v0474|指す|beckon|tap|wave
+v0475|のろのろ〈な／する〉|leisurely|clumsily|sluggish from illness
+v0476|ぐるぐる[と]|in a spiral pattern|one after another|rolling about
+v0477|パンク〈する〉|tire pressure|engine failure|a traffic collision
+v0478|慎重な|timid|serious|careful about money
+v0479|気を抜く|lose heart|take a deep breath|let out a sigh
+v0480|生産〈する〉|livelihood|raw materials|industrial growth
+v0481|供給〈する〉|a supplier|distribution channel|a subsidy
+v0482|栽培〈する〉|agriculture|plant breeding|harvesting
+v0483|農家|farmland|agronomist|agricultural village
+v0484|作物|a product design|a work of art|a production site
+v0485|漁業|fishing port|fish market|fish farming
+v0486|栄える|be honored|show off|grow thickly
+v0487|普及〈する〉|supply|accessibility|general admission
+v0488|急増〈する〉|a sudden rise in price|a steep slope|a rapid expansion of territory
+v0489|情緒|sentimentality|a mood swing|emotional instability
+v0490|向上〈する〉|ambition|promotion|upward direction
+v0491|構成〈する〉|a component|a construction plan|an agreement
+v0492|重視〈する〉|seriousness|close observation|a high opinion
+v0493|提案〈する〉|a submitted document|a recommendation letter|an agenda
+v0494|検討〈する〉|inspection|an examination result|a debate
+v0495|不可欠な|unavoidable|irreplaceable|incomparable
+v0496|妨げる|forbid|cancel|postpone
+v0497|生える|raise a plant|develop a skill|increase in number
+v0498|著しい|famous|outstanding in ability|obvious to everyone
+v0499|参考|an opinion|an examination|participation
+v0500|リスク|uncertainty|a loss|a disadvantage
+v0501|現地|local residents|present location|a construction company
+v0502|教わる|teach|practice|memorize
+v0503|願書|a wish|a recommendation|an admission ticket
+v0504|推薦〈する〉|nomination process|a referee|an endorsement fee
+v0505|狙う|gaze at|intend|ambush
+v0506|意志|an opinion|consciousness|ambition
+v0507|開始〈する〉|a starting point|opening ceremony|departure
+v0508|通常|ordinary-looking|constantly|customary practice
+v0509|担任〈する〉|subject teacher|class representative|school principal
+v0510|受け持つ|hold in one's hands|receive|take possession of
+v0511|委員|committee chair|employee|delegate's office
+v0512|なじむ|become attached|become ordinary|get along
+v0513|充実〈する〉|completion|satisfaction survey|practical application
+v0514|高等〈な〉|luxurious|high-ranking|high-priced
+v0515|ステップ|a walking pace|a ladder|a procedure manual
+v0516|過程|an academic course|a family background|a timetable
+v0517|取り上げる|look up|hand in|set aside
+v0518|欠ける|omit|break something|omit a detail
+v0519|優秀な|kind-hearted|elegant|academically qualified
+v0520|修了〈する〉|admission|repair|the end of a journey
+v0521|ふさわしい|convenient|proportionate in quantity|coincidental
+v0522|認識〈する〉|approval|familiarity|proof
+v0523|語学学校|school of linguistics|vocational college|translation agency
+v0524|学ぶ|imitate for fun|teach|take an exam
+v0525|学習〈する〉|school attendance|academic research project|practice materials
+v0526|学力|school record|educational qualification|learning motivation
+v0527|教養|training of a teacher|child-rearing|school administration
+v0528|参考書|textbook|answer booklet|exercise book
+v0529|書き込む|rewrite|cross out|copy by hand
+v0530|書き取る|write from memory|make a draft|copy by printing
+v0531|記号|serial number|a written character|a password
+v0532|図|a plan of action|an illustration caption|a shape
+v0533|下線|a lower row|a horizontal stripe|a footnote
+v0534|法則|legislation|manners|a legal judgment
+v0535|志す|volunteer|decide firmly|look up to
+v0536|徹夜〈する〉|late at night|staying up late|night shift
+v0537|上達〈する〉|promotion|a skilled person|completion of training
+v0538|こつこつ［と］|silently|repeatedly|little by little
+v0539|地道な|plain-looking|cautious|down-to-earth in conversation
+v0540|根気|stubbornness|enthusiasm|concentration
+v0541|効率的な|low-priced|skillful|immediate
+v0542|旺盛な|abundant|vigorous in appearance|eagerly anticipating
+v0543|基礎|a foundation stone|a standard|a basis for comparison
+v0544|基本|a textbook|a principle of morality|an original version
+v0545|除く|overlook|set aside temporarily|neglect
+v0546|現状|an actual object|a phenomenon|an official report
+v0547|おろそかな|careless in speech|inferior|simplistic
+v0548|可能〈な〉|permission|ability|probability
+v0549|実現〈する〉|implementation plan|a real object|a manifestation
+v0550|混同〈する〉|mixture|disorder|coincidence
+v0551|複数|a duplicate|a plural ending|a large number
+v0552|活用〈する〉|practical application fee|vitality|daily use
+v0553|挑戦〈する〉|provocation|an attempt at an exam|competition
+v0554|範囲|a boundary|a target|a radius
+v0555|パターン|a model example|a specimen|a fashion trend
+v0556|あらゆる|every other|one of several|some of each
+v0557|課題|a school subject|homework deadline|a research result
+v0558|段落|a stage in progress|a line break|a concluding sentence
+v0559|箇所|a numbered item|a passage in a book|a fixed position
+v0560|用紙|stationery|a paper application|a document
+v0561|応用〈する〉|practical usage guide|a response|a request
+v0562|選択〈する〉|an election|an extraction|a preference
+v0563|当てはまる|guess correctly|apply pressure|assign a role
+v0564|述べる|recite|dictate|summarize
+v0565|言い換える|interpret into another language|speak again louder|correct a false statement
+v0566|考え込む|be convinced|think of an idea|misunderstand
+v0567|限る|run out|reach the end|draw a boundary
+v0568|紛らわしい|deceptive in intention|vague|indecisive
+v0569|さっぱり（～ない）|barely|suddenly|without hesitation
+v0570|勘|a misunderstanding|a sense of direction|calculation
+v0571|本番|the main program|one's turn|a real-life example
+v0572|迫る|escape from|chase after|close off
+v0573|必死な|inevitable|serious|reckless
+v0574|いっせいに|without stopping|alternately|gradually
+v0575|終了〈する〉|cancellation|graduation|deadline
+v0576|回収〈する〉|recovery from illness|a reply|circulation
+v0577|採点〈する〉|a selected point|a scoring standard|an average mark
+v0578|確実な|accurate|confident|probable
+v0579|受講〈する〉|registration for a course|a lecture fee|permission to teach
+v0580|書き留める|stop writing|record a voice|keep a diary
+v0581|目標|a boundary marker|a standard|a label
+v0582|心構え|peace of mind|a firm resolve|a moral principle
+v0583|学問|academic question|schooling fees|scholarly achievement
+v0584|分野|farmland|a qualification|a branch office
+v0585|取り組む|assemble parts|pair up for a contest|adopt a plan
+v0586|意欲|a decision|a motive|an attitude
+v0587|思いつく|think through|assume|be reminded by someone
+v0588|発明〈する〉|discovery|development|ingenuity
+v0589|分析〈する〉|classification|disassembly|interpretation
+v0590|継続〈する〉|succession|a connection|inheritance
+v0591|ほんの|almost|indeed|approximately
+v0592|受け入れる|hand over|take back|put inside
+v0593|キャンパス|school building|student life|school grounds fee
+v0594|休講〈する〉|school holiday|class break|temporary school closure
+v0595|講師|a teaching assistant|a schoolteacher|a visiting professor
+v0596|学会|student council|alumni reunion|study group
+v0597|わずか［な／に］|barely enough|slightly less|extremely rare
+v0598|論理的な|theoretical|rational in temperament|persuasive
+v0599|論じる|disagree|object|complain
+v0600|引用〈する〉|a reference number|an allusion|an example
+v0601|訳す|explain a reason|apologize|summarize
+v0602|編集〈する〉|publication|compilation fee|revision of an opinion
+v0603|要旨|intention|main text|a requirement
+v0604|明確な|bright|obvious in hindsight|precise in measurement
+v0605|挙げる|lift|complete a task|celebrate a success
+v0606|用いる|prepare|serve a purpose|exploit unfairly
+v0607|手書き|a manuscript|calligraphy|a personal signature
+v0608|一気に|in a panic|one after another|little by little
+v0609|完成〈する〉|success|a perfect score|a finished product
+v0610|起動〈する〉|operation|activation code|a movement
+v0611|本体|essential nature|a main office|an original form
+v0612|キーボード|control panel|number pad|key holder
+v0613|ディスプレイ|exhibition|screen resolution|visual design
+v0614|接続〈する〉|contact|access|continuation
+v0615|検索〈する〉|inspection|detection|an index
+v0616|転送〈する〉|transmission speed|a change of residence|delivery confirmation
+v0617|文書|a written character|a literary style|a paragraph
+v0618|設定〈する〉|an assumption|an installation fee|a specified location
+v0619|余白|a blank page|spare time|surplus stock
+v0620|フォント|letter size|printing style guide|character encoding
+v0621|カーソル|pointer finger|scroll bar|mouse button
+v0622|改行〈する〉|paragraph indentation|line spacing|paragraph spacing
+v0623|区切る|classify|restrict|settle decisively
+v0624|貼り付ける|stick to a plan|attach a label verbally|fasten loosely
+v0625|強調〈する〉|an intonation|coercion|reinforcement
+v0626|拡大〈する〉|expansion of business|magnification ratio|increased demand
+v0627|消去〈する〉|extinguishing a fire|deletion key|cancellation of an event
+v0628|上書き保存〈する〉|save under a new name|save to a backup|restore a previous version
+v0629|順序|priority|a sequence number|a ranking
+v0630|印刷〈する〉|publication|transcription|engraving
+v0631|プリンター|photocopier|scanner|printing company
+v0632|インク|pigment|paint|toner cartridge
+v0633|求人|job seekers|recruitment agency|job advertisement fee
+v0634|志望〈する〉|an aspiration to volunteer|a hopeful prediction|preference survey
+v0635|エントリー〈する〉|enroll someone else|participate without registering|submit an essay
+v0636|携わる|carry together|take possession of|contribute money
+v0637|生かす|give birth to|earn money|make a living
+v0638|貴社|our company|your branch office|an affiliated company
+v0639|御中|dear sir or madam|to the person in charge|company headquarters
+v0640|動機|a moving mechanism|an opportunity|an intention
+v0641|熱意|ambition|hot temper|sincerity
+v0642|学歴|academic ability|school record|educational policy
+v0643|不問|not permitted|unanswered|irrelevant
+v0644|制限〈する〉|restriction period|a standard|a deadline
+v0645|特技|special knowledge|an advantage|a hobby
+v0646|協調〈する〉|harmony in music|coordination fee|compromise
+v0647|肝心な|earnest|central|cautious
+v0648|精一杯|with care|beyond one's ability|barely enough
+v0649|アピール〈する〉|a legal appeal|an advertisement|a recommendation
+v0650|対応〈する〉|a match|a counterpart|a correspondence table
+v0651|合同〈する〉|collusion|a contract|a gathering
+v0652|望ましい|hopeful|expected|admirable
+v0653|好ましい|fond of|pleasant-looking|convenient
+v0654|公平〈な〉|equal in amount|open to the public|peaceful
+v0655|せめて|approximately|if possible|to some extent
+v0656|受け取る|accept responsibility|take over|collect a fee
+v0657|内定〈する〉|an internal decision process|tentative appointment date|employment contract
+v0658|辞退〈する〉|resignation|withdrawal from society|dismissal
+v0659|契約〈する〉|a promise|a treaty|a written pledge of apology
+v0660|入社〈する〉|admission to an organization|company inauguration|employment examination
+v0661|心得る|memorize|realize|approve
+v0662|社会人|social worker|a sociable person|a citizen
+v0663|自覚〈する〉|personal conviction|self-confidence|a sense of guilt
+v0664|いよいよ|already|gradually|inevitably
+v0665|大企業|major undertaking|large-scale investment|business conglomerate
+v0666|大手|large hands|leading position in a race|wide-scale operation
+v0667|代表〈する〉|a delegate's authority|a sample|a symbol
+v0668|民間|civilian life|folk tradition|general public
+v0669|組織|an organizational chart|a system of rules|management
+v0670|従業員|staffing|a subordinate|a company officer
+v0671|新入社員|company newcomer training|a new graduate|a new member of a club
+v0672|派遣社員|part-time employee|dispatched instructor|contract employer
+v0673|オーナー|manager|founder|shareholder
+v0674|重役|an important role|a board meeting|a senior employee
+v0675|オフィス|administrative work|a study room|company headquarters
+v0676|支給〈する〉|distribution of tasks|supply shortage|salary increase
+v0677|出世〈する〉|worldly wisdom|a successful career plan|a change of occupation
+v0678|昇進〈する〉|ascent of a slope|progress in learning|appointment to office
+v0679|転勤〈する〉|a job change|business trip|transfer of ownership
+v0680|赴任〈する〉|accept a responsibility|leave a post|go on a business trip
+v0681|有給休暇|unpaid leave|annual salary|a travel allowance
+v0682|人事|talented personnel|human nature|social interaction
+v0683|人材|human resources expenses|building materials|manpower shortage
+v0684|人手|manual labor|a helping hand|a skilled worker
+v0685|モニター|supervisor|screen display settings|a surveillance camera
+v0686|業績|sales targets|business history|job duties
+v0687|資本|financing|an original cost|assets
+v0688|方針|direction of travel|a guiding person|a strategic objective
+v0689|我々|everyone|one another|their
+v0690|製品|manufacturing process|raw material|finished design
+v0691|売れ行き|sales profit|sales forecast|market price
+v0692|売り上げ|gross profit|sale proceeds after expenses|sales campaign
+v0693|コスト|selling price|a fee|financial burden
+v0694|果たす|use up|achieve fame|gain fame
+v0695|得る|request|allow|admit
+v0696|認める|inspect|suspect|assume
+v0697|ビジネス|commerce department|a business meeting|a profession
+v0698|就く|change jobs|seek a job|be promoted
+v0699|生きがい|a way of life|a joyful life|living expenses
+v0700|やりがい|a worthwhile goal|a sense of duty|personal satisfaction
+v0701|抱く|raise a child|pick up a bag|hold out a hand
+v0702|打ち合わせ〈する〉|striking a bargain|a briefing|a consultation fee
+v0703|アポイント|a reservation fee|a business contact|an interview result
+v0704|応対〈する〉|a response policy|customer relations|negotiation
+v0705|伝言〈する〉|hearsay|a legend|a verbal promise
+v0706|改めて|for the first time|from now on|in a new way
+v0707|じかに|frankly|immediately|personally chosen
+v0708|プロジェクト|a proposal|a projection|a work assignment
+v0709|意図〈する〉|an opinion|a purpose achieved|a wish
+v0710|新たな|freshly made|original|unfamiliar
+v0711|組む|assemble everyone|form a conclusion|interlock by itself
+v0712|取り引き〈する〉|a withdrawal|a discount|a settlement of accounts
+v0713|依頼〈する〉|an instruction|a demand|a commission fee
+v0714|任せる|entrust oneself|leave behind|give up a task
+v0715|引き受ける|borrow|receive a parcel|agree with
+v0716|こなす|get accustomed to|put off|hand over
+v0717|成果|a successful candidate|an expected result|an effect on society
+v0718|達成〈する〉|arrival|a completed product|progress
+v0719|作業〈する〉|manufacturing industry|a task assignment|workmanship
+v0720|保留〈する〉|reserve a seat|retain ownership|store safely
+v0721|やり直す|make amends|reconsider|repeat a mistake
+v0722|件|a document|a condition|a legal precedent
+v0723|急用|urgent delivery|emergency supplies|sudden illness
+v0724|至急|rapidly|suddenly|on short notice
+v0725|手順|a manual|a technique|an established rule
+v0726|移動〈する〉|a transfer of ownership|a change of opinion|migration policy
+v0727|大工|craftsmanship|a construction worker|a master craftsman
+v0728|ガードマン|lifeguard|a doorman|a police officer
+v0729|地位|one's location|a job title|a social class
+v0730|目上|the upper part of the eye|one's superior ability|a higher viewpoint
+v0731|敬意|dignity|courtesy|admiration
+v0732|敬う|obey|praise|admire beauty
+v0733|的確な|practical|precise in size|certain
+v0734|忠告〈する〉|loyalty|notification|a prediction
+v0735|サポート〈する〉|a supporter|sponsorship money|a service contract
+v0736|いばる|boast about oneself|give orders formally|show off wealth
+v0737|押し付ける|force open|attach firmly|make a request
+v0738|ご無沙汰〈する〉|being absent from work|forgetting one's manners|neglecting a duty
+v0739|恐縮〈する〉|become frightened|shrink physically|feel deeply moved
+v0740|信頼〈する〉|a request|a reliable person|credibility rating
+v0741|従う|follow up|chase away|summon
+v0742|うなずく|agree verbally|bow|tilt one's head
+v0743|反論〈する〉|opposition party|a counterproposal|criticism
+v0744|わびる|feel lonely|make excuses|regret an error
+v0745|やる気|a feeling of accomplishment|an intention|a good mood
+v0746|お世辞|polite speech|a farewell|a sincere compliment
+v0747|ごまをする|grind sesame seeds|make excuses|praise sincerely
+v0748|上等な|upper-class|superior in rank|expensive
+v0749|苦痛|hardship|discomfort in clothing|illness
+v0750|夫人|husband|daughter-in-law|maid
+v0751|ベテラン|elderly person|former employee|military service record
+v0752|平社員|full-time employee|regular customer|junior manager
+v0753|退職〈する〉|dismissal|a change of position|retirement allowance
+v0754|転職〈する〉|job transfer|promotion|career counseling
+v0755|首になる|lose one's head|be demoted|be suspended from work
+v0756|リストラ〈する〉|recruitment freeze|budget reduction|business closure
+v0757|独立〈する〉|self-confidence|solitude|independent research
+v0758|着々［と］|gradually without a plan|one after another|with increasing speed
+v0759|フリー〈な〉|released|unclaimed|public
+v0760|不平|inequality|discontented expression|a grievance procedure
+v0761|満足〈な／する〉|fulfillment of a duty|plenty|achievement
+v0762|辛抱〈する〉|suffering|a painful embrace|resignation to fate
+v0763|ぐっと|sip by sip|with a sigh|in a steady stream
+v0764|負う|shift the blame|borrow money|carry on one's head
+v0765|溶け込む|dissolve into liquid|melt down|accept eagerly
+v0766|やむを得ず|without permission|without hesitation|without success
+v0767|立ち上げる|stand something upright|raise someone's spirits|set up a display
+v0768|試みる|try on|test someone|examine
+v0769|専念〈する〉|an exclusive wish|a specialist's opinion|dedication ceremony
+v0770|悔やむ|blame oneself publicly|grieve for someone|resent
+v0771|見送る|overlook|look ahead|deliver a message
+v0772|逃す|run away|chase after|pass by
+v0773|重なる|put in layers|repeat|accumulate money
+v0774|引き止める|stop pulling|pull back|hold together
+v0775|特殊〈な〉|unusual-looking|exclusive|superior
+v0776|身の回り|one's physical condition|one's waist measurement|personal reputation
+v0777|状況|a scene|a report|a condition imposed
+v0778|競技〈する〉|competitive ability|sportsmanship|an athletic field
+v0779|競う|contest a decision|race against time|argue over money
+v0780|戦う|argue|resist passively|train for a fight
+v0781|勝負〈する〉|odds of winning|a result|a prize
+v0782|勝敗|competitive spirit|winning streak|a close match
+v0783|勝利〈する〉|a prize|a triumphal parade|victory speech
+v0784|破る|tear a piece of paper|break a promise|surpass a record
+v0785|やっつける|intimidate|mock|retaliate
+v0786|敗れる|break apart|lose one's job|give up
+v0787|攻める|blame|charge money|urge on
+v0788|逆転〈する〉|reverse rotation|a return match|a counterattack
+v0789|開会〈する〉|opening ceremony|a meeting hall|a public session
+v0790|中断〈する〉|a middle section|a break in an object|a cancellation
+v0791|延長〈する〉|an extended line|a long distance|postponement
+v0792|勇ましい|dignified|reckless|boastful
+v0793|勢い|a social position|a favorable trend|a force of habit
+v0794|さすが［に］|even so|surely|indeed for the first time
+v0795|観客|spectator seating|sightseers|invited guests
+v0796|敵|hostility|an enemy country|an adversarial relationship
+v0797|グラウンド|playing equipment|a baseball team|an underground floor
+v0798|順位|a priority rule|a sequence number|a scoring system
+v0799|トレーナー|training program|sweatpants|team coach's office
+v0800|指導〈する〉|leadership ability|a guiding principle|a director
+v0801|取り入れる|carry away|pick out|take over
+v0802|ハードな|solid|difficult to understand|strict
+v0803|通用〈する〉|pass through|come into fashion|be easy to carry
+v0804|技|talent|skill training|a magic trick exposed
+v0805|今に|at present|until now|for the time being
+v0806|格好|an outfit's price|a fashion trend|a first impression
+v0807|持ち物|property rights|a carrying case|luggage allowance
+v0808|身につける|carry along|memorize facts|get dressed up
+v0809|センス|common sense|preference|aesthetic theory
+v0810|ダサい|plain|clumsy|old-fashioned in attitude
+v0811|いまひとつ|not yet|somehow|still a little
+v0812|スタイル|fashion industry|a model's posture|a method
+v0813|足元（足下）|footsteps|a foothold for expansion|the soles of the feet
+v0814|ウエスト|the west|hip size|waistband
+v0815|見た目|eyesight|visual inspection|a first impression
+v0816|人目|eye contact|public reputation|a person's gaze
+v0817|色彩|color scheme|brilliance|painting
+v0818|華やかな|flowery in speech|well-developed|extravagant
+v0819|鮮やかな|newly harvested|experienced|easy to recognize
+v0820|統一〈する〉|a single item|standardization rules|government control
+v0821|フリーサイズ|free fitting service|oversized|a custom size
+v0822|ぶかぶか〈な／する〉|puffy|empty inside|ill-fitting at the shoulders
+v0823|生地|one's birthplace|bare skin|raw ingredients
+v0824|綿|wool|silk|linen
+v0825|オーダーメイド|handmade|tailor's workshop|made in small quantities
+v0826|サングラス|reading glasses|contact lenses|sun visor
+v0827|（ボタンが）取れる|be sewn on|be fastened|wear out
+v0828|浴衣|bathrobe|formal kimono|summer uniform
+v0829|イベント|an occurrence|an occasion for celebration|an event organizer
+v0830|アイドル|an ideal|a popular singer's fan|a celebrity agency
+v0831|ステージ|a phase|a performance schedule|backstage area
+v0832|興奮〈する〉|amusement|enthusiasm for study|a sense of wonder
+v0833|続々［と］|in parallel|gradually|repeatedly
+v0834|演劇|a performance venue|a scenario|a dramatic technique
+v0835|劇場|a stage set|a rehearsal room|an auditorium entrance
+v0836|役者|a role|a cast list|a theatrical agent
+v0837|主役|a protagonist's personality|the leading actor's fee|a major responsibility
+v0838|セリフ|a stage direction|a saying|a dramatic script
+v0839|演技〈する〉|a plot|an actor's role|a rehearsal
+v0840|オーケストラ|a brass band|a string quartet|a concert hall
+v0841|リズム|melody|tempo|musical style
+v0842|鑑賞〈する〉|appraisal of value|an award|an aesthetic sense
+v0843|芸術家|a craftsman|an entertainer|an art critic
+v0844|監督〈する〉|a screenplay writer|a manager's assistant|a film producer
+v0845|あらすじ|an outline drawing|a plot twist|a theme
+v0846|ありふれた～|familiar to oneself|widespread in popularity|old-fashioned
+v0847|ばかばかしい|careless|naive|petty
+v0848|退屈〈な／する〉|sleepy|unmotivated|gloomy
+v0849|人物|personal history|human nature|social standing
+v0850|場面|a location|a surface|a background
+v0851|展開〈する〉|exhibition|business strategy|an opening scene
+v0852|テンポ|beat|rhythm|melody
+v0853|評判|evaluation criteria|publicity campaign|an award
+v0854|評価〈する〉|reputation|a mark on an exam|a critical remark
+v0855|感想|inspiration|sentiment|an idea for a story
+v0856|賞|a prizewinner|a commendation ceremony|a reward ceremony
+v0857|書物|a written document|calligraphy|bookshelf
+v0858|絵本|comic strip|illustrated encyclopedia|painting manual
+v0859|作品|a product|workmanship|an author's achievement
+v0860|著者|a copyright holder|a publisher|an editor
+v0861|書き手|handwriting|a pen holder|a narrator
+v0862|ペンネーム|a signature|a nickname|a brand name
+v0863|主人公|head of household|the narrator|the leading actor
+v0864|ロマン|an engagement|a romantic personality|a love letter
+v0865|伝記|a family register|a historical novel|an autobiography
+v0866|人生|human nature|a way of living|one's livelihood
+v0867|神話|a religious doctrine|a fairy tale|a historical legend
+v0868|中世|the Middle East|middle age|the modern era
+v0869|文明|a cultural heritage|enlightenment|literature
+v0870|忠実な|honorable|polite|methodical
+v0871|奇妙な|curious about something|delicate|suspicious of others
+v0872|背景|a back view|a stage backdrop's color|a distant prospect
+v0873|実際|reality check|practical use|a factual example
+v0874|文句|a sentence pattern|a catchphrase|a spoken command
+v0875|果たして|after a while|apparently|perhaps
+v0876|発想〈する〉|inspiration from others|a proposal|creative ability
+v0877|由来〈する〉|a reason|a historical tradition|a starting date
+v0878|空想〈する〉|a daydreamer|a false memory|wishful thinking
+v0879|連想〈する〉|a connection in reality|an allied group|a sequence of events
+v0880|解釈〈する〉|an explanation of a procedure|translation|comprehension
+v0881|発行〈する〉|publication date|circulation figure|a publishing company
+v0882|生み出す|raise a child|draw out|earn a profit
+v0883|読書家|book collector|literary critic|bookseller
+v0884|習い事|school homework|academic studies|training camp
+v0885|こだわる|be stubborn about everything|be concerned for someone|follow a plan
+v0886|こだわり|a habit|a special requirement|personal taste in general
+v0887|凝る|be stiff in the shoulders|solidify|concentrate formally
+v0888|熱中〈する〉|fever|heatstroke|enthusiastic support
+v0889|コレクション〈する〉|a collector|an exhibition|a storage room
+v0890|多彩な|brilliant|skillful|extravagant
+v0891|素人|layperson's opinion|private citizen|unskilled labor
+v0892|初心者|one's original intention|a freshman|a new employee
+v0893|本格的な|formal|expensive|advanced
+v0894|名人|famous person|celebrity|skilled artisan's workshop
+v0895|共通〈する〉|public|ordinary|frequent
+v0896|ブーム|a booming sound|rapid growth|a popular product
+v0897|アウトドア|open-air equipment|outdoor clothing|an excursion
+v0898|編み物|woven fabric|embroidery|sewing
+v0899|手品|handicraft|magic powers|fortune-telling
+v0900|占い|a prediction based on evidence|a good omen|superstition
+v0901|手話|a gesture|a hand signal|body language
+v0902|伝統|a legend|a custom introduced recently|inheritance rights
+v0903|作法|a working method|a legal procedure|etiquette training
+v0904|撮影〈する〉|a shadow|a photograph album|cinematographer
+v0905|レンズ|mirror|viewfinder|camera shutter
+v0906|宝くじ|prize money|a winning number|a lucky charm
+v0907|当たる|strike deliberately|guess wrongly|take a chance
+v0908|コツ|experience|intuition|a learning method
+v0909|瞬間|a blink|an instant photograph|an interval
+v0910|組み合わせる|fit together naturally|put in order|fasten
+v0911|身近〈な〉|related by blood|one's relatives|personal belongings
+v0912|気候|weather forecast|atmospheric pressure|seasonal change
+v0913|シーズン|four seasons|a seasonal product|holiday period
+v0914|四季|four periods of life|seasonal scenery|seasonal change
+v0915|ふくらむ|blow up deliberately|become plump|increase in number
+v0916|梅雨|plum season|spring rain|a sudden shower
+v0917|初夏|the first summer of one's life|midsummer|the beginning of the year
+v0918|温帯|thermal belt|a warm current|a tropical region
+v0919|属する|follow|be attached physically|report to
+v0920|確率|accuracy|efficiency|a fixed rate
+v0921|夕立|evening mist|sunset glow|an evening breeze
+v0922|にわかな|recent|gradual|permanent
+v0923|覆う|overturn|peel off|fold
+v0924|びしょびしょな|damp|sticky|humid
+v0925|あいにく〈な〉|unexpectedly|reluctantly|carelessly
+v0926|吹雪|a snowdrift|a cold wave|a snowstorm warning
+v0927|凍える|freeze something|become cold-hearted|get frostbite
+v0928|冷え込む|cool something down|catch a chill|lose enthusiasm
+v0929|陽気〈な〉|sunshine|heat|a festive occasion
+v0930|日和|a clear day forecast|daily weather report|sunny intervals
+v0931|日差し|a sundial|a difference in daylight hours|sun exposure damage
+v0932|いっそう|still not|a single layer|on the other hand
+v0933|一段と|one step|a higher grade|by degrees
+v0934|急速な|urgent|quick to respond|accelerated
+v0935|ぐんぐん［と］|persistently|in a straight line|without hesitation
+v0936|いくぶん|a few portions|for some reason|a small amount remaining
+v0937|めっきり|clearly visible|suddenly|completely
+v0938|あまりに［も］|nearly|hardly|very rarely
+v0939|差|a remainder|a shortage|a percentage
+v0940|本来|afterward|at present|by habit
+v0941|接近〈する〉|close contact|a shortcut|a nearby location
+v0942|備える|repair|prevent|buy supplies
+v0943|砂|gravel|dust|soil
+v0944|あふれる|spill something|be filled deliberately|flood a place
+v0945|降水量|water level|precipitation forecast|rainy days
+v0946|観測〈する〉|observation post|weather forecast|measurement standards
+v0947|大気|air pressure|a grand ambition|weather
+v0948|荒れる|behave violently|damage something|lose patience
+v0949|傾く|lean something over|take an interest|look sideways
+v0950|またぐ|stride forward|span several years|cross a river by boat
+v0951|応答〈する〉|an answering machine|a conversation|a reply envelope
+v0952|静まる|silence someone|settle down to work|calm someone else
+v0953|もたらす|bring along|carry back|hand over
+v0954|及ぼす|catch up with|reach out for|stretch one's hand
+v0955|及ぶ|influence|extend something|attain a rank
+v0956|去る|remove|avoid|dismiss
+v0957|ひとまず|first of all|once and for all|in the first place
+v0958|直後|directly behind|a later consequence|in the near future
+v0959|行動〈する〉|a movement|an activity plan|a trip
+v0960|万一|one in ten thousand exactly|by all means|even if
+v0961|傾向|inclination of a surface|direction of travel|a personal preference
+v0962|達する|make progress|deliver|inform
+v0963|災害|an accident|harmful consequences|a calamity warning
+v0964|大地|a large plot of farmland|the mainland|earth's surface area
+v0965|広大な|broad-minded|generous|numerous
+v0966|砂漠|a sand dune|wilderness|a dry climate
+v0967|谷|a ravine entrance|a mountain pass|a riverbed
+v0968|滝|rapids|a cascade of sparks|a waterway
+v0969|岸|a riverbank path|a coast guard|a fishing pier
+v0970|海辺|coastal waters|seabed|a beach resort
+v0971|透明な|easy to understand|obvious|colorless
+v0972|底|a foundation|the ground|support
+v0973|生き物|a living thing's habitat|a pet owner|a life form's evolution
+v0974|生物|biological classification|a biology textbook|a living environment
+v0975|植物|planting|botany|horticulture
+v0976|芽|a seed|a sprout's root|an omen
+v0977|人間|humanity's ideals|human nature|interpersonal relations
+v0978|天然|natural environment|natural resources|untreated material
+v0979|日光|daylight hours|sun exposure|solar energy
+v0980|昇る|improve in quality|be promoted|go upstream
+v0981|日陰|a silhouette|a cloudy interval|a shady personality
+v0982|夕焼け|evening sunlight|sunburn|the glow before sunrise
+v0983|飛び回る|fly back|jump over|wander aimlessly
+v0984|鳴く|weep|shout|call out to someone
+v0985|し［い］んと〈する〉|silently watching|still without moving|calmly
+v0986|休息〈する〉|breathing|a speech pause|recovery
+v0987|ゆっくり〈する〉|quietly|leisure activities|nervously
+v0988|ごろごろ〈する〉|rolling on the floor|thunder rumbling|a pile of objects
+v0989|だらだら［と］〈する〉|sleep lazily|in a continuous stream|without preparation
+v0990|のびのび〈する〉|stretch one's body|grow vigorously|act without rules
+v0991|くつろぐ|feel relieved|take a break from work|lie down
+v0992|こもる|shut someone in|lock a room|store up
+v0993|ぐうぐう|a grumbling voice|a rattling sound|breathing heavily
+v0994|どっと|with a thud|little by little|in a heap
+v0995|切り替える|replace with a new purchase|sever relations|change seats
+v0996|あれこれ|one after another|here and there|either one
+v0997|芝生|a grass seed|a grassy plain|a garden path
+v0998|転がる|roll something|tumble off|turn over in bed
+v0999|うなる|sigh|mumble|whisper
+v1000|ボート|ferry terminal|raft|sail
+v1001|こぐ|steer|anchor|pull a rope
+v1002|展覧会|an exhibition venue|a trade fair ticket|a public viewing day
+v1003|ばったり|stop suddenly|meet by arrangement|fall backward
+v1004|はらはら〈する〉|falling flower petals|restlessly|with excitement
+v1005|［お］墓|memorial service|a burial ground entrance|a funeral
+v1006|突っ込む|pull out|punch|poke at
+v1007|見渡す|look over a document|look after|look ahead
+v1008|眺める|observe scientifically|look into|keep staring angrily
+v1009|眺め|an outlook on life|a lookout point|visual acuity
+v1010|かすかな|small|unclear in meaning|distant
+v1011|おぶう|carry in one's arms|lean on someone's back|put on one's shoulders
+v1012|最適な|the most popular|idealistic|the newest
+v1013|余裕|surplus goods|financial reserves|a vacant seat
+v1014|旅|a trip itinerary|tourism industry|a journey's end
+v1015|レジャー|free time|recreation facilities|a holiday allowance
+v1016|訪れる|call for someone|greet a visitor|pay respects
+v1017|体験〈する〉|a personal story|physical examination|practical skills
+v1018|冒険〈する〉|a bold plan|risk-taking personality|exploration costs
+v1019|見聞き〈する〉|an eyewitness account|hearsay|a sightseeing trip
+v1020|巡る|rotate an object|surround deliberately|wander aimlessly
+v1021|プラン|a blueprint|a proposal form|a budget
+v1022|思い立つ|think through|remember suddenly|realize
+v1023|豪華な|grand in scale|expensive|brilliantly colored
+v1024|手配〈する〉|distribution|assignment of tasks|advance payment
+v1025|前もって|in front|prematurely|for the first time
+v1026|便|a postal service|a convenient route|a one-way ticket
+v1027|空席|an empty room|an unfilled position|available capacity
+v1028|超過〈する〉|passing a checkpoint|surpassing others|overwork
+v1029|飛ぶ|jump off|scatter something|disappear
+v1030|思いがけず|unintentionally|unreasonably|without realizing it
+v1031|引き返す|pull something back|return a borrowed item|change one's destination
+v1032|間もなく|without a break|just before|in the past
+v1033|宿泊〈する〉|lodging expenses|a hotel reservation|a night's accommodation fee
+v1034|大幅な|a wide cloth|large in size|a wide-ranging topic
+v1035|旅先|one's future travels|a starting point|a travel guide
+v1036|各地|all directions|every district office|various countries
+v1037|名所|a famous person's residence|an address|a local specialty
+v1038|市場|a marketplace entrance|market price|market research
+v1039|免税店|a discount store|a tax office|a customs checkpoint
+v1040|風景|an outlook|the background of an incident|landscape painting
+v1041|海水浴|sunbathing|a seaside resort|a hot spring bath
+v1042|もぐる|dunk something|sink|float on the surface
+v1043|跡|a footprint pattern|a historic site entrance|a clue
+v1044|位置|a rank|a positional advantage|a location map
+v1045|めいめい|by name|every other person|in order
+v1046|しばしば|without a pause|at regular intervals|sometimes
+v1047|出来事|an accomplishment|a scheduled event|an unexpected encounter
+v1048|測定〈する〉|a fixed amount|a measurement instrument|an estimate
+v1049|定期的な|on a fixed date|a subscription fee|consistent in quality
+v1050|血圧|blood sugar|blood circulation|blood vessel
+v1051|体力|physical constitution|physical education|bodily exertion
+v1052|心身|a mental state|mindfulness|personal identity
+v1053|健やかな|peaceful|energetic|well-nourished
+v1054|かたよる|lean something over|overturn|put on weight
+v1055|小柄な|small-patterned|short-sleeved|slender
+v1056|寿命|life expectancy statistics|a birthday|the span of a generation
+v1057|一般に|publicly|unconditionally|uniformly
+v1058|手首|palm|knuckle|elbow
+v1059|かかと|ankle|sole|instep
+v1060|つま先|fingertip|heel|toenail
+v1061|血管|blood circulation|blood pressure|vein inflammation
+v1062|さらさら〈な／する〉|fluffy|rustling noisily|thin and watery
+v1063|筋肉|sinew|muscular strength|lean meat
+v1064|障がい|an obstruction|an injury|physical weakness
+v1065|乗り越える|overtake a vehicle|change vehicles|leave behind
+v1066|傷跡|a wounded heart|evidence of damage|a scratch mark on furniture
+v1067|いびき|heavy breathing|a sigh|a sleeping posture
+v1068|体が持つ|keep one's body upright|maintain one's weight|have physical talent
+v1069|休養〈する〉|nutrition|recuperation expenses|a holiday
+v1070|疲労〈する〉|overwork|sleep deprivation|physical weakness
+v1071|不調〈な〉|discord|out of tune|unfavorable weather
+v1072|体調|physical examination|body temperature|constitution
+v1073|やや|almost|barely|rather than
+v1074|寝心地|sleeping position|dream state|sleep quality score
+v1075|大した|greatly improved|rather old|unimportant
+v1076|念のため|with careful thought|as a reminder|for one's own sake
+v1077|通院〈する〉|hospital admission|hospital transfer|hospital attendance record
+v1078|レントゲン|radiation therapy|ultrasound|a medical scan fee
+v1079|さらに|newly|as a result|over again
+v1080|おとろえる|become thin|feel tired|get old
+v1081|きたえる|scold|learn a skill|strengthen a material
+v1082|適度な|regular|precise|necessary
+v1083|予防〈する〉|a medical checkup|a forecast|a warning
+v1084|補給〈する〉|compensation|supply route|additional payment
+v1085|不足〈する〉|incomplete|unequal|unnecessary
+v1086|サプリメント|prescription drug|nutrient|dietary restriction
+v1087|取り戻す|retrieve from storage|return an item|make up for
+v1088|ワクチン|antibiotic|antibody|disinfectant
+v1089|加入〈する〉|admission fee|subscription period|membership card
+v1090|医師|a physician's license|a medical specialist's field|a medical researcher
+v1091|くれぐれも|steadily|apologetically|in detail
+v1092|具体的な|realistic|materialistic|practical
+v1093|程度|a limit|a rate|a rank
+v1094|ぼうっと〈する〉|carelessly|drowsily|unclearly spoken
+v1095|ふらふら〈な／する〉|unstable in shape|swaying something|in a panic
+v1096|意識|intention|knowledge|common sense
+v1097|しゃがむ|kneel|sit cross-legged|bend over
+v1098|視野|a viewpoint|eyesight|perspective drawing
+v1099|呼吸〈する〉|a heartbeat|respiration rate|inhaler
+v1100|詰まる|clog something|run out|stuff inside
+v1101|耐える|support someone|resist an attacker|forgive someone
+v1102|便秘〈する〉|diarrhea|indigestion|urinary retention
+v1103|～気味|flavor|one's mood|taste preference
+v1104|寒気|a cold wave|a cold draft|a chilly personality
+v1105|ねじる|strain a muscle|bend|dislocate
+v1106|しっしん|a fainting spell|eczema cream|a bruise
+v1107|はれる|clear skies|become stiff|turn red
+v1108|しきりに|intensely|persistently demanding|one time after another in order
+v1109|異常〈な〉|an exception|a strange event|emergency
+v1110|伴う|go with someone|bring along|follow behind
+v1111|単なる|simple-minded|singular|uncomplicated
+v1112|伝染〈する〉|heredity|dyeing|a contagious disease's symptoms
+v1113|反応〈する〉|a reflex test|a counterargument|resistance
+v1114|病む|be injured|ache|grieve
+v1115|負傷〈する〉|liability|a medical diagnosis|a scar
+v1116|重体|overweight|heavy labor|a critical opinion
+v1117|熱中症|enthusiasm|sunburn|heat rash
+v1118|細菌|virus|mold|microorganism research
+v1119|つまずく|stumble over words|slip on ice|lose momentum
+v1120|医療|medical research|therapeutic effect|medical equipment
+v1121|高度〈な〉|high altitude|high temperature|high speed
+v1122|実績|practical ability|a proven method|working experience requirement
+v1123|負担〈する〉|an assigned duty|a financial loss|workload allocation
+v1124|適用〈する〉|adaptation|an exception|approval
+v1125|手当て|a housing allowance|preparation|first-aid kit
+v1126|尽くす|run out|use something sparingly|perform a service
+v1127|薬品|a medicinal herb|a pharmacy|prescription instructions
+v1128|作用〈する〉|an operation manual|a useful purpose|practical application
+v1129|目安|eye comfort|a visual signal|a target value
+v1130|副作用|a secondary role|a countermeasure|a combined effect
+v1131|余計［に］|excessively early|additionally required|needlessly complicated
+v1132|余計な|remaining|surplus inventory|unnecessary worry
+v1133|もむ|rub off|knead dough|squeeze out
+v1134|告げる|announce publicly|convey indirectly|report on
+v1135|覚悟〈する〉|understanding|a pledge|a cautious attitude
+v1136|看病〈する〉|medical examination|health observation|a nurse's station
+v1137|配慮〈する〉|carelessness|planning|concern for the future
+v1138|遺伝〈する〉|a family heirloom|inheritance of property|a genetic test
+v1139|克服〈する〉|a conquest of territory|submission|recovery
+v1140|リハビリ|retraining for a job|reconstruction|physical therapy equipment
+v1141|肌|complexion|flesh|surface texture
+v1142|手入れ〈する〉|an inspection|grooming tools|manual inspection
+v1143|ケア〈する〉|worry|medical treatment plan|attention span
+v1144|維持〈する〉|preservation order|a holding period|financial support
+v1145|機能〈する〉|capability|a mechanism|an organ
+v1146|かえって|on the way home|again|instead of doing something
+v1147|刺激|a motive|an emotional response|a sudden impulse
+v1148|かさかさ〈な／する〉|coarse|a rustling sound|rough to the touch
+v1149|低下〈する〉|a low price|demotion|quality inspection
+v1150|くっきり〈する〉|sharply cut|completely|brightly
+v1151|つや|a mirror reflection|complexion|lusterless finish
+v1152|脂肪|oil|body weight|fatty tissue removal
+v1153|肥満〈する〉|weight gain|overeating|a large build
+v1154|減量〈する〉|a decrease in quantity|calorie intake|dietary restriction
+v1155|急激な|severe|abrupt in manner|intense in flavor
+v1156|一向に（～ない）|in the same direction|in one respect|once again
+v1157|疑わしい|suspicious-looking|unbelievable|dishonest
+v1158|姿勢|a figure|a gesture|a stance in a debate
+v1159|（医者に）かかる|catch a disease|depend on a doctor|make a medical appointment
+v1160|依存〈する〉|reliant on circumstances|addictive|indecisive
+v1161|映す|copy|transfer|photograph
+v1162|騒音|a commotion|a sound effect|an echo
+v1163|続出〈する〉|continuation|repeated attendance|continuous output
+v1164|思わず|without thinking it through|unaware of the fact|without knowing why
+v1165|一方|one method|a single person|half the total
+v1166|対立〈する〉|a confrontation scene|opposition party|standing opposite
+v1167|拒否〈する〉|disobedience|disagreement|disapproval
+v1168|訴える|accuse publicly|appeal a verdict|report a crime
+v1169|裁判〈する〉|a legal judgment|a courtroom|mediation
+v1170|関わる|be related by blood|participate|bother someone
+v1171|はねる|bounce|turn down a request|strike someone down
+v1172|犯罪|criminal punishment|a criminal record|an offense's motive
+v1173|暴れる|act rashly|be rude|get carried away
+v1174|乱暴〈な／する〉|disorder|tyranny|an outrage
+v1175|暴力|authority|military power|a violent temperament
+v1176|おどかす|warn|startle oneself|trick
+v1177|侵入〈する〉|immigration|invasion plan|a trespassing notice
+v1178|のぞく|look away|overlook a detail|look across
+v1179|見知らぬ|unfamiliar-looking|unnoticed|unidentified by the police
+v1180|近寄る|gather together|draw someone closer|befriend
+v1181|縮まる|shrink something|become wrinkled|reduce a distance
+v1182|無理やり|unreasonably|recklessly|without permission
+v1183|捜査〈する〉|a search warrant|an inspection|a criminal inquiry office
+v1184|確定〈する〉|certainty|a fixed date|a settlement amount
+v1185|明らかな|bright|well-known|clearly pronounced
+v1186|一致〈する〉|unity of purpose|agreement in principle|a consensus
+v1187|自ら|naturally|on one's own initiative|automatically
+v1188|居場所|a residence permit|a place to belong|a hiding place
+v1189|持ち主|a shareholder|a possessor's rights|a borrower
+v1190|あくまで［も］|as much as possible|without exception|absolutely certain
+v1191|実に|in fact as evidence|fruitfully|to tell the truth
+v1192|困難〈な〉|hardship allowance|a crisis|complicated
+v1193|改める|renew completely|repair damage|reconsider
+v1194|ようやく|soon|already|for now
+v1195|発生〈する〉|birthplace|progress|an outbreak warning
+v1196|相次ぐ|follow someone|replace|take turns
+v1197|飛び出す|fly away|jump over|pop something out
+v1198|一瞬|in one breath|in a single glance|instantaneously
+v1199|あり得ない|unlikely|unbelievable news|not yet possible
+v1200|荒っぽい|coarse-grained|careless about details|easily angered
+v1201|少年|young man|a juvenile court|early youth
+v1202|取り締まり|an inspection|tightening a screw|control room
+v1203|防止〈する〉|disaster relief|a protective barrier|a precautionary plan
+v1204|事情|an incident|personal feelings|a statement of reasons
+v1205|有無|ownership|a possession|uncertainty
+v1206|目撃〈する〉|an eyewitness|a sighting report|evidence
+v1207|判断〈する〉|evidence|intuition|a standard
+v1208|見逃す|send off|look past|lose sight of
+v1209|行方|a travel route|an itinerary|a guidepost
+v1210|未だに|not yet|formerly|for the first time
+v1211|不明〈な〉|not visible|invisible|uninformed
+v1212|過失|loss|fault in a product|a past failure
+v1213|誤る|apologize|correct a mistake|deceive
+v1214|もめる|complain|become entangled|hesitate
+v1215|予期〈する〉|expectation period|a forecast chart|a premonition
+v1216|流す|drift away|pour out|spread a rumor
+v1217|爆発〈する〉|an explosion site|a burst of anger's cause|combustion
+v1218|抜く|remove a stain|pierce through|come loose
+v1219|火災|fireworks|arson|a fire hazard
+v1220|消防車|ambulance|fire station|rescue helicopter
+v1221|少なくとも|the smallest possible|at most|more or less
+v1222|救助〈する〉|relief supplies|a rescue team|emergency treatment
+v1223|政策|a political measure's goal|an administrative system|party platform
+v1224|治める|heal|pay|study to mastery
+v1225|政党|a governing coalition|a political faction|parliament
+v1226|掲げる|lift with effort|publish a notice|a poster frame
+v1227|外交|foreign trade|international exchange|diplomatic mission
+v1228|コメント〈する〉|an opinion column|a criticism|a statement of policy
+v1229|発言〈する〉|a speaker's turn|testimony|a declaration
+v1230|国会|a national conference|a cabinet meeting|a political party
+v1231|議論〈する〉|a theory|a formal objection|a public address
+v1232|延びる|stretch something|grow longer deliberately|delay a person
+v1233|大臣|a senior official|an ambassador|a ministry
+v1234|議員|a delegate|a council meeting|a legislator's salary
+v1235|選挙〈する〉|a selection|nomination|a ballot paper
+v1236|演説〈する〉|an explanation|a lecture|a debate
+v1237|支持〈する〉|instruction|approval rating|a supporting beam
+v1238|各々|both parties|one after another|all together
+v1239|ばく大な|a huge explosion|immense in importance|a major undertaking
+v1240|不正〈な〉|incorrect answer|injustice in a society|unauthorized access
+v1241|思想|ideology of a party|a personal opinion|an intention
+v1242|改正〈する〉|reform|a correct answer|renovation
+v1243|実施〈する〉|a practical exercise|implementation date|enforcement officer
+v1244|要素|a requirement|a basic principle|a constituent's role
+v1245|成立〈する〉|success|establishment costs|an upright position
+v1246|事実|evidence|a real-life experience|a personal experience
+v1247|隠す|conceal oneself|cover up a surface|keep secret from oneself
+v1248|抱える|hold in one's hand|volunteer for a task|keep close
+v1249|支配〈する〉|distribution|command structure|management of staff
+v1250|非難〈する〉|evacuation|blameworthiness|a critical opinion
+v1251|要求〈する〉|a condition imposed|an urgent request form|an expectation
+v1252|デモ〈する〉|a protest march's route|a public speech|an exhibition
+v1253|およそ|roughly half|in general agreement|outside
+v1254|関連〈する〉|a related document|a chain of events|a correspondence
+v1255|反映〈する〉|a reflection in a mirror|a response|a social trend
+v1256|貢献〈する〉|a dedication|a donor|a service award
+v1257|寄付〈する〉|fundraising|a contribution box|an endowment
+v1258|平等〈な〉|equal amount|neutral|judicial fairness
+v1259|復興〈する〉|economic growth|reconstruction funds|revival festival
+v1260|義務|moral sense|responsibility accepted|an assignment
+v1261|制度|legislation|regulations|an institution's name
+v1262|景気|a business atmosphere|economic policy|a business cycle
+v1263|インフレ|high prices|currency depreciation|price controls
+v1264|加速〈する〉|an acceleration rate|sudden departure|quick movement
+v1265|上回る|go around above|take a higher route|rise in price
+v1266|予測〈する〉|a prediction method|an estimate|a weather report
+v1267|見解|a solution|understanding|a visual perspective
+v1268|増す|grow naturally|add something|become better
+v1269|水準|a water-level gauge|an average score|a leveling tool
+v1270|深刻な|deeply engraved|severe in temperament|profound
+v1271|呼びかける|shout across|give a name|call back
+v1272|世間|the world of nature|an era|social standing
+v1273|驚かす|be surprised|make nervous|impress
+v1274|ニーズ|wishes|market demand forecast|necessities
+v1275|了承〈する〉|consent form|a notification|acceptance letter
+v1276|個人情報|personal opinion|personal identity|business secrets
+v1277|プライバシー|secrecy|confidentiality agreement|a private life story
+v1278|定着〈する〉|arrival|a permanent address|fixed employment
+v1279|両立〈する〉|standing side by side|a dual purpose|agreement between two sides
+v1280|システム|an institution|a method|an organized plan
+v1281|煙|steam|haze|exhaust pipe
+v1282|公|a government official|a public announcement|public opinion
+v1283|マスコミ|mass communication theory|public relations|a press conference
+v1284|メディア|a news outlet's office|advertising industry|information technology
+v1285|取材〈する〉|a source of material|an interview appointment|a news article
+v1286|報道〈する〉|a news report's source|public notification|a press agency
+v1287|中継〈する〉|relay station|mediation|retransmission equipment
+v1288|訂正〈する〉|revision of a law|a corrected proof|an amended document
+v1289|ただちに|in a straight line|honestly|soon afterward
+v1290|コマーシャル|commerce|commercial broadcasting license|an advertisement fee
+v1291|国旗|a national anthem|a symbol of citizenship|a party flag
+v1292|様々な|differing|complicated|unusual
+v1293|国籍|citizenship application|ethnicity|country of birth
+v1294|先進国|a pioneer nation|a world leader|an industrial district
+v1295|呼称|a title of address|a nickname's origin|a verbal description
+v1296|宗教|a religious teaching|faith in a person|a sect's temple
+v1297|異文化|cultural differences|foreign civilization study|cultural exchange
+v1298|否定〈する〉|a negative opinion|refusal letter|a counterargument
+v1299|移民〈する〉|an emigrant's luggage|a refugee|a migrant worker's permit
+v1300|見方|an ally|appearance|an observation method
+v1301|権利|authority|authority to act|a benefit
+v1302|支援〈する〉|a sponsor|assistance program|endorsement
+v1303|飢える|feel hungry|crave affection|go on a hunger strike
+v1304|占める|close up|take possession of|dominate a market
+v1305|かつて|occasionally|already|until recently
+v1306|主張〈する〉|a strong opinion|insistence fee|an argument's premise
+v1307|交渉〈する〉|interference|diplomatic exchange|a contract
+v1308|比較〈する〉|a proportion|a contrast in color|a competition
+v1309|危機|danger|a sense of urgency|a critical period
+v1310|テロ|fear|a terrorist organization|a political assassination
+v1311|悲劇|a sad story's author|a sorrowful scene|a dramatic ending
+v1312|現に|currently|realistically|in person
+v1313|少子化|a small family|child poverty|population aging
+v1314|主に|primarily responsible|mostly in quantity|in particular
+v1315|環境|a boundary|surrounding landscape|ecological research
+v1316|温暖化|a temperate climate|a warmer winter|heat retention
+v1317|開発〈する〉|an invention|a development plan|resource exploitation rights
+v1318|調査〈する〉|an inspection report|a survey questionnaire|research materials
+v1319|エネルギー|fuel|electric power generation|physical stamina
+v1320|無限〈な〉|without restrictions|endless work|unlimited supply
+v1321|節電〈する〉|power cut|electric bill|electrical efficiency
+v1322|エコ|economical|energy-saving equipment|environmental impact
+v1323|省エネ|fuel shortage|electricity usage|renewable energy
+v1324|汚染〈する〉|a stain|contamination level|sewage treatment
+v1325|面積|surface shape|volume|perimeter
+v1326|守る|defend oneself verbally|observe closely|look after a child
+v1327|人柄|social class|personal reputation|human nature
+v1328|性質|temperament test|character building|quality of a product
+v1329|向く|turn something|be suitable for everyone|look toward
+v1330|温厚な|warmhearted|gentle in movement|thick-skinned
+v1331|社交的な|sociable manners|diplomatic|popular
+v1332|活発な|talkative|agile|energetic-looking
+v1333|頑固〈な〉|firmness|perseverance|a strong constitution
+v1334|素朴な|naive about society|plainly decorated|rustic craftsmanship
+v1335|無邪気〈な〉|carefree|unconcerned|honest
+v1336|謙虚な|modest in scale|timid|polite
+v1337|無口〈な〉|soft-spoken|shy in public|polite
+v1338|人見知り〈する〉|recognize people|fear strangers on sight|be unpopular
+v1339|おく病〈な〉|cautious|weak physically|timid in voice
+v1340|大胆な|careless|grand|reckless
+v1341|なれなれしい|well-acquainted|friendly|familiar in appearance
+v1342|厚かましい|thick-skinned|confident|impolite
+v1343|欲張り〈な〉|ambitious|selfish|materialism
+v1344|ねばり強い|stubbornly refusing|strong in body|patiently
+v1345|大ざっぱな|broad-minded|careless in manners|approximate in number
+v1346|だらしない|carefree|clumsy|shy
+v1347|ルーズな|large-sized|generous with money|flexible in thought
+v1348|短気〈な〉|a hurried decision|hasty decision-making|brief attention span
+v1349|ひきょう〈な〉|biased|dishonest|timid
+v1350|プライド|self-esteem|a sense of honor|conceit
+v1351|典型的な|conventional|representative in office|exemplary
+v1352|要領|a legal requirement|an outline drawing|a territory
+v1353|乗り|a vehicle ride|boarding|rhythm of music
+v1354|物事|possessions|an occurrence|business matters
+v1355|反面|a reversed surface|an opposite opinion|a reflection
+v1356|快適な|pleasant weather|convenient|carefree
+v1357|快い|comfortable to sit on|cheerful|agreeable in opinion
+v1358|心地よい|soft to the touch|satisfying|reassuring
+v1359|すがすがしい|cool to the touch|a refreshing flavor|cleanliness
+v1360|リフレッシュ〈する〉|a break|renewal|recovery
+v1361|穏やかな|mild in climate|quietly spoken|peace of mind
+v1362|心強い|strong-willed|brave|stubborn
+v1363|恋しい|in love|nostalgic|dear to someone
+v1364|前向き|facing the front|ambitious|future prospects
+v1365|めでたい|optimistic|ceremonial|admirable
+v1366|ラッキーな|fortunate coincidence|favored by others|optimistic
+v1367|幸福〈な〉|blessing|good luck|public welfare
+v1368|張り切る|stretch a string tightly|show off|become tense
+v1369|わくわく〈する〉|restless|hopeful|thrilling
+v1370|そわそわ[と]〈する〉|restlessly waiting|impatient|fidgeting in boredom
+v1371|うっとり[と]〈する〉|sleepy|absent-minded|relieved
+v1372|すっと〈する〉|move smoothly|disappear suddenly|feel reassured
+v1373|気分転換〈する〉|a mood swing|change of mind|a new intention
+v1374|ゆううつ〈な〉|melancholy weather|worry|sadness over a loss
+v1375|みじめな|unfortunate|pitiful-looking|humiliating
+v1376|つらい|harsh in speech|technically difficult|bitter in taste
+v1377|心細い|physically weak|pessimistic|low in spirits
+v1378|弱気〈な〉|weak-minded|negative thinking|a timid personality
+v1379|落ち込む|fall into a hole|become disappointed in others|lose momentum
+v1380|失望〈する〉|loss of confidence|a failed expectation|a hopeless situation
+v1381|絶望〈する〉|desperation|a pessimistic outlook|abandoning a wish
+v1382|傷つく|damage something|feel offended|be permanently scarred
+v1383|わずらわしい|complicated instructions|noisy|unpleasant to the touch
+v1384|うんざり〈する〉|feel nauseous|get tired physically|become discouraged
+v1385|戸惑う|lose one's way|wonder about a question|be speechless with grief
+v1386|ためらう|hesitate from confusion|be embarrassed|postpone
+v1387|申し訳ない|embarrassed|guilty|ashamed
+v1388|すまない|not finished|unsettled|unpaid
+v1389|仕方[が]ない|no method exists|an unavoidable event|nothing to do
+v1390|しまった|finished|closed|unfortunate
+v1391|恐れる|worry about|respect deeply|shrink back
+v1392|情けない|unfeeling|shameless|miserable-looking
+v1393|恥|disgraceful act|a guilty conscience|modesty
+v1394|別に（～ない）|in separate groups|nothing else|not yet
+v1395|構わない|do not prepare|do not interrupt|do not object
+v1396|はきはき〈する〉|energetically|confidently|precisely measured
+v1397|清潔な|pure in heart|innocent|tidy
+v1398|客観的な|a spectator's opinion|passive|impersonal in tone
+v1399|冷静な|coldhearted|quiet in speech|logical
+v1400|もっともな|most of all|reasonable in cost|natural-looking
+v1401|謙そん〈する〉|politeness|shyness|self-denial
+v1402|若々しい|childish|inexperienced|newly appointed
+v1403|ユニークな|eccentric|independent|remarkable
+v1404|唯一|unified|single-handedly|first of all
+v1405|洗練〈する〉|washing|training|a moral improvement
+v1406|品|an item of merchandise|quality control|a variety
+v1407|広々[と]〈する〉|wide-ranging|open-minded|widely scattered
+v1408|ふわふわ〈な／する〉|slippery|elastic|delicate
+v1409|断然|precisely|suddenly|unconditionally
+v1410|結構な|sufficient|complicated|unnecessary
+v1411|見事な|efficient|large-scale|honorable
+v1412|貴重な|high-priced|rarely found|high-ranking
+v1413|質素〈な〉|simplicity of design|plain clothing|poverty
+v1414|同様な|similarity in appearance|a matching pattern|equal in quantity
+v1415|憎らしい|envious|annoyed|malicious
+v1416|強引な|powerful|competitive|self-confident
+v1417|うっとうしい|gloomy in color|depressed|damp
+v1418|やっかい〈な〉|time-consuming|difficult to understand|worrisome
+v1419|とんでもない|disappointing|not yet decided|unexpectedly far away
+v1420|安易な|inexpensive|unprepared|convenient
+v1421|無難な|comfortable|ordinary|easy to handle
+v1422|平凡な|peaceful|average in height|monotonous
+v1423|みっともない|untidy|poorly made|poor
+v1424|見苦しい|difficult to see|visually impaired|hard to distinguish
+v1425|みにくい|hard to read|disagreeable|unfair
+v1426|ぼろぼろな|worn out emotionally|crumpled|scattered in groups
+v1427|あわれな|miserly|unlucky|shameful
+v1428|乏しい|wasteful|dissatisfied|humble
+v1429|中途半端〈な〉|a midterm break|an intermediate level|a compromise
+v1430|まごまご〈する〉|be embarrassed|wander aimlessly|decline politely
+v1431|矛盾〈する〉|a conflict of interests|opposition|variable quality
+v1432|にやにや〈する〉|smiling politely|chuckling aloud|laughing sarcastically
+v1433|でこぼこ〈な／する〉（凸凹）|curved|slippery|zigzagging
+v1434|それなり|in one's own way|accordingly|correspondingly
+v1435|気が早い|be easily distracted|have quick reflexes|have a short temper
+v1436|気が重い|feel physically heavy|be reluctant to speak|be solemn
+v1437|気が合う|agree on an opinion|breathe in rhythm|be in a good mood
+v1438|気が利く|be clever at calculation|be quick to profit|take an interest
+v1439|気がつく|regain consciousness|come up with an idea|become interested
+v1440|気が強い|physically strong|courageous in danger|good at memorizing
+v1441|気が小さい|be narrow-minded|have little enthusiasm|have a short attention span
+v1442|気を遣う|spend one's energy|take notice of|feel nervous before speaking
+v1443|気が進まない|not make progress|not understand|not agree
+v1444|気にかかる|take an interest in|catch one's attention|become attached to
+v1445|気にくわない|lose one's appetite|feel nauseous|disagree with an opinion
+v1446|心が通う|have a change of heart|be emotionally moved|share a secret
+v1447|心が狭い|have a small heart|be timid|have few interests
+v1448|心が動く|lose interest|be restless|be deeply worried
+v1449|心を配る|distribute affection equally|worry about the future|make up one's mind
+v1450|心を引かれる|be led astray|be emotionally dependent|feel sympathy
+v1451|心を許す|forgive oneself|relax one's concentration|accept an apology
+v1452|胸が痛む|have chest pain|be deeply impressed|feel relieved
+v1453|胸が一杯になる|have a full stomach|be overwhelmed by work|feel proud
+v1454|胸をはずませる|puff out one's chest|exercise vigorously|feel a sudden fright
+v1455|頭が痛い|have a headache|have too much information|be angry
+v1456|頭が固い|have a hard skull|be slow to learn|be decisive
+v1457|頭にくる|come to mind|feel dizzy|lose concentration
+v1458|頭が下がる|lower one's head|feel ashamed|lose confidence
+v1459|顔が広い|have a broad face|be open-minded|be famous
+v1460|顔を出す|appear in a photograph|reveal one's identity|speak on someone's behalf
+v1461|目がない|have poor eyesight|be unable to judge|lose one's sense of direction
+v1462|目が離せない|be unable to remove one's glasses|be distracted|be closely watched
+v1463|目が回る|roll one's eyes|look around|be surrounded by people
+v1464|目に浮かぶ|float before one's eyes|look away|remember vaguely
+v1465|目にする|make eye contact|take a close look|recognize
+v1466|目に付く|stick to one's eyes|be watched closely|be attractive
+v1467|目を疑う|need an eye examination|look suspiciously at someone|be skeptical of an opinion
+v1468|目を向ける|move one's eyeballs|look up to someone|take a favorable view
+v1469|目を通す|look through a hole|keep one's eyes open|read carefully
+v1470|耳が痛い|have an earache|be offended by noise|be unable to listen
+v1471|耳が遠い|hear distant sounds|be out of touch|hear indistinctly through a wall
+v1472|耳にする|catch sight of|be told a secret|understand
+v1473|耳を傾ける|tilt one's ear|eavesdrop|take someone's advice
+v1474|耳を疑う|distrust a speaker|have difficulty hearing|pretend not to hear
+v1475|口がうまい|have good taste|speak quickly|be good at bargaining
+v1476|口が堅い|have a stiff jaw|be stubborn|speak formally
+v1477|口が軽い|have a light appetite|speak softly|speak cheerfully
+v1478|口が重い|have a heavy jaw|speak slowly|be reluctant to agree
+v1479|口が滑る|have a slippery mouth|mispronounce a word|forget what to say
+v1480|口が悪い|have bad breath|be a poor speaker|tell lies
+v1481|口にする|kiss|swallow whole|suit one's taste
+v1482|口に合う|fit one's mouth|agree with someone|be easy to pronounce
+v1483|口を出す|put one's mouth forward|speak first|offer praise
+v1484|手がふさがる|have blocked hands|be unable to move|have difficulty working
+v1485|手が空く|have empty hands|be careless|have no possessions
+v1486|手がかかる|catch one's hand|become expensive|need a helping hand briefly
+v1487|手が離せない|be unable to release one's grip|be dependent on someone|work without assistance
+v1488|手に入れる|put into one's hand|take advantage of|master
+v1489|手にする|hold someone's hand|put into practice|use skillfully
+v1490|手につかない|not stick to one's hands|be unskilled|give up midway
+v1491|手をつける|touch with one's hand|add a signature|help someone
+v1492|手を貸す|lend a tool|lend money|entrust a task
+v1493|手を休める|relax one's grip|put work aside permanently|relax one's standards
+v1494|手を抜く|pull out one's hand|omit a step by mistake|finish early
+v1495|腕がいい|have healthy arms|have strong muscles|have good judgment
+v1496|腕を磨く|polish one's arms|practice handwriting|develop strength
+v1497|腕が上がる|raise one's arm|be promoted|feel better
+v1498|肩を落とす|lower one's shoulders|relax|lose one's balance
+v1499|腹が立つ|stand one's belly upright|become hungry|become bloated
+v1500|腹を抱える|hold one's stomach in pain|be deeply worried|keep a secret
+v1501|足が出る|put one's foot outside|show a weakness|lose money unexpectedly
+v1502|足を伸ばす|stretch one's legs|take a long stride|make a journey easier
+v1503|足を運ぶ|carry one's feet|transport luggage|walk a long distance
+v1504|足を引っ張る|pull someone's leg physically|trip someone accidentally|follow behind
+v1505|何かと|for some reason|about anything|at any moment
+v1506|何だかんだ|whatever happens|for some reason|for this reason
+v1507|なぜか|why exactly|intentionally|for no reason
+v1508|何だか|something or other|without realizing it|slightly less
+v1509|何しろ|first of all|for that reason|in general
+v1510|何とも（～ない）|no matter how|not yet|nothing special
+v1511|どうか|by chance|necessarily|if anything
+v1512|どうにか|in any case|with ease|at any rate
+v1513|どうしても|why exactly|somehow|in every case
+v1514|どうせ|in the same way|in any event later|after all that effort
+v1515|どうやら|in some way|approximately|certainly
+v1516|とにかく|for the time being|in particular|at the same time
+v1517|とても（～ない）|very much|not especially|not quite
+v1518|より|starting from|instead of|according to
+v1519|いかに|why|no matter how|whatsoever
+v1520|いかにも|for instance|in other words|approximately
+v1521|それで|moreover|however|in other words
+v1522|そこで|at that place|by the way|nevertheless
+v1523|すると|if so|as a consequence|meanwhile
+v1524|なぜなら|that is to say|even if|as a result
+v1525|というのも|on the other hand|therefore|in addition
+v1526|つまり|finally|as specified|for instance
+v1527|いわゆる|generally speaking|so to speak|in other words
+v1528|その上|above that|therefore|on the contrary
+v1529|そればかりか|nothing but that|despite that|rather than that
+v1530|しかも|rather than|therefore|in particular
+v1531|また|instead|still|either
+v1532|しかし|although|therefore|also
+v1533|ところが|by the way|at that place|as expected
+v1534|それでも|even if|therefore|despite a future event
+v1535|（それ）にもかかわらず|even if it happens|regardless of whether|unrelated to
+v1536|そうはいっても|if that is said|speaking of that|in other words
+v1537|それにしては|for that purpose|even so|because of that
+v1538|一方|one method|a single person|half the total
+v1539|ただ|free admission|straightforward|merely once
+v1540|ただし|unconditionally|in addition|consequently
+v1541|なお|previously|instead|more or less
+v1542|または|and|if|therefore
+v1543|それとも|otherwise|either way|rather
+v1544|ところで|at that place|as a result|on the other hand
+v1545|さて|later|in conclusion|once again
+v1546|それでは|however|in that place|for that reason
+se2c4bd17bf44|愛称|a beloved person's name|a title of respect|a family name
+sc8f824d913b9|愛情|kindness|compassion|passionate enthusiasm
+s0b4491a4db33|愛する|to show affection|to admire|to be fond of oneself
+s37b77ad882f7|アウトドアライフ|rural living|camping equipment|life in the wilderness
+sd7d67f2703a4|あくる日|daybreak|the previous day|one day soon
+s2cc2fe23cec1|明け方|early morning fog|sunrise|the following morning
+sf2eb16e7d52f|足跡|footsteps|a route|evidence of a journey
+s1c18721211a6|味加減|taste preference|food texture|quantity of ingredients
+s4a1b7b46b087|足首|heel|wrist|knee
+sec928dd3d175|あだ名|pen name|alias used to hide identity|full name
+sa4c8e1ee466d|当たり|a nearby area|a collision|an expectation
+sb302cb3d2291|当てはめる|to guess|to assign randomly|to compare
+s0b3fe7caacba|当てる|to meet by chance|to touch gently|to predict incorrectly
+sa3dcdd1bb13c|アドバイス〈する〉|a recommendation|a consultation|an instruction
+s82e1a94b90be|亜熱帯|tropical region|temperate zone|southern hemisphere
+sf2b1bf0948b1|アポ|an application|a reservation number|a scheduled visit's purpose
+s6e2de6918fac|アポなし|without permission|without notice|uninvited
+s3402c6a20f63|甘え|sweetness|self-indulgence|a naive belief
+s7ecc55b7a82d|甘やかす|to sweeten|to comfort|forgive
+s1d64a8941346|あみ|woven cloth|mesh size|a trap
+sa79109b5a177|編む|sew|embroider|spin thread
+s3a22c3100866|あり得る|to be certain|to be reasonable|to be inevitable
+s5773be7d3ded|ありがとう|excuse me|please|congratulations
+s9cae854da1ce|ありとあらゆる|all at once|anything at all|as many as possible
+s738b2dcb5e8a|あるいは|therefore|otherwise|meanwhile
+s9e145dc9fd26|アルコール依存症|alcohol poisoning|alcohol intolerance|habitual drinking
+s7739931b79ff|アルミ缶|steel can|aluminum foil|recycling bin
+s05505cb87187|あれやこれや|here and there|one after another|either one
+seb5aa639c61e|安価な|easy|affordable|low in value
+s0a5b007d1457|アンダーライン|a lower row|a baseline|a footnote
+sb702516fa9d7|安定感|security|a stable income|a calm temperament
+s18f10d70d9bc|アンラッキーな|unhappy|unfavorable|unsuccessful
+sf547468149b8|言い直す|to translate again|to rephrase freely|to speak repeatedly
+s22f8d4d84c26|委員会|a commissioner|a delegation|an executive board
+s52291628c6c6|家柄|house design|a family crest|family income
+s5a4dac6258ac|いくらか|how much|how many|a few left over
+s180288da00cc|異国情緒|cultural exchange|foreign sentiment|homesickness abroad
+sd792280c985f|異常気象|unusual atmosphere|climate change|severe weather warning
+sdd7227c7c916|一流企業|a first business venture|a multinational company|a leading industry
+s5fe46a8ec4c0|一家団らん|family unity|a family reunion after years|living with one's parents
+s2d3b95e60bf8|一軒家|a single room|a one-story house|a private residence
+se7a8858dec7c|一生懸命〈な〉|for one's entire life|enthusiastically|at the risk of death
+s9e68b42c20c0|いっとき|one o'clock|once|a temporary job
+s286ab01442c0|遺伝子|heredity|genetic code|inherited property
+s1d8aadf15188|異文化交流〈する〉|cultural adaptation|international trade|foreign language learning
+sad3078b421b4|いまいち|one more|not yet finished|still a little
+sc1f21f14d967|医療機関|medical device|medical profession|medical insurance
+s3ba309993d8d|医療技術|medical qualification|medical knowledge|treatment method
+saccc0035961f|インドア|inside information|household chores|interior design
+scfe4cb96519f|インフレーション|inflated expectations|rising wages|economic growth
+sf16f2d47d639|ウイルス|bacteria|germ theory|infection
+s3c5b962f01ad|受け持ち|a person in charge|a task allocation|ownership
+s2039ce612ec8|うざい|gloomy|disgusted|tiresome work assigned
+seddea2703a43|後ろ向き|facing backward physically|old-fashioned|reversed
+sb6d52ac11c9a|打ち合わせる|to strike together|to negotiate a price|to consult an expert
+se11aedd7f293|映る|to move|to be photographed|to be shown deliberately
+s7bcf4ca0c88e|腕を上げる|to raise one's arm|to show one's strength|to gain confidence
+sf0e18ddd219d|馬が合う|to match horses|to be a good rider|match outfits
+sfe28307b3cb6|生まれる|to raise a child|to grow up|to produce
+s35ab594296ee|雨量|water level|humidity|rainy days
+sec05f6102b91|運動不足|insufficient exercise equipment|a lack of stamina|physical inactivity measurement
+sdf33760ccc05|永久に|for a long time|unchangingly|continuously
+s84ced153416d|衛星中継〈する〉|satellite reception|satellite navigation|a live studio program
+sd2139a9ec26e|エコバッグ|paper shopping bag|recycled plastic bag|garbage bag
+sa806c8ad957d|エコロジー|economics|environmental protection policy|a sustainable lifestyle
+sd6902567c402|エネルギー資源|energy supply|natural resources|fuel consumption
+sc72792f80e3e|円滑な|circular and slippery|flexible|fluent in speech
+s430ee5eabee1|演じる|to direct a play|perform a trick|to rehearse
+saf6e8ae19b7f|延長戦|a rematch|an extended winning streak|a drawn match
+se6f5609e6c3c|エントリーシート|an attendance sheet|a resume|an entry ticket
+s8783b92a7308|応接〈する〉|customer service|a reception room|an appointment
+s8f5ab70b827c|横断歩道|an overpass|a sidewalk|a crossroads
+s1c677a5eedbd|往復〈する〉|frequent visits|return fare|a round-trip fare
+sb0c49c21d959|大柄な|large-patterned|heavyset|tall
+safe30d45344e|オーバー〈する〉|to go over to the other side|to exaggerate|to cross over
+s84af5bb13ebd|おおよそ|in general|more or less equal|mostly
+saf2da827e261|おかげ|a favor owed|good fortune|a benefit
+sd8141697629b|悪寒|ill will|cold weather|a cold sweat
+s2ba3565e6832|おく病者|a timid child|a pessimist|a cautious person
+s9e1bd450e6f3|治まる|to be governed|to be paid|to heal completely
+s0e9e616e1599|お手製|self-produced materials|traditional craftsmanship|a handmade product's quality
+s98097e99c713|おめでとう|thank you|best wishes for recovery|welcome
+se176a9ca32bb|思いがけない|unintentional|unforeseen consequences|unreasonable
+s3c16dec8d556|思い込み|deep thought|a firm decision|a misunderstanding
+s6623c2d02d2f|思いつき|a recollection|a guess|inspiration from someone
+s14ab43f78126|思いやる|to imagine|to worry|to look back
+sdd5a2e3ad065|おわび|an excuse|regret|a consolation
+s3d67c2427d8a|おんぶ〈する〉|a shoulder ride|carrying in one's arms|shouldering luggage
+s50977bcd7d35|温和な|warmhearted|peaceful|mild weather
+sfa25ea9ce325|買い換（替）え|product exchange|an additional purchase|a purchase refund
+s7759441b304b|外見|external view|public opinion|personal impression
+s7ae3cbe19973|会合|a conference room|a reunion|a social association
+s2e2c23483b4d|外交官|foreign minister|a customs officer|a government bureaucrat
+s7e5977917312|介護士|registered nurse|home-care recipient|social worker
+s0e58ffbf060a|介護施設|medical clinic|retirement allowance|childcare center
+s8c0f8088c6a7|海底|coast|deep sea|ocean current
+s1e169ec3d97f|解答用紙|question paper|examination form|score sheet
+sd2f417fe45d1|外務大臣|prime minister|ambassador|foreign ministry
+sec0b9eaa0cb7|換える|to replace a broken item|take turns|to move house
+sfeb0f266ec71|書き込み|a handwritten manuscript|a transcript|a draft
+s00588c3fa52d|書き取り|a copied manuscript|a written translation|a writing exercise book
+s3e0ab5bed622|各自|everyone together|each district|one after another
+sa980f1b9fbdb|学習法|learning ability|study materials|educational theory
+sdee8be872758|学歴不問|education not recorded|academic history unknown|no work experience required
+sfa76069a6356|隠れる|to conceal something|to move away|to keep a secret
+s4f6fb0a77965|肩書き|shoulder writing|a professional reputation|a job description
+se666b6d306bb|固める|to become firm|to gather together|to melt
+s730bd2fddce2|価値観|a valuation|a sense of beauty|a worldview
+s0d2ad8b76e8c|勝ち負け|a match|a winning streak|a decisive result
+s6b18fa9442b8|かっこいい|fashionable clothing|elegant in manners|popular
+s9c2250bc19d0|学校推薦|school nomination process|a school reference book|admission by examination
+s41f958545b8e|かっこ悪い|poor posture|inconvenient|unpopular
+s62491293d1f5|家庭環境|family circumstances|residential surroundings|household budget
+sdce1c696677c|可能性|ability|opportunity|permission
+s9c7f2493cd9f|紙おむつ|cloth diaper|paper underwear|sanitary pad
+s6013a55482ef|体を壊す|to break the body physically|to injure a body part|to lose weight
+s459bfff149d9|換気扇|electric fan|air conditioner|exhaust pipe
+s98780fe12bae|環境汚染|environmental damage|ecological destruction|waste disposal
+sb13a0c0577f0|環境問題|climate policy|public nuisance|environmental research
+s32bd534b19b7|観光名所|a tourist information center|a historic site's address|a sightseeing route
+s6797ebb583bf|勘定〈する〉|an account balance|a receipt|an estimate
+sa7b3fd750798|感染〈する〉|contagious disease|an allergic reaction|immunity
+sc37ff0ae808e|感想文|a book review's author|an opinion essay topic|a summary
+sf82380ecf2dd|気圧|blood pressure|wind speed|humidity
+s365a4ef5d762|キープ〈する〉|store|reserve|protect
+s2892879e37b9|記憶|recording|memorization skill|an impression
+s1be043dc297f|気が短い|to be impatient while waiting|to be easily distracted|to be quick to decide
+s5247e77f0647|気が弱い|to have low motivation|to be physically weak|to be indecisive
+sdfece0e0ced7|聞き手|a narrator|a question|a respondent
+s62fee2c7aacc|聞き取る|to hear by chance|to transcribe from memory|to overhear
+sb3492cf13baf|聞き慣れる|to recognize a voice|to remember a melody|to listen attentively
+sa9193f98c285|危険防止|disaster prevention training|a danger warning|accident response
+sa6312a3081e5|着心地|fabric quality|a good fit in size|ease of putting on clothes
+s0c11e21bdc95|起床時間|time spent sleeping|bedtime|an alarm setting
+s66361c1f7134|傷口|scar|mouth injury|surgical incision tool
+s240a1095594b|傷つける|to get hurt|to blame|to insult deliberately
+s4ee0e8e8e27f|基礎的な|standard|elementary skill level|essential
+s56a4d24ec4a6|北向き|northbound|northern region|suited to a cold climate
+s6e5f7c591383|貴重品|expensive goods|rare items|a safe deposit box
+s863ccd01b0e3|気にかける|to take an interest in|to notice|to keep in mind
+s35ffe27f4341|記念撮影〈する〉|a memorial portrait|a souvenir photo album|photographic composition
+sed19ff0f11cf|基本的な|typical|original|general
+sc2ae6fa0af42|吸収力|an absorbent material|digestive power|understanding
+s8accffd12401|求人広告|employment notice board|a job seeker's advertisement|a recruitment agency
+sead78a721e3f|教育環境|educational policy|learning facilities|school surroundings
+s83f3e570b7a5|競技会|sports association|an athletic event's opening|a competition venue
+sdf3b9ed570ad|競技場|racecourse|gymnasium equipment|training camp
+s28904c001f23|協調性|agreement|teamwork training|social skills
+s01031d0353c9|漁村|fishing port|fishing community income|a coastal town
+sa96df030eed7|気力|physical strength|courage|determination
+s54e3c3639698|禁句|a prohibited action|a secret word|a curse
+s59a286495b98|筋肉痛|muscle strain|joint pain|muscle fatigue
+s3382870bc4ad|区域|borderline|district office|regional division map
+sa4cda6d172f1|区会議員|ward mayor|prefectural assembly member|parliamentarian
+s2999742a6b03|区切り|a boundary marker|a pause for thought|a deadline
+s94a256c417e5|くじ引き|a winning ticket|a raffle prize|random selection system
+s913b8bf70ed4|口げんか〈する〉|a debate|a verbal insult|a difference of opinion
+sd06b5ab9cc28|口コミ|gossip|a verbal recommendation fee|an online rumor
+s59314400b3df|口に合わない|to be difficult to pronounce|to disagree verbally|to be unappetizing in appearance
+s58a6f3e982de|口を滑らす|mispronounce|speak smoothly|gossip
+s8735f6abc46d|組み合わせ|a pair|a collection|a sequence
+sdbf11036f277|クライアント|customer service|a business partner|a contractor
+se1d935aea701|グランプリ|an international contest|a championship final|a gold medal
+se7cefb462531|玄人|a master artisan's skill|a veteran's experience|a specialist's opinion
+s5a025aa413db|計画|a scheme's goal|a timetable|a project proposal
+s37366c3def2c|経済危機|economic downturn|financial loss|a monetary policy
+sf8096bfb6d08|芸術鑑賞〈する〉|art criticism|art appraisal|an art exhibition
+s3c417fd77de4|軽傷|a superficial wound's cause|a slight illness|a mild pain
+s2bc7bb77a597|芸能人|artist|a performer training school|a public figure
+s4fd4ef68e2f2|経費|business capital|income tax|expenditure budget
+s4fde66af6144|警備員|police officer|bodyguard|night watch schedule
+s404595809350|警備会社|insurance company|police station|a private investigation agency
+sb08c61608773|契約社員|temporary agency worker|part-time worker|permanent employee
+s9fb9a15489eb|契約書|an agreement draft|a pledge of apology|application form
+sc05809978198|激減〈する〉|a reduction rate|depreciation|rapid disappearance
+scf1478834a05|激増〈する〉|a rise in price|rapid expansion|an acceleration
+s1335be7182da|血液型占い|blood typing|genetic counseling|personality test results
+s85438bf00183|下品な|low quality|cheap|ill-mannered in speech
+s44e9d89ed553|下痢〈する〉|stomachache|constipation|indigestion
+s1ed7463894c4|けれども|therefore|moreover|even if
+s7581344c7c57|建築家|carpenter|civil engineer|interior designer
+s31823180e797|件名|case number|a subject's name|document heading
+sb1456c4c007d|コインロッカー|cash box|coin dispenser|baggage counter
+s359222c34124|幸運〈な〉|happiness|favorable circumstances|prosperity
+s41e51eefe40c|後悔〈する〉|reflection|remorseful apology|a change of heart
+se18d718d85a1|高学歴|high academic ability|educational prestige|advanced studies
+s56d053e1cda4|高級な|expensive|luxurious-looking|upper-class in society
+s7055152b9ab6|工業|industrial engineering|construction industry|craft production
+s48717c50597f|高血圧|high blood sugar|anemia|hypertension treatment
+s16c220945781|公私混同〈する〉|public-private partnership|confusion over official duties|misuse of public funds
+s21c406ed8962|後進国|a backward region|an emerging market|foreign aid
+s65b61b8b720d|洪水|a high tide|a tidal wave|heavy rain
+s076aaa271639|公正〈な〉|officially recognized|public|equal in number
+s29556f72cb98|降雪量|snow depth|accumulated snow on a roof|snowy days
+s813b0dfcc992|好調〈な〉|favorable in price|high spirits|a popular trend
+s7f08691de6e7|肯定〈する〉|approval|agreement with a person|a positive attitude
+s077127275913|公的な|fair|social|publicly known
+sc56cc162b977|強盗|theft|fraud|extortion
+s06c35b2d89f7|合同発表〈する〉|a joint statement's text|a group exhibition|a press conference
+s9e8df53dc6b6|候補者|a nominee's recommendation|an applicant's qualifications|a representative
+s81627f52549b|合理的な|efficient|practical|logical in structure
+s30cc834bfca9|告知〈する〉|an advertisement|a warning|a public announcement board
+s5dbc86969d82|心得|mental preparation|a skill|common sense
+sf6995fac392a|心掛け|common sense|willpower|attention span
+s82491e90fddc|心が広い|to have a large heart|to have wide interests|to be sociable
+s8abbfaf851f0|心配り|anxiety|careful planning|emotional support
+s4de0d77d97de|個人旅行|traveling alone|private tour guide|business travel
+sd50b7443e556|古代|a previous generation|old-fashioned customs|medieval times
+s88584922b74c|こっそり［と］|silently|timidly|suddenly
+s828277f00405|コットン|wool|linen|synthetic fiber
+s0437a31c00fc|好む|to enjoy oneself|to desire|to choose freely
+sdc22bea7bee1|ごますり|sesame grinding|politeness|genuine praise
+s174dfbf95561|ごみ収集車|dump truck|street sweeper|recycling depot
+s69dcd3c98a04|こらえる|to prevent|to resist an opponent|to suppress someone
+s107ccbeeae80|娯楽|entertainment industry|hobby expenses|leisure time
+s2525d11ba500|凝り性|stubbornness|concentration|perseverance
+s2b1dd6264b6e|コレクター|hoarder|curator|antique dealer
+saafa9b7b521d|転がす|to tumble|to spin|to slide
+s3d65004387de|根気強い|stubborn|tenacious in an argument|tolerant of others
+sdc5d493f8b4b|コントロール〈する〉|supervision|management fees|operating technique
+s6167ee0760bc|再起動〈する〉|a relaunch|a factory reset|a software update
+s9cfed9e8f381|裁判官|prosecutor|lawyer|juror
+see02ef098b64|裁判所|a tribunal's decision|a judge's chamber|legal proceedings
+s0fd74b035ace|サイン〈する〉|an autograph book|a signboard|a signature stamp
+s10395ba98325|砂丘|sandbank|desert|rocky hill
+s7d4146ca0827|作者|a composer of music|a performer|a producer
+sb54b72a8ff12|殺人|attempted assault|a fatal accident|a suicide
+s7f97ce67230e|札束|a stack of tickets|a roll of coins|a large sum
+s4b8fb13be7f1|産婦人科|maternity ward|pediatrics department|childbirth expenses
+sfff9ae264823|散歩日和|a pleasant walking route|a stroll in fine weather|a sunny afternoon
+s36e49e7b5db8|シーズンオフ|end of a season|a canceled season|a seasonal holiday
+sc4cf9c3fad91|試飲〈する〉|a trial drink's price|a small sip|beverage inspection
+s9cbbaf2e7ae8|ジェネレーション|a generation gap|an era|a period of development
+sda68289f77f6|塩加減|salting method|salt content label|taste preference
+sef8b35c319ba|視界|eyesight|a viewpoint|visible range measurement
+s943dee4610ad|市会議員|city mayor|prefectural assembly member|city official
+s69e830f8fee4|自覚症状|self-diagnosis|objective symptoms|medical history
+s20624d75f3de|支給額|salary|a subsidy|an allowance claim
+sc9579e2a54d9|刺激的な|harmful|dangerous|emotionally moving
+se917d5521706|自己アピール〈する〉|self-introduction|self-praise|asserting a personal opinion
+s9cf37fa0e75f|自己主張〈する〉|self-confidence|self-expression through art|self-defense
+sf6846a1640cf|自己満足|conceit|personal achievement|fulfillment of a duty
+sc37e4c165db8|自己流|personal dress style|an individual preference|self-taught knowledge
+sbdeb68070101|支持者|an advocate's statement|a voter|a sponsor
+se67909686585|支出|living expenses|a payment due|a financial loss
+sb56d74f23c42|支持率|an electoral turnout|an election result|market share
+s0d503792ad07|沈む|to submerge something|fall|to become discouraged
+s00b4338f86c5|自然環境|natural landscape|ecological balance|living conditions
+sfd66c4e634f2|事前に|previously|ahead of schedule|before one's eyes
+sf566058862e2|試着室|changing room|dressing room backstage|clothing department
+s314905b0da87|市長|city councilor|town mayor|governor
+s6f221d551ecd|しつける|to scold|to punish|to instruct in a subject
+sa4c21b894243|失言〈する〉|a slip of pronunciation|false testimony|an omitted word
+s48da7bc94c83|失望感|despair|loss of interest|a sense of failure
+sd928a36b6908|指導者|a director|a supervisor's instructions|a guidebook author
+s302db57559ef|芝居〈する〉|a role|a dramatic gesture|a rehearsal
+s8b98e5618044|［お］芝居|a drama script|a theater|a stage set
+s82d3130fa582|死亡〈する〉|disappearance|a fatality rate|mourning
+sbced6dc94517|志望校|alma mater|a preferred course|school admissions
+sef4365e91a65|志望動機|a career goal|a desired position|a reason for resigning
+s0c3e7528a04e|資本金|operating profit|total assets|startup expenses
+sd29b1961427c|しみじみ［と］|sincerely apologizing|silently|repeatedly
+s95d1494e5085|指名手配〈する〉|a nomination|a search warrant|a police lineup
+s11ccea378e78|じゃ|therefore|however|besides
+sa020c504f313|車内アナウンス|station announcement|onboard advertisement|announcement of a new vehicle
+s8b5251ac52fb|ジャンプ〈する〉|a leap of faith|a high jump record|a spring
+s24298c9d6561|ジャンル|a style|a trend|a classification system
+sd3330fe450d6|自由行動|independent thinking|free movement of goods|acting without permission
+sf0aa50070f37|充実感|satisfaction with oneself|a sense of achievement|practical experience
+s10a8949ded40|重傷|critical illness|severe pain|a fatal injury
+sabbe69eb82e3|就寝〈する〉|sleeping soundly|bedtime|a night's rest
+s1e8a6c8de6d3|修正テープ|adhesive tape|packing tape|double-sided tape
+se84a36aafc11|住宅街|residential building|a housing plan|shopping district
+sa69798f797a3|住宅ローン|rent payment|housing allowance|property insurance
+scda1425a2a80|修了証書|diploma for graduation|certificate of attendance|professional license
+s0e855d2e8840|主観的な|selfish|personal|self-conscious
+s092a4a0ba550|縮小〈する〉|miniaturization technology|reduction in price|a shortened duration
+sbac89987e8f2|受賞〈する〉|a winning entry|nomination for a prize|an award ceremony
+sd38b851a3fba|出産祝い|a birthday present|a baby shower venue|a maternity allowance
+s6feaed6494b1|春夏秋冬|the passing of years|seasonal events|climate
+s12aac55afbcb|障がい者|an injured person|a care recipient|a patient
+sbe7fcd73e742|しょうがない|there is no method|nothing is wrong|it is unnecessary
+s6fb1e5d2a7a8|証言〈する〉|a witness|an eyewitness report's accuracy|a confession
+sff3fbc95ab92|少子高齢化|a shrinking population|a small elderly household|increased life expectancy
+sdef0173ec2e7|少女|young woman|daughter|youth
+sf5261ae14a3d|小心な|narrow-minded|careful|faint in color
+s0d85098a678c|消費期限|best-before date|manufacturing date|sell-by date
+sace49171b3d9|上品な|high quality|upper-class|polite in speech
+sb3096967f070|食欲旺盛な|greedy for food|overeating|a fondness for sweets
+scde2f5a95d8d|書籍|a book collection|a bibliography|publishing industry
+s7787b9a545c5|所得|income tax|profit margin|earnings statement
+sb35c7769ecf1|初歩|walking the first step|initial intention|basic skills test
+s04b9ef2c2cb0|城跡|a castle town|castle grounds|a reconstructed castle
+s893ace576988|深呼吸〈する〉|a sigh|heavy breathing|breathing exercises schedule
+sbe8aa8b6ec79|身体測定|physical examination|fitness test|body mass index
+se3ccc276481f|人身事故|personal injury insurance|a traffic violation|a fatality
+s27a7363dd39f|新入生|fresh graduate|transfer student|new school employee
+s1b59812f0a0d|新聞配達|newspaper subscription|news reporting|mail delivery
+se2b94dafa455|辛抱強い|stubborn|tolerant|resigned
+s87812bc9bfc2|森林火災|deforestation|forest damage|a wildfire warning
+s2a8420d0480d|人類|human nature|human species research|human civilization
+sc4f4322beec3|吸い込む|to swallow|absorb a liquid|to breathe out
+sf9c1d6392b14|推薦状|letter of introduction|reference book|application letter
+sef5386b83fe1|推薦入試|admission by interview|school recommendation|an exam reference book
+s047348a32aec|水分不足|water shortage|low humidity|insufficient fluid replacement
+sdce68161cf70|睡眠不足|drowsiness|sleep disorder|staying up late
+s7f074a57db22|図々しい|bold|thick-skinned in appearance|overconfident
+s73f1b5b2c4f1|スキンケア|skin treatment clinic|cosmetics|body care products
+sd2c6b60347bf|図形|a diagram|a graphic design|a silhouette
+s5db9682ad80d|すなわち|for example|therefore|so to speak
+see1ab492b091|素肌|skin tone|natural complexion|sensitive skin
+s7854ea657a3d|住まい|temporary lodging|a residential address|a household
+s4198d8626035|ずらっと|one by one|in a large pile|in separate groups
+s2459a3fe3ea0|座り心地|seating capacity|sitting posture|seat size
+s733000d5880a|税込|tax paid|subject to tax|excluding tax
+s0e87530141f6|星座占い|astronomy|a star chart|a lucky star
+s440d0f235dca|贅沢〈な〉|riches|extravagant spending plan|high quality
+s2f2f7e4fb0da|青年|adolescence|a young employee|a juvenile
+s96359c2c3e2d|性別不問|gender unspecified|gender equality|no marital-status restriction
+s9e478c0f8370|セールス|sales promotion|sales target|a salesperson
+sdaf1c3731805|世代交代|a generation gap|alternating generations|a family succession dispute
+seb3297c8a4f0|せっかち〈な〉|short-tempered|reckless|fidgety
+s8e68d5b938c4|節水〈する〉|water cut|water rationing|reduced water pressure
+sedd17c6a8169|絶望感|disappointment|a loss of motivation|pessimism
+sbfa37c7c5f4a|絶望的な|unlikely to succeed|abandoned|severely ill
+s75b21d8cb38c|選挙権|eligibility to stand for election|civil rights|a voting card
+s351d1ae5eb3a|選択肢|selection criteria|an electoral branch|an alternative proposal
+s20880b87d9df|総理大臣|cabinet secretary|president|finance minister
+s281465b06b2e|速度制限|speed restriction sign|speed measurement|traffic congestion
+sd5d33591b288|その結果|for that purpose|in the meantime|nevertheless
+s14f41a1f1a9f|そのため|in order to do that|on that occasion|even so
+s0f97f38d9329|それじゃ|however|by the way|for example
+s4b8e0d7e4393|それなら|despite that|speaking of that|if not
+s4f42101368b5|それに|therefore|whereas|in other words
+s2389e307453a|それに対して|in response to|for that reason|despite that
+s781bcd896190|そればかりでなく|just that|rather than that|in spite of that
+s5b70abd50b04|第一志望|first application|first preference survey|top applicant
+sc239a6eaa32e|大好物|large portion|special dish|a local delicacy
+s7c53670a8b28|大至急|at high speed|suddenly|impatiently
+scd21918a436b|体脂肪|body weight|body fat percentage|fat intake
+s3331aa8ccc18|退社〈する〉|resignation date|leaving the building|dismissal
+s4d9e725eb343|大賞|a special award|a prizewinner|an award for excellence
+see2791460e4a|退職金|pension|unemployment benefit|a retirement plan
+se2ee2b0e73dc|退職届|dismissal notice|letter declining a job|retirement announcement
+sa58e4fd1c653|対戦〈する〉|a war|an opponent|a return match
+sb0295c6a6b4a|大都市|capital city|metropolitan government|an urban district
+sa730ae68d4e4|ダイビング|underwater swimming equipment|a dive platform|sinking
+saec2d5b924ef|だが|therefore|also|rather
+s7ff97b2f65b6|だから|because|however|moreover
+s553e5fbef06a|ただの|free|usual in frequency|nothing at all
+s20b9ad031a1f|達人|a celebrity|an apprentice|a professional qualification
+s9c4fa106497d|他人同士|strangers to a place|mutual acquaintances|people living apart
+s3c06ecf05498|だぶだぶ〈な／する〉|oversized in length|flowing fabric|drooping
+s6f89f77d6284|保つ|to protect|to store|to own
+s22ff04c4f798|頼りにする|to trust oneself|to leave in someone's care|count on chance
+s9bba462d8cca|頼りになる|to feel reassured|be honest|to be confident
+sf37f32eaf5f7|タレント|natural ability|a television announcer|a public figure
+s61d2ed739ab9|男女平等|gender-neutral language|equal employment policy|equal numbers of men and women
+sc10cc44b3dce|単身赴任〈する〉|a solo business trip|a one-person household|a family relocation
+sf0572fe517d2|団体行動|a group activity schedule|collective decision-making|a group tour
+s3d3808377d12|近づく|to bring closer|to be adjacent|to become familiar
+s77de2850c97d|地球温暖化|earth's heat|climate change policy|greenhouse gases
+s82361d34832e|築年数|construction period|a building's remaining life|year of completion
+s3d25cd963e03|地帯|a land boundary|a regional climate|a district office
+sc086fcb5ebc0|縮む|to shorten something|to wrinkle|be tense
+s7b6176497a8e|縮める|to become smaller|to draw something together|to concentrate a liquid
+s9eb612eef83a|地方都市|a provincial government|a suburb|a rural town
+s1e6d5af187f6|着陸〈する〉|arrival|a landing strip|a shore
+s3d60fd179363|チャレンジ〈する〉|an attempt's result|a challenger|an adventurous spirit
+sa2259027bb25|中小企業|small-scale business owners|a subsidiary company|a startup enterprise
+s79636f6ec9de|抽象的な|symbolic|theoretical|vague
+seb14c2b0e42c|中年|the Middle Ages|midyear|middle school years
+s82cb9f918e90|町長|village mayor|city councilor|town clerk
+sa7729a8c3a54|直前|directly ahead|an advance notice|the previous day
+s5de6547f9a23|直感|direct sensation|first impression|immediate reaction
+saf3dc2948eb1|ちらりと|faintly|casually|momentarily distracted
+s0be48c3803db|賃貸住宅|temporary accommodation|company housing|rental contract
+s6936b4080905|ついてる|to stick to|to be following|to be turned on
+s2e4aa5d28ae5|通行禁止|road closure notice|no parking|one-way traffic
+s0fc08964f8a0|通行止め|traffic jam|road construction|entry inspection
+s26e5bbec5164|通行人|a commuter|a pedestrian crossing guard|a traveler
+sf8e93ab6f36c|疲れ気味|fatigue|feeling sleepy|feeling unwell
+s8943b95385d8|次々と|continuously|all at once|alternately
+s9aac105090b1|詰める|to be packed|pack loosely|to press down
+s553bdd1dcb1b|梅雨明け|daybreak during rainy season|a break in the rain|clearing weather
+s4e9d3ac5ea49|梅雨入り|rain beginning to fall|early summer|a monsoon warning
+sb620ad55607f|強気〈な〉|aggressive in attitude|stubborn|strong-willed
+s313b50760330|つる|to catch a fish|to suspend operations|to display
+sba03f3f7ad43|低血圧|low blood sugar|anemia|poor circulation
+s0d40173188b3|抵抗〈する〉|submission|opposition party|physical defense
+s80d911ade360|定年退職〈する〉|early retirement|voluntary resignation|retirement age
+sa602c2d1cb4c|テクニック|technical knowledge|technology|a useful tip
+s46a8a4b60ece|手相占い|hand analysis|a gesture reading|a horoscope
+s47773836bdad|手に入る|to put in one's hand|obtain by effort|to be handed over
+s39e28859c378|では|however|at that place|for that reason
+sdd867febd4ae|デフレ|a recession|falling wages|monetary tightening
+s99454e6badce|手料理|handmade food tools|a special recipe|a cooking skill
+s3e3bcad9cf8c|点検中|being repaired|quality testing|inspection completed
+s45ec1a16f5b8|天候|climate|a weather forecast|atmospheric pressure
+s696a3c670d56|展示会|a display case|a presentation|a product demonstration
+sd84197db463f|伝染病|hereditary disease|a bacterial infection|a contagious patient
+s117e15fdd6f2|伝統的な|familiar|old-fashioned|historically important
+sfe423e8c8806|天然ガス|liquefied petroleum gas|gasoline|coal gas
+sccfeadee53b9|天然自然|natural surroundings of a home|a wilderness reserve|natural resources
+s848b0979af5d|というのは|that is to say|even though|for example
+sa34979859b1f|といっても|speaking of|because|in other words
+s00edc4fca024|答案用紙|exam question paper|score sheet|an answer key
+s87cd072273bb|統一感|a consistent style guide|a sense of agreement|group solidarity
+s96ad1e31a415|当日|today|the previous day|that same year
+s77c167f5e040|都会|a capital|metropolitan lifestyle|an urban district
+sbebdd3c90b0a|特産|special production method|local industry|a famous landmark
+s61c1d936c2bb|土地柄|land ownership|local customs research|geographic features
+s5905ed5077ac|整う|to arrange something|to gather together|to be equal
+s06da1cdda6ed|戸惑い|hesitation|embarrassment|a lack of confidence
+s4d42de23777c|ともかく|first of all|for the time being|whatever the result
+s415c3af0e9bb|友達付き合い|a circle of friends|a friendship's duration|socializing expenses
+sd5bdaa787c64|友達同士|mutual acquaintances|friends of friends|a close friendship
+sa0ed54600859|とりあえず|meanwhile|eventually|for instance
+s47da50a29c77|取り扱う|to manage an organization|to accept responsibility|carry by hand
+s69a248812432|取り組み|an attitude to work|an effort's outcome|engagement in a contest
+sd52cec5e9d0a|取り締まる|to manage a company|to put in order|to inspect closely
+s04306227bd3a|取引先|a trading destination|a supplier's address|a sales territory
+sabe26aa668de|努力〈する〉|perseverance|enthusiasm|a personal contribution
+se503c742cbd6|努力家|a perfectionist|a scholar|a diligent worker's reward
+s22fa5a734af2|［お］取り寄せ〈する〉|collecting goods personally|reserving an item|a mail-order catalog
+s3d6e1d5b606d|泥だらけ|muddy water|soil-covered ground|dirty clothing
+s001f0f06729f|泥んこ|clay|wet sand|muddy water
+sc6ead31822cd|問わない|not ask a question|not be concerned|not doubt
+sbb5e2425be94|内向的な|negative|shy|introspective
+s021b771f73df|なおいっそう|still|yet again|all the more reason
+s9b8d5092381e|流し台|a drainboard|a kitchen counter|a washbasin
+sd693e7870978|流れる|to pour|to leak|drift away
+s5ee38eafac61|なぜかというと|in other words|even so|therefore
+s3e92823953b0|斜め後ろ|directly behind|diagonally across|on the other side
+sbdb08441c92b|生中継〈する〉|a recorded broadcast|a relay race|raw footage
+s32e3be150c70|生ビール|unpasteurized milk|bottled beer|freshly brewed tea
+s8a671c1fee8f|生野菜|cooked vegetables|pickled vegetables|root vegetables
+s63dfa063ce4d|西向き|westbound|western style|western region
+sc63cdc531f78|日光浴〈する〉|sunlight exposure damage|a sunburn|a sunlight therapy device
+sa14f23af7016|日程|time of arrival|duration|date
+sb5163578782f|入学願書|school admission ticket|enrollment certificate|admission notification
+sa622d33485c1|にわか雨|a passing cloud|a forecast of rain|a rainy interval
+sd3a08e19b059|認識不足|a misunderstanding|inattention|inadequate knowledge
+sd112e9a248c5|人数制限|age restriction|maximum capacity measurement|admission requirements
+s2ea9803e5a74|妊婦|mother|woman in labor|expectant parenthood
+sb65f4b08b97c|抜ける|to remove|slip out|to break free
+s0c554a4cec34|寝言|sleeping thoughts|a dream|talking to oneself
+sad5dca4335e4|ねじれる|to twist something|to sprain a joint|to turn sideways
+s14fd9d310d3f|年収|annual expenditure|annual profit|year-end allowance
+s20fdab401ec8|年度末|year-end|last school term|calendar year-end
+s85d5e30cd870|年齢不問|age unknown|age not recorded|no experience required
+s72ab3fb722d0|農業|farming household|crop cultivation method|agricultural products
+se21507aa8285|載せる|to board|to carry aboard|appear in a newspaper
+s69c528390d67|後ほど|a moment ago|after all|the latter half
+s736446211b85|延ばす|to grow longer|to spread out|delay someone
+s8d00e4566eec|乗り心地|a riding style|boarding comfort equipment|a vehicle's handling
+s4f8d8809af0d|のろい|sluggish in temperament|tedious|gradual
+s95c11f15724f|ハードトレーニング|advanced training|strength training|strict discipline
+s3cb7039c5b8c|梅雨前線|the first rainy day|a monsoon wind|a rainstorm warning
+se25e6da21913|はいはい〈する〉|saying yes repeatedly|crouching|kneeling
+s615677de0373|配付する|distribute to the public|to allocate tasks|to deliver
+sa5191aca11c0|［お］墓参り〈する〉|an ancestral memorial service|grave cleaning tools|a funeral visit
+s658b8585d24a|ばからしい|worthless|naive|petty
+sfd0d2fe84d26|掃き掃除|dusting|wiping|garbage disposal
+scbaf1648816e|派遣会社|a permanent placement agency|recruitment consultancy|outsourcing contractor
+s4315931bafe0|外れる|to remove something|to go wrong morally|to be excluded by someone
+s6fda1e0f7764|発展途上国|a developed country|a country's development plan|an emerging industry
+s5ed1e6fcf564|発売〈する〉|product announcement|a new product launch venue|sales campaign
+sd34a42a07754|発明家|researcher|discoverer|designer
+sda261e31af9f|話し手|a narrator's perspective|a conversationalist|a lecturer's voice
+s69fe87715a05|花束|a bunch of leaves|flower arrangement class|a floral wreath
+s6d62894cbaa0|花むこ|bride|best man|son-in-law
+s3706620375d1|浜辺|a seaside resort|coastal waters|shoreline erosion
+scf754fc73d57|反省会|a review committee|a feedback form|a discussion of opposing views
+s116a1678322b|販売〈する〉|a sales department|a sales promotion|a selling price
+s58ad66811efd|ヒーロー|protagonist|champion|an admired public figure
+s1cd514a8f21b|冷え込み|a cold wave|frost|a feeling of coldness
+s8cc35b6ca2c1|比較的|in comparison with|considerably|approximately
+s11c1200b1b0e|東向き|eastbound|eastern style|eastern region
+s3226f1ed5582|引き落とす|to pull down a blind|to withdraw cash|to reduce a price
+s8dc9d30df464|ひきょう者|a cheat's victim|a timid person|a traitor
+s33372c854e02|引き分ける|to divide equally|to divide by pulling|to call off a match
+s81bb7d955203|久しぶり|for a long time|a long-awaited event|the distant past
+s1ec05bf42a55|ビジネスマン|salesperson|company employee|entrepreneur's business plan
+s9aedd2c3767a|びしょぬれ|damp|splashed with water|perspiring
+s4c260932604c|引っ掛ける|to be caught|hang up clothes|to trip over
+sc20703eef8ac|ひっそり［と］する|to be silent|to hide secretly|be secluded
+sf50b5b32a850|人手不足|a shortage of skill|unemployment|overwork
+sb27b459fa39a|一人暮らし|an independent lifestyle|a single-person room|living away from home
+s93f69f826e87|一人旅|individual travel|a one-way journey|an unaccompanied minor
+sbf5d79ad853c|日なた|sunshine|a sunny day|a sun-facing direction
+s142b547a4a75|避難場所|a shelter's entrance|an evacuation route|a refugee camp
+sd32ccfaa052b|非凡な|abnormal|unusual in appearance|unconventional
+sd29e8cf35310|ひやひや〈する〉|to feel cold|be startled|to be afraid of heights
+s2ef05ba2c5c2|ビュッフェ|a banquet|a cafeteria|an all-you-can-eat price
+sc5b72a43efc4|表示価格|retail price|a price label|listed tax amount
+se9af5efb37c1|ひょっとすると|by chance|probably|surely
+sb7e1adb585e5|ビル火災|a burning building's damage|an apartment fire drill|arson
+sf3a77f534e5e|ヒロイン|a female lead's actress|a female idol|a leading role
+s4c68a1e25bf9|品格|a product grade|product materials|personal reputation
+s5d58e02b76cf|ファミリー|household budget|family business|relatives living abroad
+s80a70a1258e5|ファミリーレストラン|family-run restaurant|casual dining style|restaurant chain
+s87b80a1fe0b0|不安定な|uneasy|unreliable|variable
+s49fc1185f16a|不可能〈な〉|unlikely|forbidden|incapable
+s9b0838fafb33|拭き掃除|sweeping|washing with a brush|washing
+sf31f843ba869|不況|financial crisis|a decline in prices|poor harvest
+s5e39d3630157|含める|to imply|to contain naturally|to mix
+se57d498e9d0d|ふくらます|to become swollen|to enlarge by cutting|to fill with water
+sc0b55da80544|不景気〈な〉|business loss|economic policy|falling share prices
+sc828a029ba99|不潔な|untidy|dirty-minded|unhealthy
+s82880d3438e1|不幸〈な〉|bad luck's cause|unfortunate event report|bereavement leave
+sc42008a148a6|不公平〈な〉|unequal in amount|unbalanced|biased
+s0cd22c571c73|負傷者|a casualty count|a patient|a disabled person
+s31bd10447fca|婦人|wife|a lady's maid|widow
+s16d2a5db83d2|舞台|a dance floor|an auditorium|a performance schedule
+s8ec30e972129|太り気味|weight gain|prone to obesity|large-built
+s19c047818fe3|不燃ごみ|burnt rubbish|recyclable waste|oversized trash
+s9f6dfc871506|不平等〈な〉|unfairness in judgment|imbalance|uneven distribution schedule
+safc69332d1e9|不平不満|inequality|protest|a grievance procedure
+s6fe0ccc865f4|フライト|a flight path|a flight attendant|a departure
+s9b93dcc4c9c3|フリーダイヤル|a free telephone|a local call|a phone extension
+s9f2baa8f4f29|振り込む|to deposit cash directly|to withdraw money|to refund
+sd7123671d6cf|プリントアウト〈する〉|print paper size|a print preview|a photocopy
+se35be0bbf70c|古雑誌|old news|used paper|a magazine back issue's price
+s796e8c152833|フレンドリーな|familiar|affectionate|sociable
+seafd38d64b31|プロジェクトチーム|a project manager|a planning committee|a task assignment
+sb4997bec8b21|プロセス|progress|procedure manual|processing equipment
+s335f8f46f53a|文明的な|cultural|enlightened in thought|polite
+s6741a3f494bc|ペア|a couple's relationship|matching design|a companion
+sdf8f97912945|ヘアケア|hair treatment salon|hairdressing|hair growth
+sdd8c17ec76f6|閉会〈する〉|adjournment|closing time|a final session
+s809511c74cb2|閉会式|a closing address|a completion ceremony|a farewell party
+s85c48c1e2c3c|平均寿命|a median age|average age at retirement|average survival rate
+s6cfd7567baa4|ヘルパー|a housekeeper|a nurse|volunteer service
+s39596ef3832d|勉強家|a scholar|an academic|a study partner
+sc4caeecd2fa8|勉強不足|a lack of knowledge|academic failure|poor preparation
+s08dc349cc573|編集者|author|proofreader|publisher
+sd4cfe0d759e7|放映〈する〉|a television screening time|projection|a recorded program
+sd9bed61fe836|報道番組|documentary|current affairs commentary|press conference
+s9fdcb078047b|防犯カメラ|surveillance room|dashboard camera|a camera alarm
+se1a1f16d3ec2|防犯ベル|fire alarm|doorbell|warning siren
+sd1435a137553|募金〈する〉|a donation box|a charitable contribution|a charity's funds
+sd20a2a94eb21|誇る|to be proud-looking|to brag falsely|to honor someone
+sbdc876f7f6a0|ポジティブな|spontaneous|cheerful|practical
+s8d14ba8c00ed|墓地|a gravestone|a burial permit|a memorial hall
+s210e95195d76|ほどく|to fold|to solve a problem|to pull apart
+s47a44b4982e8|本名|full name|legal signature|maiden name
+s55bd630b22fe|ぼんやり〈する〉|to feel sleepy|to remember vaguely|to disregard
+s620ed9cf13b1|マイナンバー|employee number|passport number|tax payment receipt number
+s2b00776e2ad4|まける|to lose a contest|to fall short|to waive a fee completely
+s01295a309899|負ける|to discount|to lose something|to give way to a car
+s65353c6d07ec|マジシャン|wizard|illusion designer|fortune-teller
+s0012573d0fab|マジック|magic trick equipment|sorcery|an illusionist
+s192961446b14|マスコミュニケーション|mass media industry|a public message|telecommunication technology
+sc8d65f565c85|マッサージ〈する〉|physical therapy|acupressure point|a massage therapist
+se5592fd0cdef|見かけ|a first impression|a visual inspection|a deceptive look
+scca39644759c|味方|a viewpoint|an advocate's opinion|a friendly country
+s41f4566ccc47|見知らぬ町|an unknown town's location|a deserted town|an unfamiliar neighborhood map
+sd2531d1a848a|乱す|to fall into disorder|to scatter|to confuse
+sffcde00eb9b6|見つめ合う|look at each other's belongings|to exchange glances briefly|to watch together
+s8c062293b756|見習い|a novice's mistake|an assistant|a pupil
+se1d9222fd0b4|身分|personal identity|social standing certificate|occupation
+sef363f12d4f1|見回り|a lookout|an inspector|a monitoring system
+sa6a89e68a2d9|無意識〈な〉|unaware of danger|unintentional behavior's cause|unconscious bias research
+sf0718bc7185a|向き|a viewpoint|orientation training|an angle of inclination
+sffcc81a14ee4|無限大〈な〉|a very large number|unrestricted freedom|an endless task
+s8734183ae01c|結びつける|to tie a knot|to form a conclusion|link up naturally
+s196125719f75|結ぶ|to connect with others|become connected|close a deal
+s9ce604e815a9|名作|a famous author|an acclaimed artist|a classic work's title
+sd83cab289255|名産|local industry|a famous place|fame
+s06f0c4cc3016|名所巡り|a tourist route map|a guided tour fee|a historical tour guide
+s6ac4ad0c8256|迷惑行為|a disturbance complaint|an illegal action|selfishness
+s4521ef28623f|目下|below one's eyes|at the present moment|an inferior skill
+s73249b78be16|免許証|a qualification certificate|a permit application|an identity card
+sfa3cb5ac9d19|免税品|tax-exempt income|discounted goods|imported goods
+sf83b222d72f1|目撃者|a witness statement|a bystander|an informant
+s3e1b44d185e7|木造建築|woodworking|wooden furniture|timber framework materials
+s372c251e3b24|目的地|a target|an intended use|a travel route
+sdb68ca096ec3|もしかしたら|by chance|presumably|surely
+sb7f0c97aff3e|もしかして|what if|somehow|is it possible to do
+s283290b477f3|［お］もてなし|entertainment expenses|customer service training|courtesy
+s12f59715b12b|もともと|naturally|normally|primarily
+s032989cb0399|物干しざお|clothesline rope|drying rack|laundry basket
+sd428aab2e029|もめ事|a misunderstanding|a quarrelsome person|a disagreement's cause
+se9621b7aec70|もらす|to spill|to let down|conceal
+s41e6adb0b3fb|問題集|answer book|questionnaire|reference book
+s9f18612e3f75|問題用紙|answer sheet|examination guide|application form
+s46027dcb885e|役員|a senior employee|an executive committee|a company director's office
+sf86411e5ffb0|薬品会社|drugstore|medical equipment company|chemical laboratory
+sb95ef0df9e84|夜景|evening landscape|nightlife|night lighting
+s28ae76be6e72|安く済む|to settle a bill|to be inexpensive to make|save money
+sac77c4d8fae5|やせ気味|thin in build|underweight measurement|a tendency to lose weight
+s8bad93de16a1|やつ|that thing's owner|a subordinate|a familiar friend
+s75ec4758f61e|野党|a faction|a political opponent|an independent candidate
+s401b64981d39|辞める|take a break|to leave a position vacant|to be dismissed
+s92e6a8742f11|有休|annual holiday|paid sick leave allowance|vacation pay
+s9fb3551a2b28|友人達|companions in travel|a friendship group|one's acquaintances
+s871c31c07061|行方不明|destination unknown|anonymous|unidentified
+s5063cdcca631|豊かな|wealthy-looking|fertile|ample in size
+s3ccc8e591cc7|用心深い|suspicious|wise in judgment|risk-averse
+s8975114e0f31|要するに|in other words|therefore|for that purpose
+sc3b187c6f34b|要点|a requirement|an outline|an important place
+sc4482d192afe|予期せぬ|unlikely|unintended|unanticipated event warning
+s81555ece79fa|欲張る|to be ambitious|expect a reward|to desire
+s1df95c69d3f0|よそよそしい|ceremonial|coldhearted|reserved
+s1b7c0198a73a|与党|a party's supporters|a coalition|a governing policy
+s6e28480f4e49|夜更かし〈する〉|all-night work|a late bedtime|insomnia
+sabcd2cee9843|予防注射〈する〉|a preventive medicine|an intravenous drip|a vaccination certificate
+sab9ee088afcc|読み手|a narrator|an interpreter|a reader's opinion
+se7b81a331c2e|ランキング|a hierarchy|order of appearance|a popularity contest
+s9289fa041200|リストアップ〈する〉|to select|to enumerate in speech|to rank
+sa6c47c4511c0|リハビリテーション|recuperation|physical therapy equipment|reconstruction
+saecbe4cbd444|了解〈する〉|permission|comprehension test|a mutual agreement's terms
+s0d03e09f20a8|離陸〈する〉|departure|flight|a runway
+sda04c3c5dfbe|礼金|refundable deposit|agent's commission|advance rent
+s4ccdf3675bc4|連絡手段|contact information|a communication device|a contact person
+se36c45c106c9|労働者|employee's benefits|a labor union member|an employer
+sc4815aa13419|ろくな（～ない）|properly|rare|incomplete
+s99645078cba5|ロマンティスト|an idealist|a novelist|a sentimentalist
+s2f81d2601069|ロマンティックな|sentimental|idealistic|affectionate
+sfa1301e737b5|我が国|my hometown|a national identity|our government
+s3fccf7d49fb6|我が町|my neighborhood association|our community budget|my birthplace
+s45665db3c28b|ワンパターン|a single design|a familiar style|a fixed rule
+s3eeb73d8bcb5|高学年|high academic achievement|advanced study|senior high school
+sa5e40e62f5c4|高収入|high profit|high salary grade|high purchasing power
+s4fbe6bf6f691|高性能|high productivity|advanced functions|superior quality
+s43145b7363f4|高気圧|high blood pressure|high altitude|low atmospheric pressure
+s7efcba0a396e|低予算|low expenditure|a reduced budget request|low cost of production
+sc71c5dae8b32|低学年|poor grades|low educational level|a lower academic rank
+s70f7f895960d|低姿勢|a low physical posture|a low social position|an unassertive personality
+sb61a05f92a9b|低次元|lower geometric dimension|low quality|low altitude
+s6e146572cdbe|低レベル|low rank|low standard of living|low altitude
+s4974f9eef629|好印象|a favorable reputation|likability|a good result
+sd026490d2799|好条件|a good mood|contract terms|an excellent condition of health
+s9f567d167609|好成績|high academic ability|favorable conditions|a successful performance's review
+sfb22006da3e1|好景気|a good atmosphere|a favorable outlook|rising stock prices
+s3e823d2efab6|好人物|a respected figure|a likable appearance|a talented person
+s1ed799b76224|好都合|good fortune|a personal preference|good physical condition
+s0e9c5ab4da78|悪条件|poor health|a bad situation report|strict requirements
+sb9286cd647fe|悪趣味|an unpleasant habit|poor quality|an unusual preference
+s096237faa710|悪影響|bad consequences|a harmful substance|a negative evaluation
+se62eff031dc7|悪天候|a gloomy atmosphere|abnormal climate|a weather warning
+s3c1c486d6191|悪習慣|a bad reputation|misbehavior|addiction
+sca303d0b6a18|悪循環|poor circulation|a repeated mistake|a harmful custom
+s849af78a5884|悪知恵|malice|bad judgment|dishonest behavior
+s6be54790c901|悪酔い|a hangover|alcohol poisoning|a bad drinking habit
+s446be42c9d5b|悪ふざけ|sarcasm|an insult|a childish joke without malice
+s622c88d435b6|名案|a famous plan|an excellent proposal's author|a clever solution
+sb6e3d2ca0f05|名画|famous artist|illustrated masterpiece book|a beautiful illustration
+s94991b8c87a1|名曲|a famous musician|a popular melody|an excellent performance
+sf1ea257bbabd|名医|a well-known physician|a medical expert's reputation|an eminent medical researcher
+s728b38975f0b|名文|a famous passage's source|a literary reputation|elegant handwriting
+s0e7f0cc2f5a0|名著|a famous author|a best-selling book's publisher|great literary achievement
+se4298f1c407b|名声|a famous voice|an honor|public popularity
+s6c4139a2f94b|名場面|a scenic spot|a memorable line|a famous performance's venue
+s6cb080ee161d|名女優|a famous woman|a female lead's role|an acclaimed director
+sfd126a66db26|教育費|childcare expenses|teaching salary|educational subsidies
+s8e7c414159fd|学費|scholarship|student living expenses|examination fee
+s90a439fbd41a|会費|meeting expenses|enrollment fee|participation expenses
+s7b96c26b45e8|食費|meal allowance|grocery budget plan|restaurant bill
+s85d684cf9eb5|交際費|transportation expenses|communication charges|business entertainment budget
+s0d5367a5fe5f|住居費|rent deposit|moving expenses|property tax
+scc0c0182b59f|光熱費|water charges|electricity generation costs|fuel tax
+s173050b5a2de|生活費|livelihood|household income|living standard
+s4b17a341e11c|人件費|personnel allowance|salary per employee|recruitment fee
+scdcfcf6312c7|医療費|health insurance premium|medical subsidy|medicine prices
+s2e041197c958|電話代|a telephone allowance|communication equipment cost|internet bill
+s007b6896c22a|部屋代|rental deposit|property maintenance fee|accommodation allowance
+s8612dd649600|電気代|heating bill|electrical installation cost|electricity consumption
+s2bd8a4baca07|ガス代|gasoline cost|water bill|gas installation fee
+sf6e121454617|バイト代|part-time job expenses|an hourly rate|employment fee
+s2b6a7be38347|バス代|bus driver's salary|bus pass application fee|transport allowance
+s921a3a90ebeb|電車代|a train allowance|a rail pass refund|a railway toll
+s62f0da03d8ab|食事代|food budget|ingredient cost|a service charge
+s37fdee14e075|品代|product value|production cost|a replacement item's cost
+sea2536b34122|使用料|license fee|service charge|utility bill
+s8e6791377f9f|保険料|insurance payout|insurance coverage|compensation
+s3050c10e6d16|授業料|examination fee|textbook expenses|a teaching allowance
+s4fbe927da2e4|サービス料|a gratuity|an extra charge|a processing fee
+sfc0596566668|送料|postage stamp|transportation fare|handling fee
+sb2a6255ce5c0|入場料|participation fee|entrance examination fee|enrollment fee
+s45d7a37ed854|レンタル料|lease deposit|late-return penalty|rental allowance
+s09672c8ded08|家賃|housing allowance|property tax|mortgage payment
+sc770ff2ab459|電車賃|railway wages|a train fare subsidy|commuting allowance
+s9d37e309e436|家庭用|family affairs|household expenditure|made by a family
+sd4eb54de8800|自宅用|personal property|for one's own benefit|made at home
+s16f1f0f1696e|外出用|outdoor style|an outing plan|for outdoor storage
+sf4b74cc97f61|婦人用|women's fashion|a lady's belongings|made by women
+sae7ba660af8e|女性用|feminine style|women's activities|for female employees
+sbebe6824ad65|男性用|masculine style|made by men|men's affairs
+s22f65eb066b2|大人用|adult-sized|grown-up behavior|adult supervision
+s791c316b39a7|子供用|child-sized|childish|childcare
+s6c4ed3ce3c05|公用|public ownership|a public service|official duty
+s673f2ac0ff2d|私用|private ownership|selfish motives|personal convenience
+se0b9c07f11bf|子供向き|childlike|aimed at parents|child-sized
+s99b86a76f42d|高齢者向き|elderly-friendly facilities|elderly care expenses|produced by older people
+s5a1c6a4e3f71|老人向き|elderly people's tastes|senior discounts|targeted at caregivers
+sc5acd403b1e9|独身向き|single-use|for people living apart|single-room accommodation
+s5c22288a68b2|単身者向き|one-person portion|single occupancy required|aimed at unmarried couples
+sc4eec5b5b96d|子供向け|made by children|appealing to children|childcare equipment
+s27c73342b214|若者向け|youthful-looking|popular among young people|made by young people
+sf3340db2282b|学生向け|student discounts|school supplies|recommended by students
+sc3da6023a06a|女性向け|women's preferences|female customers|feminine-looking
+s2e85d1e1320b|男性向け|male-oriented society|masculine-looking|men's preferences
+sf673cf43aef2|主婦向け|homemaking skills|made by housewives|household use
+sc13fac7a9d5f|ＯＬ向け|women's office attire|female staff recruitment|made by office workers
+sbf357f7e3c1c|国内向け|domestic production|domestic distribution|domestic demand
+s34959545ac67|外国人向け|foreign-made|foreign language version|popular with tourists
+scdb6b4082558|海外向け|overseas production|imported goods|international distribution
+s573c1c9f5b8f|新学期|new academic year|new curriculum|first lesson
+s01ae351ce914|新入学|school admission ceremony|a new student|school transfer
+s6c49363d9e40|新体制|new government|new structure's design|new policy
+s2aa78b9deb19|新記録|a new written record|a personal goal|an updated database
+s33d3284f0372|新世界|a newly discovered country|a new era|a new civilization
+s4632d705e0bd|新体操|new exercise routine|modern gymnastics equipment|physical education
+sd138cd7eab64|新天地|new land discovered|a new workplace's address|a foreign country
+s31cc2341645b|新生児|infant|a newly enrolled child|unborn baby
+s3e4b3acc82cb|再利用|recycling materials|a secondhand item|repeated application
+se55331caa0e9|再開発|renovation|reconstruction of a building|new development plans
+sff0f2c942e9d|再発見|new discovery|repeated inspection|a recovered memory
+s2d6ec4004b26|再試験|a follow-up inspection|a makeup class|a second application
+sab43b0907aab|再検討|repeated debate|a revised proposal|renewed investigation
+s14ee35694a24|再認識|reconfirmation|recollection|recognizing someone again
+s139fdd0fb738|再出発|a second departure time|relaunch event|a return journey
+sa31de7c6f91a|再放送|a recorded program|a relay broadcast|a repeat performance
+s7416fa725fb7|再生産|replay of a recording|reproductive capacity|a remake's release
+s5fd863f267fb|人生観|life experience|way of living|life expectancy
+s3b79ce746e41|先入観|foresight|first impression|prior knowledge
+s38fbea9fa176|世界観|international relations|the world situation|globalization
+s6bd186391735|結婚観|marriage prospects|wedding customs|marital status
+s96392e2bb3e4|職業観|career prospects|professional ethics|occupational awareness
+s45fd27d63c75|好奇心|an unusual preference|ambition|caution
+s55a3cafbcdff|親切心|a generous donation|helpfulness training|compassion
+s95dcb5adc589|恐怖心|anxiety|intimidation|a fearful expression
+s542b9c61669e|対抗心|competitive ability|hostility|a counterargument
+s68bd57909795|反抗心|rebellious behavior|a sense of rivalry|disobedience training
+s51f9a84b94c2|探究心|interest in gossip|research ability|an investigative technique
+sdab856504b69|作家|a novelist's agent|a literary critic|a publisher
+s06ef5abac1b7|画家|an illustrator's assistant|an art teacher|a sculptor
+s79e977419232|作曲家|songwriter's fee|a lyricist|a conductor
+s2a33cf1e7c21|漫画家|comic-book editor|animation director|illustrator's portfolio
+sa9f15b25835f|医者|a pharmacist|a nurse|a medical researcher
+s5474c5dcd3d0|記者|an author|a commentator|a job interviewer
+s20ac93cf4617|科学者|a laboratory technician|an engineer|a science teacher
+s230cc1d6c852|学者|a lecturer|a graduate student|a teacher
+s90ed09e0f1d3|学界|a field of study|a school district|an academic conference
+s8b78002a493f|政界|political influence|a political party|political climate
+se556d561cd36|財界|a financial market|national finances|corporate assets
+s3d418cfbdf5e|芸能界|show business news|popular culture|entertainment industry revenue
+s2eb6d9aa964b|医学界|medical research|a medical school|healthcare system
+s3bdfd3c1cecf|業界|business regulations|one's profession|an occupational field of study
+sdf194452d161|教師|an instructor's manual|a professor's research|a school administrator
+sf729a16d6a4d|技師|craftsman|a mechanic's tools|technical supervisor's office
+s6652975a61c9|美容師|beautician's license|a barber's customer|a dental hygienist
+sbb2fda319cd8|看護師|care worker|midwife|nursing assistant
+s7f1ce765dacc|調理師|nutritionist|kitchen assistant|a food hygienist
+se515bb1781ef|弁護士|prosecutor|judge|a court clerk
+s3711b7aca1e8|保育士|kindergarten principal|caregiver for the elderly|school counselor
+sb3df946f3674|学士|university student|a master's degree holder|an academic specialist
+s40a6d936c8b9|修士|a bachelor's degree holder|a doctoral degree holder|an instructor's assistant
+s76be2ede8610|博士|a professor|a physician|a master's degree holder
+s017b913d7ce2|宇宙飛行士|pilot|astronomer|space scientist
+s427560d68a06|大地震|a long earthquake|a seismic wave|a major aftershock warning
+s085dae6b64f4|大急ぎ|an emergency|high speed|a rushed decision
+s022abdbec0f9|大仕事|a major achievement|a grand project plan|heavy labor
+s81e4f1633e41|大騒ぎ|a noisy person|a public scandal|an excited crowd
+s0e5fd1061321|大まじめ|very diligent|extremely formal|grave-looking
+sad37f92db5b0|大掃除|large-scale waste disposal|spring cleaning tools|major renovation
+s66d33be36f9d|大喜び|a happy event|loud laughter|an enthusiastic welcome
+s7ca7ca2a7987|大震災|a large earthquake's magnitude|post-earthquake reconstruction|a seismic disaster warning
+s3cebd9aff88c|大事件|a major legal case file|a serious accident's cause|a large public event
+s138c657f47d9|大問題|an important question's answer|a large task|a serious concern
+s71dafa834622|大好評|a celebrated critic|a best-selling product|a publicity campaign
+seea6952a69ff|大人気|a popular person's fame|a large population|an enthusiastic fan base
+sfe186e0c01f0|大評判|a public reputation survey|a major scandal|a favorable rating
+sa3d4c0a1d0de|大恋愛|a romantic story|great affection|a love affair's beginning
+sc5d305e0be9c|超満員|a full house announcement|capacity limits|standing room tickets
+s016a3650fef9|超能力|exceptional talent|great physical strength|unlimited capability
+s6252cac31df9|超特急|a limited express surcharge|a high-speed service schedule|an emergency dispatch
+s9d48b772b83f|超音波|sound wave|electromagnetic wave|ultraviolet light
+s89adb777088e|超音速|ultrasound frequency|speed of light|high speed
+s3c6b596f9a58|超高層|a skyscraper's height|upper floors|a high-rise construction method
+s2a7fe496ec17|超自然|untouched nature|beyond scientific measurement|natural wonder
+se2cd2adf1f82|最高級|the most expensive|the finest grade label|upper class
+s8ea7b2d77f22|最上級|a superlative form's ending|the top student|the uppermost floor
+s079d0c9fd60d|最高潮|highest tide|highest pitch|great excitement
+s9a290eeddebf|最年長|oldest age limit|most senior in rank|longest-serving
+s8157f8e42345|最年少|lowest age limit|most junior in rank|newest member
+s6952bbc436db|最優秀|best quality|most talented candidate's award|highest score
+s422e2f663674|最大級|maximum size limit|highest grade|the largest amount
+sec6e407435c8|最小限|the smallest item|lowest level|least effort
+s7b7086e1caa4|書きやすい|legible|easy to draw|quick to write
+s246b243a60b5|見やすい|visible|pleasant to look at|easy to find
+sc7eae7136d02|話しやすい|talkative|easy to say|easy to understand
+sb9297a6eb955|食べやすい|delicious|easy to cook|quick to eat
+s9d938b9a2f58|飲みやすい|drinkable|pleasant-tasting|easy to pour
+s34eedf8052dc|わかりやすい|obvious|familiar|easy to remember
+s39d501d9a46f|相談しやすい|easy to advise|friendly|willing to consult
+s43342d838f52|汚れやすい|dirty|easy to stain something with|difficult to wash
+sb2b54bf4c995|切れやすい|sharp|short-tempered|tearable
+s830dbff3b93a|変わりやすい|fickle in temperament|replaceable|easy to move
+sb01fae91d194|間違えやすい|easily mistaken by others|confusing|likely to forget
+s0e23d2b51a78|今世紀|the modern age|this generation|the next century
+s6215d5c01185|今年度|this calendar year|last fiscal year|the coming school year
+s3f5d4c7e1b39|今学期|this semester's schedule|the current academic year|the next school term
+se6a45f585d3d|今大会|the present conference|the latest contest results|the next tournament
+s0559c589e123|現時点|a present location|a recent date|a fixed moment
+sc2a1cf4fef6e|現段階|the current level of skill|the next phase|a modern standard
+se52f54e8eddf|現住所|present residence permit|permanent address|mailing address
+sf7943ab902b6|現政権|political authority|the present party platform|coalition policy
+se1227d6d2891|現物|cash|original materials|a real person
+s0342df83f4c4|現品|a display sample|stock on hand|product inventory
+s4444ed3ef78d|責任感|a burden|moral obligation|accountability rules
+s54235654a514|一体感|physical unity|solidarity|a sense of belonging
+s3af2c9cb0a59|親近感|familiar surroundings|affection|an intimate relationship
+s5aa7cbb155b0|満足感|fulfillment of an obligation|complacency|a sense of achievement
+sa38c8cd14223|違和感|physical pain|a sense of alienation|disagreement
+s269a9ab7fa4d|嫌悪感|resentment|personal dislike|disapproval
+s1be380841e91|安心感|peace of mind from success|security arrangements|a comfortable atmosphere
+s814c0eeeb62a|不安感|insecurity about finances|anxiety disorder|suspicion
+s1d086dbb9170|幸福感|good fortune|a happy expression|a sense of security
+s18f9f4ac0d2a|聞きづらい|difficult to inquire about|unpleasant to listen to|embarrassing to ask
+s080a78b60e7d|見づらい|unpleasant to look at|difficult to find|visually impaired
+s54744654666e|歩きづらい|reluctant to walk|difficult to cross|awkward to stand
+sdecda414cbc8|使いづらい|unusable|inconvenient to carry|unfamiliar to operate
+sc3b4835d8024|入りづらい|reluctant to enter|difficult to put inside|hard to join a conversation
+sc840c9441501|読みにくい|illegible handwriting|hard to pronounce|difficult to understand
+s69d7d821fd1a|使いにくい|hard to operate|hard to handle people|ineffective
+s873e6445e359|扱いにくい|hard to use tools|troublesome in personality|difficult to carry
+sf6bb961b074d|言いにくい|hard to pronounce|reluctant to speak|hard to explain
+s36d2609cee3d|わかりにくい|difficult to remember|unlikely to understand|hard to see clearly
+s179019461dc0|はきにくい|hard to put on footwear|hard to wipe|hard to scrub
+sacfaa91771cd|付き合いにくい|hard to socialize with|hard to cooperate with|reluctant to date
+s5e9a307193d4|壊れにくい|difficult to repair|unlikely to fail|shock-resistant
+sfcf6e5505914|破れにくい|difficult to remove|wrinkle-resistant|hard to unravel
+sa4a73a9e4428|割れにくい|hard to divide|hard to divide evenly|difficult to dissolve
+s0f6d7b5f1326|焦げにくい|fireproof|hard to cook|unlikely to overheat
+s0e12c6836295|反比例|direct proportion|an opposite ratio|a reversed percentage
+s28cde6b1a00c|反体制|a rival government|a reversed system|a counterproposal
+sbd366a589451|反作用|a countermeasure|a side effect|an opposite result
+s31f89ef76344|反政府|an opposition party's office|a countergovernment proposal|a hostile government
+sdad38567fc2f|反社会|unsociable|social opposition|a rival society
+sacc7e7e99aa0|逆輸入|reverse export|return shipment|an import permit
+s594d152b814f|逆効果|an ineffective result|a side effect|an opposing influence
+s2e23ad7b6c92|逆回転|a complete turn|alternating rotation|a reversed position
+s7b295f65e39e|逆コース|a return route|an opposing direction|a backward policy decision
+s2919fcb5e226|各国|every nation together|various countries' delegates|the whole world
+sbff00c186541|各位|each rank|each position|everyone's status
+s00efc4381b71|各種|various species|each individual type's features|classification
+s0a42d45ad915|各家庭|every household's budget|all family members|each house owner
+s1624862e9619|各界|each industry sector's leader|a variety of fields of study|the entire world
+s0075e79053a2|諸外国|each foreigner|foreign affairs|overseas regions
+sb8c8fb1c7008|諸国|each nation's government|all foreign countries|an international community
+sd7ca1baed613|諸事情|personal reasons|all requirements|various events
+s655fcb1759ce|諸説|rumors|different opinions about a person|explanations
+s63eb77fb54e5|諸先輩|many predecessors' achievements|senior colleagues' opinions|each elder's status
+s8f28c59eb546|諸問題|a set of questions|all concerns|different complaints
+sb4dc75accfb9|諸島|a peninsula|scattered rocks|an island nation
+scc12f3f88a72|諸君|everyone's name|each lord|all concerned parties' opinions
+s8f56102eeb2b|諸悪|bad habits|an evil person|every crime
+s41fbe9869302|人間性|human character study|personal identity|human relations
+scea7da3be2de|国民性|national identity|citizenship|patriotism
+sa3d21cf318f0|将来性|future plans|a hopeful outlook|potential ability test
+sdfd745f3480a|必要性|urgency|a requirement|usefulness
+sc4f435c05ef1|重要性|seriousness|significance level in statistics|a major role
+sf655c736189c|多様性|a product variety|versatility|multiplicity
+s8c4eac89b93f|危険性|a dangerous situation|hazard warning|harmfulness
+sc1920ea23cdc|安全性|crime prevention|a safety inspection|reliability
+sed90410e8f08|植物性|vegetarian|agricultural|photosynthetic
+sb3229950ecd2|動物性|animal nature|animal behavior|zoological
+s2984e62bf88a|新鮮み|fresh ingredients|a product launch|originality
+s7c3ae2e58211|強み|physical strength|an advantage gained|a strong opinion
+s5a71dcbd9326|弱み|physical weakness|a weak constitution|a disadvantage imposed
+s88b859e7eba4|温かみ|kindness|warm temperature measurement|sympathy
+s869dce1db44c|ありがたみ|verbal thanks|a favor's benefit|rarity
+sada424407d95|深み|deep water|deep knowledge|a deep color
+s11a46bdf92ad|めでたさ|a happy occasion|an auspicious date|good fortune
+s48b1927a9990|良さ|quality|an advantage|excellence award
+s1f6bc8118fcc|美しさ|aesthetic sense|a beautiful object|elegant manners
+s1f8387726d1b|静かさ|calm weather|forced silence|peacefulness of society
+sdc874f3ec69d|やさしさ|ease|compassion|softness to the touch
+se50eee4a927f|おいしさ|taste preference|rich flavor|a favorite food
+s4710c57abd13|和風|a Japanese breeze|Japanese-made|Japanese cuisine
+s18e313d06bc0|西洋風|a western wind|Western-made|European origin
+s82eb36af70a9|ＯＬ風|for women office workers|office dress code|an office career
+s4ff818a79bea|サラリーマン風|for salaried workers|a salaried worker's lifestyle|a businessman by occupation
+se77c709e3728|学生風|for students|a student's uniform|a student by enrollment
+s72d41949188b|無意味|unimportant|pointless behavior|unintelligible
+s281eda56d89c|無関心|unrelated|unsympathetic|unaware
+s24a92eb6766b|無許可|forbidden|unqualified|permission unconfirmed
+s91a9ce05327e|無責任|unaccountable|no responsibility assigned|reckless
+sa106019965e3|無関係|uninvolved|irrelevant|uninterested
+s1ff972d4603a|無計画|reckless|unscheduled|no strategy needed
+s899a71104cf8|無差別|equal in value|without prejudice|randomly sampled
+sd2db77ce23d9|無制限|unconditional|legally unrestricted|infinite
+s153414e2511a|無免許|unqualified|unauthorized|without an identification card
+s56f9d1e7dc27|無表情|emotionless|unresponsive|unexpressive in a photo
+s4912ed882380|無遠慮|careless|unfamiliar|impulsive
+s92c38ec83ab8|無作法|without a method|unskilled|uncultured
+s42238508a586|無愛想|introverted|impolite|expressionless
+sb7fd1ec433b1|不自然|inorganic|unreasonable|unfamiliar
+sed0acbaddcef|不必要|unwanted|useless|unimportant
+s5265626f1d01|不完全|unrepaired|unreliable|unprepared
+s44fb18f3902d|不自由|dependence|inequality|uneasiness
+s7928ce88db94|不人気|unknown|unfashionable|unattractive
+sd60e2921445f|不まじめ|careless|irresponsible|playful
+s08f69e042710|不合格|ineligibility|a failed candidate|a failing score
+s1bc0b872e7fd|不透明|unreliable|invisible|unconfirmed
+sf8e14238ae3f|非日常|abnormal|unusual occasion's mood|outside business hours
+s35572b3b9684|非公開|unpublished|confidential|not announced
+s05ee9cd61a7d|非公式|casual|private|unauthorized
+sf9b8bdb590c4|非常識|unreasonable behavior's cause|unconventional|ignorance
+s19965633de96|非科学|pseudoscience|nontechnical|unproven
+sfa73ed85e86a|未使用|unnecessary|unavailable|unusable
+s7d75a463ec8c|未確認|a report's source|anonymous|not approved
+s18109ada94cd|未解決|undecided|an unanswered question|unexplained
+s1be665b06d5d|未開発|unexplored|unused resources|underdeveloped industry
+s6707de42c29d|未完成|imperfect quality|not yet begun|not yet repaired
+se057fa01dd6b|未経験|unfamiliar|untrained|unqualified
+s62e4be542d7e|未成年|immature|not independent|a young adult
+s98092f39425d|家に上がる|to climb onto a roof|to raise a house|to go upstairs
+scaca813c0e0a|家に上げる|to raise the house's level|to visit someone's house|to move someone upstairs
+s7cb4064358b3|成績が上がる|for class rank to rise|to raise someone's grades|for tuition to rise
+sa07af1d9d2b7|成績が下がる|for attendance to fall|to lower someone's grades|for class rank to change
+s5844f1651fef|風呂から上がる|to enter a hot bath|to raise the bath temperature|to finish cleaning a bath
+s7425fc2b58de|発表であがる|to go on stage|be praised on stage|to raise one's voice
+s6565a5b62cb3|線の内側に下がる|lower a line|to go under a line|to move a line backward
+s97b1945c2a46|大声を上げる|to make one's voice higher-pitched|to raise an objection|speak confidently
+s3410b5ec8fd0|例をあげる|raise an example|to list evidence|to make a comparison
+s27ae769ec1de|頭を下げる|to feel humbled|look downward|to apologize in words
+s48b5a00cbeba|皿を下げる|to lower plates onto the floor|to serve plates|to lower a dish's price
+sd5dfb087a669|電話がかかる|to make a phone call|to hang up a phone|to pay for a call
+sacc663cf3dac|電話をかける|to hang up a phone|to receive a call|to be on a call
+se89c5f3a1c5d|手間がかかる|to spend time and effort|to take time off|waste effort
+s521e60948f2d|手間をかける|to require effort|to take extra time|to leave work unfinished
+sbb0fe818b5a9|インフルエンザにかかる|to get vaccinated for influenza|to suffer from a cold|to recover from influenza
+sf90a97219f55|迷惑がかかる|to inconvenience someone|to worry about someone|to be offended
+s9c906b5a466b|迷惑をかける|to be inconvenienced|to complain about trouble|to cause an accident
+sa0f712542355|エンジンがかかる|to start an engine|for an engine to stall|for an engine to be suspended
+s5dac945b6cfc|エンジンをかける|for an engine to start|to warm up a car|to rev an engine
+s5ddb33b96baf|ふとんをかける|to hang up a quilt|to put away a quilt|to lie under a quilt
+s69d6d9ed3718|アイロンをかける|to hang an iron|to switch on an iron|to remove wrinkles by hand
+s10238f52102f|声をかける|to raise one's voice|answer a call|to talk to oneself
+s0c8da410cd37|席を立つ|to reserve a seat|to stand on a seat|to change seats
+s31189591f2a0|うわさが立つ|to start a rumor|for a rumor to be denied|to believe a rumor
+sd20c9d48c16b|煙が立つ|to produce smoke|for smoke to gather|for smoke to clear
+s9c4d70d25bf7|計画を立てる|to execute a plan|to revise a plan|to announce a plan
+s8aa636145598|音を立てる|to raise the pitch|to turn up the volume|hear a sound
+s1e3b4dcc6787|味がつく|to add seasoning|for flavor to disappear|to develop a taste for something
+sf69191d35ee7|味をつける|to taste food|to acquire a flavor|to change the ingredients
+s43ae57a788ab|パワーがつく|to add power|for power to be lost|to use up power
+se3b971d13464|パワーをつける|to gain power|to demonstrate power|to turn on the power
+sec5729f05659|見当がつく|make a deliberate guess|to find a target|to hit the mark
+sb1f88ef787cd|見当をつける|to reach an estimate naturally|to set a target|to make a calculation
+s25e76c2d6ab9|勝負がつく|to decide a contest|for a contest to begin|for a contest to be a draw
+s62b42a7d8485|勝負をつける|for a contest to be decided|to win a contest|to enter a contest
+s3f2b994bdfd0|差がつく|to establish a difference|for a gap to close|for a gap to be measured
+s06fc82c36f63|差をつける|for a difference to emerge|to distinguish two objects|to compare a difference
+se65daee7a0ea|授業に出る|to leave a class|to teach a class|hold a class
+s266302da8d4f|結果が出る|to announce results|produce results|for results to improve
+s9d7ac6211c7e|新商品が出る|to release a new product|for a new product to sell out|display a new product
+s57499bb5141f|新商品を出す|for a new product to appear|take out a new product|to develop a new product
+scd4270d5cce1|元気が出る|to encourage someone|to use up one's energy|summon one's energy
+scdf82a879b92|元気を出す|encourage someone|feel energetic naturally|to show enthusiasm
+s00395cf12bed|大声が出る|speak loudly deliberately|for a voice to become hoarse|to hear a loud voice
+sbb6062a0b6ad|大声を出す|for a loud voice to come out|to raise the pitch of one's voice|make an object sound
+s96b850781ee1|テレビに出る|to turn on a television|to leave a television program|to broadcast a program
+seac5a07a563c|宿題を出す|to submit homework|to finish homework|to give out an answer key
+s8a00ad1f47f9|本が出る|to publish a book|for a book to go out of print|for a book to sell out
+s960219854391|本を出す|for a book to be published|to take out a book|lend a book
+s5346999840ad|実力を出す|to gain ability|to test one's ability|to hide one's ability
+s2f0fe1c48642|痛みが取れる|relieve pain deliberately|for pain to become dull|to tolerate pain
+sd31eeab3aebc|お金を取る|to charge a fee|to withdraw money|to borrow money
+sfa2a6824a408|汚れが取れる|to remove dirt|for something to become dirty|to notice dirt
+sda91e4b7c2e6|汚れを取る|for dirt to come off|to wipe a clean surface|to prevent dirt
+s75741b350fc3|資格を取る|to take a qualifying exam|to use a qualification|to lose a qualification
+sd8622f7eb3f7|バランスを取る|to regain one's balance|to measure a balance|shift the balance
+s17a39391b38b|睡眠を取る|to deprive someone of sleep|to wake up|to take sleeping medicine
+s5ebf39408110|責任を取る|to assign responsibility|to admit responsibility verbally|to avoid responsibility
+s20293c6cfc8b|連絡を取る|to receive a message|keep in touch|to arrange a contact method
+sc644e0cc0c84|メモを取る|write a memo from memory|to receive a memo|to keep a record book
+scfd15774967a|休暇を取る|to receive vacation pay|rest during work|to ask about vacation
+sc947bce131f0|新聞を取る|to read a newspaper|to pick up a newspaper|to buy a single newspaper
+sf5e63bcee54b|社員を採る|to select an employee|to recruit applicants|to take an employee along

@@ -16,6 +16,9 @@
  * synonyms not expressed in the bank; those still require source review.
  * validateRound verifies the answer key/text against the CURRENT bank. The UI
  * must also verify its dataset signature for reading/source-only changes.
+ * englishDistractors, when supplied, replace bank sampling in ja-en only.
+ * englishAnswer clarifies a study gloss without changing its source transcript.
+ * Scoped option IDs keep editorial traps out of prompts and reverse choices.
  */
 (function (root) {
   "use strict";
@@ -200,9 +203,22 @@
       }
       const words = alternatives(entry.word, false);
       const readings = alternatives(entry.reading, false);
-      const meanings = new Set(entry.meanings.flatMap(meaning => [...alternatives(meaning, true)]));
+      if (entry.englishAnswer !== undefined && !nonempty(entry.englishAnswer)) {
+        throw new TypeError("englishAnswer must be nonempty text.");
+      }
+      const meanings = new Set([...entry.meanings, ...(entry.englishAnswer ? [entry.englishAnswer] : [])]
+        .flatMap(meaning => [...alternatives(meaning, true)]));
       const kanaWords = new Set([...words].filter(word => /^[\p{Script=Hiragana}ー]+$/u.test(word)));
-      const english = entry.meanings.join("; ");
+      const english = entry.englishAnswer || entry.meanings.join("; ");
+      if (entry.englishDistractors !== undefined && (!Array.isArray(entry.englishDistractors) ||
+          entry.englishDistractors.length !== 3 || !Array.from(entry.englishDistractors).every(nonempty) ||
+          new Set(entry.englishDistractors.map(normalize)).size !== 3 ||
+          entry.englishDistractors.some(value => overlaps(alternatives(value, true), meanings)))) {
+        throw new TypeError("englishDistractors must contain three distinct, incorrect English choices.");
+      }
+      if (entry.englishContext !== undefined && !nonempty(entry.englishContext)) {
+        throw new TypeError("englishContext must be nonempty text.");
+      }
       const record = { entry, words, readings, meanings, kanaWords, english,
         wordKey: normalize(entry.word), englishKey: normalize(english) };
       byId.set(entry.id, record);
@@ -300,6 +316,7 @@
     const insufficient = [];
     // Check EVERY eligible prompt, even for a small round, to expose coverage gaps.
     for (const target of eligible) {
+      if (direction === "ja-en" && target.entry.englishDistractors) continue;
       if (direction === "ja-kana") {
         const pool = kanaPool(target, indexes);
         kanaPools.set(target, pool);
@@ -327,6 +344,14 @@
       .slice(0, size === "all" ? eligible.length : size);
     if (carried.length) targets = shuffle([...targets, ...carried], rng);
     const questions = targets.map(target => {
+      if (direction === "ja-en" && target.entry.englishDistractors) {
+        const options = shuffle([{entryId: target.entry.id, text: target.english},
+          ...target.entry.englishDistractors.map((text, index) => ({
+            entryId: target.entry.id + ":en:" + index, text
+          }))], rng);
+        return {entryId: target.entry.id, prompt: target.entry.word, options,
+          correctIndex: options.findIndex(option => option.entryId === target.entry.id)};
+      }
       if (direction === "ja-kana") {
         const pool = kanaPools.get(target);
         // Include an alternative on'yomi when available, then prioritize close
@@ -427,6 +452,11 @@
           continue;
         }
         for (const option of question.options) {
+          if (round.direction === "ja-en" && option.entryId !== target.entry.id && target.entry.englishDistractors) {
+            const index = target.entry.englishDistractors.findIndex((text, index) =>
+              option.entryId === target.entry.id + ":en:" + index && option.text === text);
+            if (index >= 0) continue;
+          }
           const record = byId.get(option.entryId);
           if (!record || option.text !== display(record, round.direction, false) ||
               (record !== target && ambiguous(target, record))) return false;

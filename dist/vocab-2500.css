@@ -61,3 +61,4 @@
 .vocab-2500-difficult-word{flex:1 1 150px;min-width:0;font-family:var(--jp,serif);line-height:1.7}
 .vocab-2500-error{border-left:3px solid var(--rust,#a3412d);padding:12px 16px;background:#f9e6dc;color:#71301f;line-height:1.8}
 @media(max-width:600px){.vocab-2500-panel{margin-block:18px}.vocab-2500-review{grid-template-columns:1fr}.vocab-2500-setup{align-items:stretch}.vocab-2500-field{flex-basis:100%}.vocab-2500-actions{flex-direction:column}.vocab-2500-option{padding:12px;gap:10px}.vocab-2500-feedback{padding:15px}.vocab-2500-option-mark{flex-basis:100%;padding-left:28px}}
+.vocab-2500-context{margin:0 0 1rem;line-height:1.8;font-size:1rem;overflow-wrap:anywhere}

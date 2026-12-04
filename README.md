@@ -64,6 +64,8 @@ Click **NEW** to open the quiz setup, choose **Quiz direction** and **Questions 
 
 Japanese → Kana uses close reading distractors: alternative on’yomi, voicing/handakuten, long vowels, small kana, and similar consonants. Written kana endings and grammatical suffixes stay fixed across choices. Known source and dictionary alternatives are excluded from wrong answers. [Kana quiz details](docs/vocab-2500/KANA.md) describe the reading guards and rebuild process.
 
+Japanese → English has **three tailored distractors for every entry: 7,590 choices across all 2,530 words**. They use component-kanji meanings, familiar compounds sharing a kanji, related concepts, and literal/figurative contrasts. Original Japanese examples clarify the intended sense for 235 ambiguous words and expressions. Twenty-eight quiz glosses are clarified separately from the unchanged source transcripts. New rounds use these choices; saved progress and 難 marks remain compatible. [English choice details](docs/vocab-2500/ENGLISH-CHOICES.md) describe the source files, examples, and validation.
+
 Use **難** on a question or in the missed-word review to carry that word into every new round until you unmark it. Difficult words are extra: three marked words make a normal 100-word round contain 103 distinct questions, capped at the full bank. All questions are shuffled together, so difficult words can appear anywhere. Correct answers keep the mark. Expand **難 words** to see and unmark saved words at any time. Changing a mark preserves the current round; the change applies when starting another round. **Retry missed** includes all missed words from the completed round, including rounds larger than 100. Marks persist in the same browser and origin using `n2-reading-room.vocab2500.difficult.v1`; storage failures leave marks usable in the current tab.
 
 From the repository root:
@@ -72,6 +74,8 @@ From the repository root:
 node scripts/build-vocab-2500.cjs          # validate all source inputs and generate the bank
 node scripts/build-vocab-2500.cjs --check  # check inputs and detect a stale generated bank
 node scripts/check-vocab-2500-engine.cjs   # deterministic engine checks with synthetic data
+node scripts/check-vocab-2500-english.cjs  # all tailored sets, source/progress preservation and validation
+node scripts/check-vocab-2500-english.cjs --browser # English contexts, choices, feedback and reload over HTTP/file
 node scripts/check-vocab-2500-kana.cjs     # kana distractors and all 2,530 prompts
 node scripts/check-vocab-2500-kana.cjs --browser # kana setup, keyboard, reload and retry over HTTP/file
 node scripts/check-vocab-2500-supplementary.cjs # source inventory, stable IDs and original-bank preservation
