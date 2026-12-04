@@ -154,16 +154,16 @@ globalThis.Vocab2500Quiz = (() => {
     updateDifficultWords();
     content.querySelectorAll(".vocab-2500-difficult-toggle").forEach(control => {
       const marked = difficultIds.has(control.dataset.entryId);
-      control.textContent = marked ? "難 · Marked difficult" : "難 · Mark difficult";
       control.setAttribute("aria-pressed", String(marked));
     });
     if (active && !active.isConnected) focus(difficultSummary);
   }
   function difficultToggle(id) {
     const marked = difficultIds.has(id);
-    const control = button(marked ? "難 · Marked difficult" : "難 · Mark difficult", () => toggleDifficult(id), true);
+    const control = button("難", () => toggleDifficult(id), true);
     control.classList.add("vocab-2500-difficult-toggle");
     control.dataset.entryId = id;
+    control.setAttribute("aria-label", "Difficult word");
     control.setAttribute("aria-pressed", String(marked));
     control.title = "Keep this word in every new round until you unmark it";
     return control;
