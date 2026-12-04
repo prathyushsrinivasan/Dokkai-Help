@@ -119,6 +119,7 @@ const keys = {kanji: "n2-reading-room.soumatome-kanji.v1", vocab: "n2-reading-ro
       assert.equal(await page.locator(".kanji-feedback").getAttribute("data-result"), "correct", "Typed-answer Enter still works");
 
       await page.goto(base + "#vocab-2500");
+      await page.getByRole("button", {name: "NEW", exact: true}).click();
       await page.getByRole("button", {name: "Start quiz", exact: true}).click();
       assert.deepEqual(await page.locator(".vocab-2500-option-number").allTextContents(), ["1", "2", "3", "4"]);
       for (const number of [1, 2, 3, 4]) {

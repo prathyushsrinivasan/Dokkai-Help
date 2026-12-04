@@ -213,10 +213,25 @@ globalThis.Vocab2500Quiz = (() => {
     }
   }
   function setup() {
+    const wrapper = node("div", "settings");
+    const dialog = node("dialog", "setup-dialog");
+    dialog.id = "vocab-2500-setup";
+    dialog.setAttribute("role", "dialog");
+    dialog.setAttribute("aria-labelledby", "vocab-2500-setup-title");
+    const title = node("h3", "setup-title", "New quiz");
+    title.id = "vocab-2500-setup-title";
+    const open = button("NEW", () => {
+      direction.value = state.settings.direction;
+      size.value = String(state.settings.size);
+      dialog.showModal();
+    });
+    open.setAttribute("aria-haspopup", "dialog");
+    open.setAttribute("aria-controls", dialog.id);
     const form = node("form", "setup");
     const directionLabel = node("label", "label", "Quiz direction");
     const direction = node("select", "select");
     direction.id = "vocab-2500-direction";
+    direction.autofocus = true;
     directionLabel.htmlFor = direction.id;
     for (const [value, text] of [["ja-en", "Japanese → English"], ["en-ja", "English → Japanese"]]) {
       const option = node("option", "", text);
@@ -238,9 +253,11 @@ globalThis.Vocab2500Quiz = (() => {
     const sizeField = node("div", "field");
     directionField.append(directionLabel, direction);
     sizeField.append(sizeLabel, size);
-    const submit = node("button", "button", state.round ? "Start new round" : "Start quiz");
+    const submit = node("button", "button", "Start quiz");
     submit.type = "submit";
-    form.append(directionField, sizeField, submit);
+    const actions = node("div", "setup-actions");
+    actions.append(submit, button("Cancel", () => dialog.close(), true));
+    form.append(directionField, sizeField, actions);
     form.addEventListener("submit", event => {
       event.preventDefault();
       const settings = {direction: direction.value, size: size.value === "all" ? "all" : Number(size.value)};
@@ -249,12 +266,12 @@ globalThis.Vocab2500Quiz = (() => {
       // must leave the current round and its persisted settings valid.
       const previous = state.settings;
       state.settings = settings;
+      dialog.close();
       startRound();
       if (roundError) { state.settings = previous; render("error"); }
     });
-    const wrapper = node(state.round ? "details" : "div", "settings");
-    if (state.round) wrapper.append(node("summary", "settings-summary", "Set up a different round"));
-    wrapper.append(form, node("p", "hint", "Mark a word 難 to carry it into every new round until you unmark it. Difficult words are added on top of your round size, up to the full bank. All questions and choices are shuffled, with no duplicate entries."));
+    dialog.append(title, form, node("p", "hint", "Mark a word 難 to carry it into every new round until you unmark it. Difficult words are added on top of your round size, up to the full bank. All questions and choices are shuffled, with no duplicate entries."));
+    wrapper.append(open, dialog);
     return wrapper;
   }
   function entryDetails(entry) {
@@ -354,8 +371,7 @@ globalThis.Vocab2500Quiz = (() => {
       node("p", "hint", "Correct answers · " + Math.round(100 * grade.correct / grade.total) + "%"));
     const actions = node("div", "actions");
     if (grade.missedIds.length) actions.append(button("Retry missed (" + grade.missedIds.length + ")", () => startRound(grade.missedIds)));
-    actions.append(button("New random round", () => startRound(), true));
-    result.append(actions);
+    if (actions.childElementCount) result.append(actions);
     if (grade.missedIds.length) {
       result.append(node("h4", "review-title", "Words to review"));
       const review = node("ul", "review");
@@ -381,7 +397,7 @@ globalThis.Vocab2500Quiz = (() => {
       content.append(error);
     }
     if (state.round) content.append(state.position === state.round.questions.length ? resultsView() : questionView());
-    else content.append(node("p", "welcome", "Choose a direction and round size to begin. Readings, meanings, and source pages appear after you check an answer."));
+    else content.append(node("p", "welcome", "Click NEW to choose a quiz direction and round size. Readings, meanings, and source pages appear after you check an answer."));
     content.append(difficultWordsView());
     const selectors = {question: "#vocab-2500-prompt", feedback: "#vocab-2500-feedback-title", results: "#vocab-2500-results-title", error: "#vocab-2500-error"};
     if (target && !page.hidden) {
@@ -449,6 +465,8 @@ globalThis.Vocab2500Quiz = (() => {
     focus(page.querySelector("#vocab-2500-title"));
   }
   function hide() {
+    const dialog = page && page.querySelector(".vocab-2500-setup-dialog[open]");
+    if (dialog) dialog.close();
     if (page) page.hidden = true;
     quizLinks().forEach(link => link.removeAttribute("aria-current"));
     // Destination visibility is the caller/router's responsibility.

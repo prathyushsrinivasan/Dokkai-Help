@@ -192,10 +192,34 @@ async function checkBrowser(synthetic = false) {
         const progressKey = "n2-reading-room.vocab2500.progress.v1";
         const session = () => page.evaluate(key => JSON.parse(localStorage.getItem(key)), sessionKey);
         const savedProgress = () => page.evaluate(key => JSON.parse(localStorage.getItem(key)), progressKey);
+        const newButton = quiz.getByRole("button", {name: "NEW", exact: true});
+        const setupDialog = quiz.getByRole("dialog", {name: "New quiz", exact: true});
+        assert.equal(await setupDialog.isVisible(), false, "Setup stays hidden until NEW is clicked");
+        assert.equal(await quiz.locator(".vocab-2500-question").count(), 0);
+        await newButton.focus();
+        await page.keyboard.press("Enter");
+        assert.ok(await setupDialog.isVisible());
+        assert.equal(await page.evaluate(() => document.activeElement.id), "vocab-2500-direction");
         assert.equal(await quiz.getByLabel("Quiz direction").inputValue(), "ja-en");
+        assert.equal(await quiz.getByLabel("Questions per round").inputValue(), "100");
+        assert.ok(await setupDialog.evaluate(dialog => dialog.scrollWidth <= dialog.clientWidth + 1), "Setup fits 320px");
+        for (let index = 0; index < 6; index++) {
+          await page.keyboard.press("Tab");
+          assert.ok(await setupDialog.evaluate(dialog => dialog.contains(document.activeElement) || document.activeElement === document.body), "Tab never focuses background controls");
+        }
+        await quiz.getByLabel("Quiz direction").selectOption("en-ja");
+        await quiz.getByLabel("Questions per round").selectOption("25");
+        await quiz.getByRole("button", {name: "Cancel", exact: true}).click();
+        assert.equal(await setupDialog.isVisible(), false);
+        assert.equal(await session(), null, "Cancel does not create a round");
+        assert.ok(await newButton.evaluate(button => button === document.activeElement), "Closing restores focus to NEW");
+        await newButton.click();
+        assert.equal(await quiz.getByLabel("Quiz direction").inputValue(), "ja-en", "Cancelled settings are discarded");
         assert.equal(await quiz.getByLabel("Questions per round").inputValue(), "100");
         await quiz.getByRole("button", {name: "Start quiz", exact: true}).click();
         let saved = await session();
+        assert.equal(await setupDialog.isVisible(), false, "Starting the quiz closes setup");
+        assert.equal(await page.evaluate(() => document.activeElement.id), "vocab-2500-prompt");
         assert.equal(saved.round.questions.length, 100);
         assert.equal(new Set(saved.round.questions.map(question => question.entryId)).size, 100);
         assert.equal(await quiz.locator(".vocab-2500-entry").count(), 0, "No answer details before checking");
@@ -221,6 +245,26 @@ async function checkBrowser(synthetic = false) {
         await quiz.getByRole("button", {name: "Next question", exact: true}).click();
         await answer(false);
         const roundBeforeLeaving = await session();
+
+        await newButton.click();
+        await quiz.getByLabel("Quiz direction").selectOption("en-ja");
+        await quiz.getByLabel("Questions per round").selectOption("10");
+        await setupDialog.locator("h3").click();
+        await page.keyboard.press("1");
+        await page.keyboard.press("Enter");
+        assert.deepEqual(await session(), roundBeforeLeaving, "Setup keyboard input cannot answer the active quiz");
+        await quiz.getByRole("button", {name: "Cancel", exact: true}).focus();
+        await page.keyboard.press("Tab");
+        await page.keyboard.press("1");
+        await page.keyboard.press("Enter");
+        assert.deepEqual(await session(), roundBeforeLeaving, "Modal setup blocks shortcuts even when browser chrome has focus");
+        await page.keyboard.press("Escape");
+        assert.equal(await setupDialog.isVisible(), false);
+        assert.deepEqual(await session(), roundBeforeLeaving, "Escape preserves the checked round");
+        await newButton.click();
+        await quiz.getByLabel("Questions per round").selectOption("25");
+        await quiz.getByRole("button", {name: "Cancel", exact: true}).click();
+        assert.deepEqual(await session(), roundBeforeLeaving, "Cancel preserves the checked round");
 
         await page.locator("#flashcards-link").click();
         await page.locator("#flashcards").waitFor({state: "visible"});
@@ -260,14 +304,16 @@ async function checkBrowser(synthetic = false) {
         await quiz.getByRole("button", {name: "See results", exact: true}).click();
         assert.equal(await quiz.locator(".vocab-2500-score").textContent(), "1 / 1");
         const progressBeforeNew = await savedProgress();
-        await quiz.getByRole("button", {name: "New random round", exact: true}).click();
+        await newButton.click();
+        assert.deepEqual(await savedProgress(), progressBeforeNew, "Opening setup retains cumulative correct entries");
+        await quiz.getByRole("button", {name: "Start quiz", exact: true}).click();
         assert.equal((await session()).answers.filter(answer => answer !== null).length, 0);
         assert.deepEqual(await savedProgress(), progressBeforeNew, "New round retains cumulative correct entries");
         for (const size of ["10", "25", "50", "100", "all"]) {
-          await quiz.locator(".vocab-2500-settings-summary").click();
+          await newButton.click();
           await quiz.getByLabel("Quiz direction").selectOption("en-ja");
           await quiz.getByLabel("Questions per round").selectOption(size);
-          await quiz.getByRole("button", {name: "Start new round", exact: true}).click();
+          await quiz.getByRole("button", {name: "Start quiz", exact: true}).click();
           saved = await session();
           const count = await page.evaluate(() => N2_VOCAB_2500.entries.length);
           assert.equal(saved.round.direction, "en-ja");
@@ -303,16 +349,17 @@ async function checkBrowser(synthetic = false) {
           localStorage.setItem(key, JSON.stringify(saved));
         }, sessionKey);
         await page.reload();
-        await quiz.getByRole("button", {name: "Start quiz", exact: true}).waitFor({state: "visible"});
+        await newButton.waitFor({state: "visible"});
         assert.match(await quiz.locator(".vocab-2500-notice").textContent(), /outdated|invalid/u);
         await page.evaluate(key => localStorage.setItem(key, "{invalid"), sessionKey);
         await page.reload();
-        await quiz.getByRole("button", {name: "Start quiz", exact: true}).waitFor({state: "visible"});
+        await newButton.waitFor({state: "visible"});
         await page.evaluate(() => Vocab2500Quiz.init());
         assert.equal(await page.locator("#vocab-2500").count(), 1, "init is idempotent");
         await page.evaluate(() => {
           Storage.prototype.setItem = function () { throw new Error("Synthetic quota failure"); };
         });
+        await newButton.click();
         await quiz.getByRole("button", {name: "Start quiz", exact: true}).click();
         await quiz.getByRole("radio").first().check();
         await quiz.getByRole("button", {name: "Check answer", exact: true}).click();
@@ -323,6 +370,7 @@ async function checkBrowser(synthetic = false) {
           Storage.prototype.setItem = function () { throw new Error("Synthetic storage access failure"); };
         });
         await page.reload();
+        await newButton.click();
         await quiz.getByRole("button", {name: "Start quiz", exact: true}).click();
         await quiz.getByRole("radio").first().check();
         await quiz.getByRole("button", {name: "Check answer", exact: true}).click();

@@ -31,7 +31,7 @@ globalThis.QuizKeyboard = (() => {
     return forms[0] || null;
   }
   document.addEventListener("keydown", event => {
-    if (event.defaultPrevented || event.repeat || event.isComposing || event.keyCode === 229 ||
+    if (document.querySelector("dialog[open]") || event.defaultPrevented || event.repeat || event.isComposing || event.keyCode === 229 ||
         event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !/^[1-4]$|^Enter$/.test(event.key)) return;
     const target = event.target;
     if (!(target instanceof Element) || target.isContentEditable ||

@@ -54,7 +54,7 @@ async function checkBrowserMigration() {
       try {
         const page = await context.newPage();
         await page.goto(base + "#vocab-2500");
-        await page.locator("#vocab-2500-direction").waitFor();
+        await page.locator("#vocab-2500").getByRole("button", {name: "NEW", exact: true}).waitFor();
         const saved = await page.evaluate(() => {
           const original = N2_VOCAB_2500.entries.filter(entry => entry.id.startsWith("v"));
           const ids = new Set(original.map(entry => entry.id));
