@@ -136,7 +136,7 @@
     if (!options || typeof options !== "object" || Array.isArray(options)) {
       throw new TypeError("Round options must be an object.");
     }
-    const { direction = "ja-en", size = 10, ids } = options;
+    const { direction = "ja-en", size = 100, ids } = options;
     if (!DIRECTIONS.has(direction)) throw new TypeError("Unknown quiz direction.");
     if (size !== "all" && (!Number.isSafeInteger(size) || size <= 0)) {
       throw new RangeError("size must be a positive integer or 'all'.");

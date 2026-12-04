@@ -161,7 +161,7 @@ async function checkBrowser(synthetic = false) {
         if (synthetic) await context.addInitScript(() => {
           // Test-only injection: this bank never enters a production file.
           const fixture = {schemaVersion: 1, sourceTitle: "SYNTHETIC BROWSER TEST ONLY",
-            entries: Array.from({length: 60}, (_, offset) => ({id: "synthetic-" + offset, sourceNumber: null,
+            entries: Array.from({length: 120}, (_, offset) => ({id: "synthetic-" + offset, sourceNumber: null,
               word: "架空試験語" + offset, reading: "かくうしけんご" + offset, meanings: ["synthetic meaning " + offset],
               meaningOrigin: "original-gloss", chapter: "SYNTHETIC", pdfPages: [offset + 1]}))};
           // Keep this mode synthetic even after a production bank is activated.
@@ -193,11 +193,11 @@ async function checkBrowser(synthetic = false) {
         const session = () => page.evaluate(key => JSON.parse(localStorage.getItem(key)), sessionKey);
         const savedProgress = () => page.evaluate(key => JSON.parse(localStorage.getItem(key)), progressKey);
         assert.equal(await quiz.getByLabel("Quiz direction").inputValue(), "ja-en");
-        assert.equal(await quiz.getByLabel("Questions per round").inputValue(), "10");
+        assert.equal(await quiz.getByLabel("Questions per round").inputValue(), "100");
         await quiz.getByRole("button", {name: "Start quiz", exact: true}).click();
         let saved = await session();
-        assert.equal(saved.round.questions.length, 10);
-        assert.equal(new Set(saved.round.questions.map(question => question.entryId)).size, 10);
+        assert.equal(saved.round.questions.length, 100);
+        assert.equal(new Set(saved.round.questions.map(question => question.entryId)).size, 100);
         assert.equal(await quiz.locator(".vocab-2500-entry").count(), 0, "No answer details before checking");
         assert.equal(await quiz.getByRole("button", {name: "Check answer", exact: true}).isEnabled(), false);
         const answer = async wrong => {
@@ -246,13 +246,13 @@ async function checkBrowser(synthetic = false) {
         await quiz.waitFor({state: "visible"});
         assert.deepEqual(await session(), roundBeforeLeaving, "Leaving, history navigation and reload preserve a checked round");
         await quiz.getByRole("button", {name: "Next question", exact: true}).click();
-        for (let offset = 2; offset < 10; offset++) {
+        for (let offset = 2; offset < 100; offset++) {
           await answer(false);
-          await quiz.getByRole("button", {name: offset === 9 ? "See results" : "Next question", exact: true}).click();
+          await quiz.getByRole("button", {name: offset === 99 ? "See results" : "Next question", exact: true}).click();
         }
-        assert.equal(await quiz.locator(".vocab-2500-score").textContent(), "9 / 10");
+        assert.equal(await quiz.locator(".vocab-2500-score").textContent(), "99 / 100");
         assert.equal(await quiz.locator(".vocab-2500-review-item").count(), 1);
-        assert.equal((await savedProgress()).correctIds.length, 9);
+        assert.equal((await savedProgress()).correctIds.length, 99);
         await quiz.getByRole("button", {name: "Retry missed (1)", exact: true}).click();
         saved = await session();
         assert.deepEqual(saved.round.questions.map(question => question.entryId), [firstMissed]);
@@ -263,7 +263,7 @@ async function checkBrowser(synthetic = false) {
         await quiz.getByRole("button", {name: "New random round", exact: true}).click();
         assert.equal((await session()).answers.filter(answer => answer !== null).length, 0);
         assert.deepEqual(await savedProgress(), progressBeforeNew, "New round retains cumulative correct entries");
-        for (const size of ["25", "50", "all"]) {
+        for (const size of ["10", "25", "50", "100", "all"]) {
           await quiz.locator(".vocab-2500-settings-summary").click();
           await quiz.getByLabel("Quiz direction").selectOption("en-ja");
           await quiz.getByLabel("Questions per round").selectOption(size);
@@ -273,6 +273,9 @@ async function checkBrowser(synthetic = false) {
           assert.equal(saved.round.direction, "en-ja");
           assert.equal(saved.round.questions.length, size === "all" ? count : Math.min(Number(size), count));
           assert.equal(new Set(saved.round.questions.map(question => question.entryId)).size, saved.round.questions.length);
+          await page.reload();
+          await quiz.waitFor({state: "visible"});
+          assert.deepEqual(await session(), saved, "Every round size, including existing 10-word rounds, survives reload");
         }
         await answer(false);
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), "Reverse-mode feedback fits 320px");

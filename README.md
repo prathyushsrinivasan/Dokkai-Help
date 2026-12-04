@@ -60,7 +60,7 @@ The header's **2500 Word Quiz** link opens `#vocab-2500`, separate from personal
 
 The original six batches and their IDs remain unchanged. Supplementary words, kana readings, original English glosses, and source references are maintained in `docs/vocab-2500/supplementary.tsv`, with source provenance and review details in [SUPPLEMENTARY.md](docs/vocab-2500/SUPPLEMENTARY.md). Source-related synonyms are excluded as competing choices even when their English glosses differ. The expansion preserves saved correct-entry progress from the original bank and restores an old active round if it remains valid under the expanded choice safeguards.
 
-The interface supports Japanese → English and English → Japanese, 10/25/50/all-entry rounds, shuffled questions and choices, checking with readings and source pages, scores, missed-word review/retry, and cumulative local progress. It preserves a round when leaving or reloading and keeps practice usable if saving fails. Quiz storage uses `n2-reading-room.vocab2500.session.v1` and `n2-reading-room.vocab2500.progress.v1`.
+The interface supports Japanese → English and English → Japanese, 100-entry rounds by default (with 10/25/50/all also available), shuffled questions and choices, checking with readings and source pages, scores, missed-word review/retry, and cumulative local progress. It preserves a round when leaving or reloading and keeps practice usable if saving fails. Quiz storage uses `n2-reading-room.vocab2500.session.v1` and `n2-reading-room.vocab2500.progress.v1`.
 
 From the repository root:
 

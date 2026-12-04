@@ -6,10 +6,10 @@
 globalThis.Vocab2500Quiz = (() => {
   const SESSION_KEY = "n2-reading-room.vocab2500.session.v1";
   const PROGRESS_KEY = "n2-reading-room.vocab2500.progress.v1";
-  const sizes = [10, 25, 50, "all"];
+  const sizes = [10, 25, 50, 100, "all"];
   let page, content, notice, summary, engine, entries, byId, signature;
   let compatibleSignatures = [];
-  let state = {settings: {direction: "ja-en", size: 10}, round: null};
+  let state = {settings: {direction: "ja-en", size: 100}, round: null};
   let correctIds = new Set();
   let initialized = false;
   let ready = false;

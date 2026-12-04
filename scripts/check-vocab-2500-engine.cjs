@@ -65,13 +65,13 @@ test("buildless global API loads without browser/Node dependencies", () => {
 
 test("both directions: membership, no repeats, all sizes and capped counts", () => {
   for (const direction of ["ja-en", "en-ja"]) {
-    for (const size of [1, 10, 25, 50, "all", 1000]) {
+    for (const size of [1, 10, 25, 50, 100, "all", 1000]) {
       const round = engine.createRound(bank, { direction, size }, seeded(42));
       assert.equal(round.questions.length, size === "all" ? bank.length : Math.min(size, bank.length));
       assertMembership(round, bank);
     }
   }
-  assert.equal(engine.createRound(bank, {}, seeded(1)).questions.length, 10);
+  assert.equal(engine.createRound(bank, {}, seeded(1)).questions.length, bank.length);
 });
 
 test("seeded Fisher–Yates order and choices reproduce, vary and use all answer slots", () => {
@@ -296,6 +296,9 @@ test("2,500-entry synthetic bank retains every prompt in both directions", () =>
   const large = Array.from({ length: 2500 }, (_, i) =>
     entry("scale-" + i, "架空規模語" + i, ["synthetic scale sense " + i], "かくうきぼご" + i));
   for (const direction of ["ja-en", "en-ja"]) {
+    const defaultRound = engine.createRound(large, { direction }, seeded(2026));
+    assert.equal(defaultRound.questions.length, 100);
+    assertMembership(defaultRound, large);
     const started = performance.now();
     const round = engine.createRound(large, { direction, size: "all" }, seeded(2026));
     assert.equal(round.questions.length, 2500);
