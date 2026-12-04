@@ -26,7 +26,13 @@ const fixture = [
   entry("help-variant", "手伝う", "てつたう"),
   entry("see", "見る", "みる"),
   entry("kana", "からかう", "からかう"),
-  entry("loanword", "ホームヘルパー", "ホームヘルパー"),
+  entry("loanword", "ホームヘルパー", "ホームヘルパー", {
+    englishAnswer: "home care worker", englishDistractors: ["office receptionist", "hospital surgeon", "childcare teacher"]
+  }),
+  entry("length", "方法", "ほうほう"),
+  entry("kana-suffix", "おじぎ〈する〉", "おじぎ〈する〉"),
+  entry("halfwidth", "ﾊﾟｰﾄ", "パート"),
+  entry("mixed", "片づける", "かたづける"),
   entry("context", "（ボタンが）取れる", "（ボタンが）とれる"),
   entry("negative", "一切（～ない）", "いっさい（～ない）")
 ];
@@ -40,6 +46,14 @@ for (let seed = 0; seed < 40; seed++) {
     assert.equal(new Set(question.options.map(option => option.text)).size, 4);
     assert.equal(question.options.filter(option => option.entryId === question.entryId).length, 1);
     assert.equal(question.options[question.correctIndex].entryId, question.entryId);
+    if (question.direction === "ja-en") {
+      const source = fixture.find(item => item.id === question.entryId);
+      assert.equal(question.options[question.correctIndex].text, source.englishAnswer || source.meanings.join("; "));
+      assert.ok(question.options.every(option => /[a-z]/iu.test(option.text)), "Kana-only questions use English choices");
+      if (source.englishDistractors) assert.deepEqual(clone(question.options.map(option => option.text).sort()),
+        [source.englishAnswer, ...source.englishDistractors].sort());
+      continue;
+    }
     for (const [index, option] of question.options.entries()) if (index !== question.correctIndex) assert.equal(option.entryId, null);
     const texts = question.options.map(option => option.text);
     if (question.entryId === "production") {
@@ -53,13 +67,12 @@ for (let seed = 0; seed < 40; seed++) {
     if (question.entryId === "reliance") assert.ok(!texts.includes("いそんする"), "A dictionary alternative cannot be wrong");
     if (question.entryId === "help") assert.ok(!texts.includes("てつたう"), "Other entries for the same word also protect readings");
     if (question.entryId === "see") assert.ok(texts.every(text => text.endsWith("る")));
-    if (question.entryId === "kana") assert.ok(texts.every(text => text.endsWith("う")));
     if (question.entryId === "context") assert.ok(texts.every(text => /^\(ぼたんが\).+れる$/u.test(text)));
     if (question.entryId === "negative") assert.ok(texts.every(text => text.endsWith("(~ない)")));
     if (question.entryId === "voice") sawVoicing ||= texts.includes("ざっか");
-    if (question.entryId === "loanword") {
-      sawHandakuten ||= texts.includes("ぽーむへるぱー");
-      sawLength ||= texts.includes("ほむへるぱー");
+    if (question.entryId === "length") {
+      sawHandakuten ||= texts.includes("ぽうほう");
+      sawLength ||= texts.includes("ほほう");
     }
   }
 }
@@ -75,6 +88,27 @@ const graded = round(fixture, {ids: ["draw", "see"]});
 assert.equal(engine.gradeRound(graded, graded.questions.map(question => question.correctIndex)).correct, 2);
 assert.equal(engine.gradeRound(graded, []).missedIds.length, 2);
 assert.equal(engine.gradeRound(graded, graded.questions.map(question => (question.correctIndex + 1) % 4)).correct, 0);
+const mixed = round(fixture, {ids: ["kana", "loanword", "kana-suffix", "halfwidth", "mixed"]});
+assert.equal(mixed.direction, "ja-kana", "The selected round direction stays unchanged");
+assert.equal(mixed.questions.filter(question => question.direction === "ja-en").length, 4);
+assert.equal(engine.gradeRound(mixed, mixed.questions.map(question => question.correctIndex)).correct, 5);
+const retryKana = round(fixture, {ids: ["loanword"], carryIds: ["loanword"]});
+assert.equal(retryKana.questions.length, 1);
+assert.equal(retryKana.questions[0].direction, "ja-en");
+for (const corrupt of [
+  value => { delete value.questions[0].direction; },
+  value => { value.questions[0].direction = "en-ja"; },
+  value => { const q = value.questions[0]; q.options[q.correctIndex].text = "ほーむへるぱー"; },
+  value => { const q = value.questions[0]; q.options[(q.correctIndex + 1) % 4].text = "another answer"; }
+]) {
+  const value = clone(retryKana);
+  corrupt(value);
+  assert.equal(engine.validateRound(value, fixture), false, "Saved fallback choices and direction must be valid");
+}
+const oldBank = fixture.map(item => item.id === "kana" ? {...item, word: "空"} : item);
+const oldKana = round(oldBank, {ids: ["kana"]});
+oldKana.questions[0].prompt = "からかう";
+assert.equal(engine.validateRound(oldKana, fixture), false, "Old kana-only reading questions are outdated");
 
 const original = round(fixture, {ids: ["reliance"]});
 for (const corrupt of [
@@ -106,8 +140,14 @@ for (let seed = 0; seed < 3; seed++) {
   assert.ok(engine.validateRound(clone(value), dataset.entries));
   assert.equal(engine.gradeRound(value, value.questions.map(question => question.correctIndex)).correct, 2530);
   const byId = new Map(dataset.entries.map(item => [item.id, item]));
+  assert.equal(value.questions.filter(question => question.direction === "ja-en").length, 487);
   for (const question of value.questions) {
     const source = byId.get(question.entryId);
+    if (question.direction === "ja-en") {
+      assert.deepEqual(clone(question.options.map(option => option.text).sort()),
+        [source.englishAnswer || source.meanings.join("; "), ...source.englishDistractors].sort());
+      continue;
+    }
     const suffix = /[^\p{Script=Han}々]+$/u.exec(source.word)?.[0];
     if (suffix && /^[ぁ-ゖ]+$/u.test(suffix) && source.reading.endsWith(suffix) && /\p{Script=Han}/u.test(source.word)) {
       assert.ok(question.options.every(option => option.text.endsWith(suffix)), source.word + " must preserve " + suffix);
@@ -143,13 +183,15 @@ async function browserChecks() {
       await quiz.getByRole("button", {name: /^(Start quiz|Start new round)$/u}).click();
       const sessionKey = "n2-reading-room.vocab2500.session.v1";
       const session = () => page.evaluate(key => JSON.parse(localStorage.getItem(key)), sessionKey);
-      assert.match(await quiz.locator(".vocab-2500-eyebrow").last().textContent(), /Japanese → Kana/u);
-      assert.equal(await quiz.locator("#vocab-2500-prompt").getAttribute("lang"), "ja");
-      assert.deepEqual(await quiz.locator(".vocab-2500-option-text").evaluateAll(items => items.map(item => item.lang)), ["ja", "ja", "ja", "ja"]);
-      assert.equal(await quiz.locator(".vocab-2500-feedback, .vocab-2500-reading, .vocab-2500-meanings").count(), 0);
       const saved = await session();
-      assert.equal(saved.settings.direction, "ja-kana");
       const first = saved.round.questions[0];
+      assert.match(await quiz.locator(".vocab-2500-eyebrow").last().textContent(),
+        first.direction === "ja-en" ? /Japanese → English · Kana-only word/u : /Japanese → Kana/u);
+      assert.equal(await quiz.locator("#vocab-2500-prompt").getAttribute("lang"), "ja");
+      assert.deepEqual(await quiz.locator(".vocab-2500-option-text").evaluateAll(items => items.map(item => item.lang)),
+        Array(4).fill(first.direction === "ja-en" ? "en" : "ja"));
+      assert.equal(await quiz.locator(".vocab-2500-feedback, .vocab-2500-reading, .vocab-2500-meanings").count(), 0);
+      assert.equal(saved.settings.direction, "ja-kana");
       await page.keyboard.press(String(first.correctIndex + 1));
       await page.keyboard.press("Enter");
       await quiz.locator(".vocab-2500-feedback").waitFor();
@@ -178,6 +220,34 @@ async function browserChecks() {
       assert.equal((await session()).round.direction, "ja-kana");
       await setup();
       assert.equal(await quiz.getByLabel("Quiz direction").inputValue(), "ja-kana");
+      await page.keyboard.press("Escape");
+      await page.evaluate(key => {
+        const saved = JSON.parse(localStorage.getItem(key));
+        saved.round = Vocab2500Engine.createRound(N2_VOCAB_2500.entries, {direction: "ja-kana", ids: ["v0002", "v0021", "v0001", "v0283"], size: "all"});
+        saved.answers = saved.round.questions.map(() => null);
+        saved.position = 0;
+        saved.selected = null;
+        localStorage.setItem(key, JSON.stringify(saved));
+      }, sessionKey);
+      await page.reload();
+      for (let index = 0; index < 4; index++) {
+        const question = (await session()).round.questions[index];
+        const english = question.direction === "ja-en";
+        assert.deepEqual(await quiz.locator(".vocab-2500-option-text").allTextContents(), question.options.map(option => option.text));
+        assert.deepEqual(await quiz.locator(".vocab-2500-option-text").evaluateAll(items => items.map(item => item.lang)), Array(4).fill(english ? "en" : "ja"));
+        assert.match(await quiz.locator(".vocab-2500-eyebrow").last().textContent(), english ? /Kana-only word/u : /Japanese → Kana/u);
+        if (question.entryId === "v0283") {
+          assert.equal(await quiz.locator(".vocab-2500-context").textContent(), "食事のあとで散歩する。");
+          assert.equal(await quiz.locator("fieldset").getAttribute("aria-describedby"), "vocab-2500-context");
+        }
+        await page.keyboard.press(String(question.correctIndex + 1));
+        await page.keyboard.press("Enter");
+        await quiz.locator(".vocab-2500-feedback").waitFor();
+        await page.reload();
+        await quiz.locator(".vocab-2500-feedback").waitFor();
+        await page.keyboard.press("Enter");
+      }
+      assert.match(await quiz.locator(".vocab-2500-score").textContent(), /4\s*\/\s*4/u);
       assert.deepEqual(errors, []);
       await page.close();
     }

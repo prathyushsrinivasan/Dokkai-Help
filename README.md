@@ -20,6 +20,19 @@ python3 -m http.server 8000 --directory dist
 
 Open [http://localhost:8000](http://localhost:8000). You can also open `dist/index.html` directly in a browser. The app has no build step or external runtime dependencies.
 
+For a **single file to copy to your phone**, use [dist/offline/index.html](dist/offline/index.html), or **Download offline app** in the website footer. Open the saved HTML in a browser that supports local HTML and JavaScript. It embeds all styles, five fonts, scripts, and study data, so quizzes and reading practice work without the surrounding folder or a connection. Original source scans and Word downloads link to the repository and require internet. Browser progress stays local to that copy; it does not transfer from the hosted app. The regular `dist/index.html` needs its companion files.
+
+After changing HTML, CSS, JavaScript, fonts, or study data, refresh the checked-in portable copy:
+
+```sh
+node scripts/build-offline.cjs
+node scripts/build-offline.cjs --check
+node scripts/check-offline.cjs
+node scripts/check-offline.cjs --browser
+```
+
+The browser check copies only the exported HTML to a temporary folder, disables networking, and checks quiz controls, saved answers, fonts, navigation, and layouts from 320px to 1440px, including phone landscape. It uses the browser-check setup below. The normal app still needs no build step.
+
 Open a language section directly with a URL such as `#test-2-vocabulary` or `#test-3-grammar-q50`. Each exercise retains its original question number. Correct-answer progress and selected answers persist across reloads using browser-local storage; storage failures leave practice available in the current tab. Returning from flashcards restores the selected practice section.
 
 ## Keyboard quiz controls
@@ -63,6 +76,8 @@ The original six batches and their IDs remain unchanged. Supplementary words, ka
 Click **NEW** to open the quiz setup, choose **Quiz direction** and **Questions per round**, then click **Start quiz**. **Cancel** or Escape closes setup and keeps the current round. The interface supports Japanese → English, English → Japanese, and Japanese → Kana, 100-entry rounds by default (with 10/25/50/all also available), shuffled questions and choices, checking with readings and source pages, scores, missed-word review/retry, and cumulative local progress. It preserves a round when leaving or reloading and keeps practice usable if saving fails. Quiz storage uses `n2-reading-room.vocab2500.session.v1` and `n2-reading-room.vocab2500.progress.v1`.
 
 Japanese → Kana uses close reading distractors: alternative on’yomi, voicing/handakuten, long vowels, small kana, and similar consonants. Written kana endings and grammatical suffixes stay fixed across choices. Known source and dictionary alternatives are excluded from wrong answers. [Kana quiz details](docs/vocab-2500/KANA.md) describe the reading guards and rebuild process.
+
+Words written entirely in hiragana or katakana (including optional kana and grammatical annotations) use **English meanings** in Japanese → Kana rounds. These questions show **Japanese → English · Kana-only word**, with English language tags and the same tailored choices and example sentences as meaning practice. The round keeps the selected Japanese → Kana setting; scoring, difficult-word carry-over, reloads, and retries include both question types. Older saved rounds containing kana-only reading choices are reset; cumulative progress and difficult marks are preserved.
 
 Japanese → English has **three tailored distractors for every entry: 7,590 choices across all 2,530 words**. They use component-kanji meanings, familiar compounds sharing a kanji, related concepts, and literal/figurative contrasts. Original Japanese examples clarify the intended sense for 235 ambiguous words and expressions. Twenty-eight quiz glosses are clarified separately from the unchanged source transcripts. New rounds use these choices; saved progress and 難 marks remain compatible. [English choice details](docs/vocab-2500/ENGLISH-CHOICES.md) describe the source files, examples, and validation.
 

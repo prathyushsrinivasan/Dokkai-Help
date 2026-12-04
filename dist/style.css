@@ -117,6 +117,7 @@ h1 [lang]{font-family:var(--jp);font-size:clamp(49px,6vw,76px);font-weight:600;l
 .scan-panel img{display:block;width:100%;border:1px solid var(--line);border-radius:4px}
 .site-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px 0 30px;font-size:11px;color:var(--sub)}
 .site-footer a{text-underline-offset:2px}
+.offline-download{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;color:var(--green)}
 @media(max-width:1000px){.frame{width:calc(100% - 48px)}.workspace{grid-template-columns:minmax(214px,263px) minmax(0,1fr);gap:16px}.intro{padding-inline:30px}}
 @media(max-width:720px){.frame{width:calc(100% - 28px)}.top{min-height:57px}.intro{margin-top:16px;min-height:0;padding:23px 20px;display:block}.intro-text{margin-top:14px}.intro-index{width:max-content;margin-top:17px;padding:0 0 0 12px;gap:17px}.intro-index b{display:inline;font-size:24px;margin-right:4px}.workspace{margin-top:16px;grid-template-columns:1fr}.reader-header{padding-top:21px}.reading{font-size:18px;line-height:2.04}.reading.large{font-size:22px}.reader{scroll-margin-top:12px}}
 @media(max-width:380px){.brand{font-size:14px}.source{font-size:10px}.hero-english{font-size:37px}.intro-index span{font-size:10px}}
@@ -230,7 +231,8 @@ h2:focus{outline:none}
 .editor-controls a{overflow-wrap:anywhere;max-width:100%}
 .remove-card{margin-left:auto;color:var(--rust-dark)}
 @media(max-width:720px){.flashcards-page{margin-top:18px;padding:24px 18px}.study-modes{display:grid;grid-template-columns:1fr}.study-modes .tool{justify-content:center}.study-card{padding:26px 17px}.save-notice{bottom:14px;gap:10px;padding:12px;font-size:12px}.save-notice span{overflow-wrap:anywhere}.page-nav{gap:0}.page-nav a{padding:8px}.brand{font-size:14px;gap:7px}}
-@media(max-width:380px){.page-nav a{padding:7px 5px;font-size:11px}.brand{font-size:12px}.brand-mark{width:29px;height:29px}#flashcard-count{margin-left:2px;min-width:18px}}
+@media(max-width:720px){.page-nav{width:100%;gap:2px}.page-nav a{display:flex;align-items:center;min-height:44px;padding:10px 8px;font-size:14px}.brand{min-height:44px}}
+@media(max-width:380px){.brand{font-size:14px}.brand-mark{width:29px;height:29px}#flashcard-count{margin-left:2px;min-width:18px}}
 
 /* The four study areas share a full-width workspace. */
 .intro{min-height:214px;padding-block:29px}

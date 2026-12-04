@@ -272,7 +272,9 @@ globalThis.Vocab2500Quiz = (() => {
       startRound();
       if (roundError) { state.settings = previous; render("error"); }
     });
-    dialog.append(title, form, node("p", "hint", "Mark a word 難 to carry it into every new round until you unmark it. Difficult words are added on top of your round size, up to the full bank. All questions and choices are shuffled, with no duplicate entries."));
+    dialog.append(title, form,
+      node("p", "hint", "Japanese → Kana uses English meanings for words written entirely in hiragana or katakana."),
+      node("p", "hint", "Mark a word 難 to carry it into every new round until you unmark it. Difficult words are added on top of your round size, up to the full bank. All questions and choices are shuffled, with no duplicate entries."));
     wrapper.append(open, dialog);
     return wrapper;
   }
@@ -292,10 +294,11 @@ globalThis.Vocab2500Quiz = (() => {
   }
   function questionView() {
     const question = state.round.questions[state.position];
+    const direction = question.direction ?? state.round.direction;
     const checked = state.answers[state.position] !== null;
     const section = node("div", "question");
     const meta = node("p", "eyebrow", "Question " + (state.position + 1) + " of " + state.round.questions.length + " · " +
-      directions[state.round.direction]);
+      directions[direction] + (direction !== state.round.direction ? " · Kana-only word" : ""));
     const progress = node("progress", "round-progress");
     progress.max = state.round.questions.length;
     progress.value = state.position + Number(checked);
@@ -304,9 +307,9 @@ globalThis.Vocab2500Quiz = (() => {
     const fieldset = node("fieldset", "choices");
     const legend = node("legend", "prompt", question.prompt);
     legend.id = "vocab-2500-prompt";
-    legend.lang = state.round.direction === "en-ja" ? "en" : "ja";
+    legend.lang = direction === "en-ja" ? "en" : "ja";
     fieldset.append(legend);
-    const context = state.round.direction === "ja-en" && byId.get(question.entryId).englishContext;
+    const context = direction === "ja-en" && byId.get(question.entryId).englishContext;
     if (context) {
       const example = node("p", "context", context);
       example.id = "vocab-2500-context";
@@ -323,7 +326,7 @@ globalThis.Vocab2500Quiz = (() => {
       input.value = String(index);
       input.checked = state.selected === index;
       const text = node("span", "option-text", option.text);
-      text.lang = state.round.direction === "ja-en" ? "en" : "ja";
+      text.lang = direction === "ja-en" ? "en" : "ja";
       label.append(input, node("span", "option-number", String(index + 1)), text);
       if (checked && index === question.correctIndex) {
         label.classList.add("vocab-2500-option-correct");

@@ -8,6 +8,7 @@
  * carryIds adds eligible words on top of size, without duplicates. The complete
  * question list is shuffled so carried words are mixed into the round.
  * ja-kana generates close readings, preserving written kana and verb endings.
+ * Kana-only prompts use ja-en choices and record direction on that question.
  * Its synthetic wrong options have entryId: null; the correct option retains
  * the prompt ID. Optional entry.readingVariants guards dictionary alternatives.
  *
@@ -16,7 +17,7 @@
  * synonyms not expressed in the bank; those still require source review.
  * validateRound verifies the answer key/text against the CURRENT bank. The UI
  * must also verify its dataset signature for reading/source-only changes.
- * englishDistractors, when supplied, replace bank sampling in ja-en only.
+ * englishDistractors, when supplied, replace bank sampling for English choices.
  * englishAnswer clarifies a study gloss without changing its source transcript.
  * Scoped option IDs keep editorial traps out of prompts and reverse choices.
  */
@@ -261,6 +262,13 @@
     return (direction === "ja-en") === prompt ? record.entry.word : record.english;
   }
 
+  function questionDirection(record, direction) {
+    const word = normalize(record.entry.word);
+    const kanaOnly = /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(word) &&
+      /^[\p{Script=Hiragana}\p{Script=Katakana}\p{Punctuation}\p{Separator}ー～~]+$/u.test(word);
+    return direction === "ja-kana" && kanaOnly ? "ja-en" : direction;
+  }
+
   function randomIndex(length, rng) {
     const value = rng();
     if (typeof value !== "number" || !Number.isFinite(value) || value < 0 || value >= 1) {
@@ -311,13 +319,14 @@
     const requested = ids === undefined ? null : new Set(ids);
     const carriedIds = new Set(carryIds);
     const eligible = records.filter(record => !requested || requested.has(record.entry.id));
-    const answerKey = direction === "ja-en" ? "englishKey" : "wordKey";
     const kanaPools = new Map();
     const insufficient = [];
     // Check EVERY eligible prompt, even for a small round, to expose coverage gaps.
     for (const target of eligible) {
-      if (direction === "ja-en" && target.entry.englishDistractors) continue;
-      if (direction === "ja-kana") {
+      const effectiveDirection = questionDirection(target, direction);
+      const answerKey = effectiveDirection === "ja-en" ? "englishKey" : "wordKey";
+      if (effectiveDirection === "ja-en" && target.entry.englishDistractors) continue;
+      if (effectiveDirection === "ja-kana") {
         const pool = kanaPool(target, indexes);
         kanaPools.set(target, pool);
         if (pool.on.length + pool.sound.length + pool.fallback.length < 3) insufficient.push(target.entry.id);
@@ -344,15 +353,18 @@
       .slice(0, size === "all" ? eligible.length : size);
     if (carried.length) targets = shuffle([...targets, ...carried], rng);
     const questions = targets.map(target => {
-      if (direction === "ja-en" && target.entry.englishDistractors) {
+      const effectiveDirection = questionDirection(target, direction);
+      const answerKey = effectiveDirection === "ja-en" ? "englishKey" : "wordKey";
+      const override = effectiveDirection === direction ? {} : {direction: effectiveDirection};
+      if (effectiveDirection === "ja-en" && target.entry.englishDistractors) {
         const options = shuffle([{entryId: target.entry.id, text: target.english},
           ...target.entry.englishDistractors.map((text, index) => ({
             entryId: target.entry.id + ":en:" + index, text
           }))], rng);
-        return {entryId: target.entry.id, prompt: target.entry.word, options,
+        return {...override, entryId: target.entry.id, prompt: target.entry.word, options,
           correctIndex: options.findIndex(option => option.entryId === target.entry.id)};
       }
-      if (direction === "ja-kana") {
+      if (effectiveDirection === "ja-kana") {
         const pool = kanaPools.get(target);
         // Include an alternative on'yomi when available, then prioritize close
         // sound changes. Generated distractors have no source-entry identity.
@@ -380,9 +392,9 @@
         if (choices.length === 4) break;
       }
       const options = shuffle(choices, rng).map(record => ({
-        entryId: record.entry.id, text: display(record, direction, false)
+        entryId: record.entry.id, text: display(record, effectiveDirection, false)
       }));
-      return { entryId: target.entry.id, prompt: display(target, direction, true), options,
+      return { ...override, entryId: target.entry.id, prompt: display(target, effectiveDirection, true), options,
         correctIndex: options.findIndex(option => option.entryId === target.entry.id) };
     });
     return { direction, questions };
@@ -399,11 +411,13 @@
           question.correctIndex > 3 || !Array.isArray(question.options) ||
           question.options.length !== 4) return false;
       prompts.add(question.entryId);
+      const direction = question.direction ?? round.direction;
+      if (direction !== round.direction && !(round.direction === "ja-kana" && direction === "ja-en")) return false;
       const optionIds = new Set();
       const texts = new Set();
       for (const option of question.options) {
         if (!option || typeof option !== "object" || Array.isArray(option) ||
-            (round.direction === "ja-kana" ? option.entryId !== null && option.entryId !== question.entryId : !nonempty(option.entryId)) ||
+            (direction === "ja-kana" ? option.entryId !== null && option.entryId !== question.entryId : !nonempty(option.entryId)) ||
             !nonempty(option.text) || (option.entryId !== null && optionIds.has(option.entryId)) ||
             texts.has(normalize(option.text))) return false;
         optionIds.add(option.entryId);
@@ -442,9 +456,11 @@
       const { byId, indexes } = prepare(entries);
       for (const question of round.questions) {
         const target = byId.get(question.entryId);
-        if (!target || question.prompt !== display(target, round.direction, true)) return false;
-        if (round.direction === "ja-kana") {
-          if (question.options[question.correctIndex].text !== display(target, round.direction, false)) return false;
+        if (!target) return false;
+        const direction = questionDirection(target, round.direction);
+        if ((question.direction ?? round.direction) !== direction || question.prompt !== display(target, direction, true)) return false;
+        if (direction === "ja-kana") {
+          if (question.options[question.correctIndex].text !== display(target, direction, false)) return false;
           const pool = kanaPool(target, indexes);
           const allowed = new Set([...pool.on, ...pool.sound, ...pool.fallback]);
           if (question.options.some((option, index) => index !== question.correctIndex &&
@@ -452,13 +468,13 @@
           continue;
         }
         for (const option of question.options) {
-          if (round.direction === "ja-en" && option.entryId !== target.entry.id && target.entry.englishDistractors) {
+          if (direction === "ja-en" && option.entryId !== target.entry.id && target.entry.englishDistractors) {
             const index = target.entry.englishDistractors.findIndex((text, index) =>
               option.entryId === target.entry.id + ":en:" + index && option.text === text);
             if (index >= 0) continue;
           }
           const record = byId.get(option.entryId);
-          if (!record || option.text !== display(record, round.direction, false) ||
+          if (!record || option.text !== display(record, direction, false) ||
               (record !== target && ambiguous(target, record))) return false;
         }
       }
